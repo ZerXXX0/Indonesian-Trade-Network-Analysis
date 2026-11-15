@@ -1,0 +1,66 @@
+id,region_name,region_code,region_type,island_group,level,parent_province,lon,lat,coord_source,coord_ref
+3175,Kota Administrasi Jakarta Timur,31.75,City,Java,kabupaten_kota,31,106.9,-6.225,manual_seat_coordinates,Nominatim returned no result resolving to Kota Adm. Jakarta Timur; approximate centre of Jakarta Timur used (Pasar Induk Kramat Jati lies inside it)
+3210,Kabupaten Majalengka,32.10,Regency,Java,kabupaten_kota,32,108.27879,-6.80736,osm_nominatim_verified,relation/8468327
+3212,Kabupaten Indramayu,32.12,Regency,Java,kabupaten_kota,32,108.17647,-6.44182,osm_nominatim_verified,relation/10751558
+3307,Kabupaten Wonosobo,33.07,Regency,Java,kabupaten_kota,33,109.92096,-7.3998,osm_nominatim_verified,relation/9686824
+3309,Kabupaten Boyolali,33.09,Regency,Java,kabupaten_kota,33,110.70387,-7.38721,osm_nominatim_verified,relation/9687052
+3321,Kabupaten Demak,33.21,Regency,Java,kabupaten_kota,33,110.62767,-6.9231,osm_nominatim_verified,relation/17241173
+3323,Kabupaten Temanggung,33.23,Regency,Java,kabupaten_kota,33,110.12166,-7.23976,osm_nominatim_verified,relation/9686823
+3324,Kabupaten Kendal,33.24,Regency,Java,kabupaten_kota,33,110.13748,-7.0191,osm_nominatim_verified,relation/9686810
+3329,Kabupaten Brebes,33.29,Regency,Java,kabupaten_kota,33,108.88814,-7.05207,osm_nominatim_verified,relation/9686821
+3404,Kabupaten Sleman,34.04,Regency,Java,kabupaten_kota,34,110.38129,-7.68942,osm_nominatim_verified,relation/5615254
+3508,Kabupaten Lumajang,35.08,Regency,Java,kabupaten_kota,35,113.14367,-8.12378,osm_nominatim_verified,relation/9674157
+3509,Kabupaten Jember,35.09,Regency,Java,kabupaten_kota,35,113.62785,-8.26332,osm_nominatim_verified,relation/9674158
+3510,Kabupaten Banyuwangi,35.10,Regency,Java,kabupaten_kota,35,114.14158,-8.33257,osm_nominatim_verified,relation/9674156
+3515,Kabupaten Sidoarjo,35.15,Regency,Java,kabupaten_kota,35,112.65939,-7.45398,osm_nominatim_verified,relation/9677345
+3517,Kabupaten Jombang,35.17,Regency,Java,kabupaten_kota,35,112.2413,-7.56146,osm_nominatim_verified,relation/13851137
+3518,Kabupaten Nganjuk,35.18,Regency,Java,kabupaten_kota,35,111.94651,-7.61502,osm_nominatim_verified,relation/9676372
+3522,Kabupaten Bojonegoro,35.22,Regency,Java,kabupaten_kota,35,111.81462,-7.22787,osm_nominatim_verified,relation/9676650
+3524,Kabupaten Lamongan,35.24,Regency,Java,kabupaten_kota,35,112.32819,-7.12293,osm_nominatim_verified,relation/9676366
+3525,Kabupaten Gresik,35.25,Regency,Java,kabupaten_kota,35,112.651,-7.157,manual_seat_coordinates,"OSM point of Kabupaten Gresik falls in the Java Sea (the regency includes Bawean island); seat of government, Gresik town, used instead"
+3529,Kabupaten Sumenep,35.29,Regency,Java,kabupaten_kota,35,113.83767,-6.99918,osm_nominatim_verified,relation/9674059
+3578,Kota Surabaya,35.78,City,Java,kabupaten_kota,35,112.73777,-7.24628,osm_nominatim_verified,relation/8225862
+6310,Kabupaten Tanah Bumbu,63.10,Regency,Kalimantan,kabupaten_kota,63,115.70639,-3.44733,osm_nominatim_verified,relation/12989883
+7103,Kabupaten Kepulauan Sangihe,71.03,Regency,Sulawesi,kabupaten_kota,71,125.54656,3.55271,osm_nominatim_verified,relation/9718592
+7104,Kabupaten Kepulauan Talaud,71.04,Regency,Sulawesi,kabupaten_kota,71,126.81355,4.26949,osm_nominatim_province_match,relation/4283367
+7109,Kabupaten Kep. Siau Tagulandang Biaro,71.09,Regency,Sulawesi,kabupaten_kota,71,125.36162,2.74447,osm_nominatim_verified,node/12388326307
+7171,Kota Manado,71.71,City,Sulawesi,kabupaten_kota,71,124.84077,1.49004,osm_nominatim_verified,relation/14907638
+7371,Kota Makassar,73.71,City,Sulawesi,kabupaten_kota,73,119.41243,-5.1343,osm_nominatim_verified,relation/11243159
+11,Aceh,11,Province,Sumatra,province,,95.32,5.55,provincial_capital_approx,
+12,Sumatera Utara,12,Province,Sumatra,province,,98.67,3.59,provincial_capital_approx,
+13,Sumatera Barat,13,Province,Sumatra,province,,100.35,-0.95,provincial_capital_approx,
+14,Riau,14,Province,Sumatra,province,,101.45,0.51,provincial_capital_approx,
+15,Jambi,15,Province,Sumatra,province,,103.61,-1.61,provincial_capital_approx,
+16,Sumatera Selatan,16,Province,Sumatra,province,,104.76,-2.98,provincial_capital_approx,
+17,Bengkulu,17,Province,Sumatra,province,,102.26,-3.8,provincial_capital_approx,
+18,Lampung,18,Province,Sumatra,province,,105.26,-5.43,provincial_capital_approx,
+19,Kepulauan Bangka Belitung,19,Province,Sumatra,province,,106.11,-2.13,provincial_capital_approx,
+21,Kepulauan Riau,21,Province,Sumatra,province,,104.45,0.92,provincial_capital_approx,
+31,Daerah Khusus Ibukota Jakarta,31,Province,Java,province,,106.85,-6.05,provincial_capital_approx,
+32,Jawa Barat,32,Province,Java,province,,107.75,-7.05,provincial_capital_approx,
+33,Jawa Tengah,33,Province,Java,province,,110.42,-6.99,provincial_capital_approx,
+34,Daerah Istimewa Yogyakarta,34,Province,Java,province,,110.37,-7.8,provincial_capital_approx,
+35,Jawa Timur,35,Province,Java,province,,112.75,-7.25,provincial_capital_approx,
+36,Banten,36,Province,Java,province,,105.8,-6.4,provincial_capital_approx,
+51,Bali,51,Province,Bali-Nusa Tenggara,province,,115.22,-8.65,provincial_capital_approx,
+52,Nusa Tenggara Barat,52,Province,Bali-Nusa Tenggara,province,,116.12,-8.58,provincial_capital_approx,
+53,Nusa Tenggara Timur,53,Province,Bali-Nusa Tenggara,province,,123.61,-10.18,provincial_capital_approx,
+61,Kalimantan Barat,61,Province,Kalimantan,province,,109.33,-0.03,provincial_capital_approx,
+62,Kalimantan Tengah,62,Province,Kalimantan,province,,113.92,-2.21,provincial_capital_approx,
+63,Kalimantan Selatan,63,Province,Kalimantan,province,,114.83,-3.44,provincial_capital_approx,
+64,Kalimantan Timur,64,Province,Kalimantan,province,,117.15,-0.5,provincial_capital_approx,
+65,Kalimantan Utara,65,Province,Kalimantan,province,,117.36,2.84,provincial_capital_approx,
+71,Sulawesi Utara,71,Province,Sulawesi,province,,124.84,1.47,provincial_capital_approx,
+72,Sulawesi Tengah,72,Province,Sulawesi,province,,119.87,-0.9,provincial_capital_approx,
+73,Sulawesi Selatan,73,Province,Sulawesi,province,,119.43,-5.15,provincial_capital_approx,
+74,Sulawesi Tenggara,74,Province,Sulawesi,province,,122.51,-3.97,provincial_capital_approx,
+75,Gorontalo,75,Province,Sulawesi,province,,123.06,0.54,provincial_capital_approx,
+76,Sulawesi Barat,76,Province,Sulawesi,province,,118.89,-2.68,provincial_capital_approx,
+81,Maluku,81,Province,Maluku,province,,128.18,-3.7,provincial_capital_approx,
+82,Maluku Utara,82,Province,Maluku,province,,127.57,0.73,provincial_capital_approx,
+91,Papua,91,Province,Papua,province,,140.72,-2.53,provincial_capital_approx,
+92,Papua Barat,92,Province,Papua,province,,134.06,-0.86,provincial_capital_approx,
+93,Papua Selatan,93,Province,Papua,province,,140.4,-8.49,provincial_capital_approx,
+94,Papua Tengah,94,Province,Papua,province,,135.5,-3.37,provincial_capital_approx,
+95,Papua Pegunungan,95,Province,Papua,province,,138.95,-4.1,provincial_capital_approx,
+96,Papua Barat Daya,96,Province,Papua,province,,131.25,-0.88,provincial_capital_approx,

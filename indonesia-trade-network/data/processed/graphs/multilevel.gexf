@@ -1,0 +1,3585 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-11-15">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="5" title="layer" type="string" />
+      <attribute id="6" title="edge_id" type="string" />
+      <attribute id="7" title="networkx_key" type="string" />
+      <attribute id="8" title="commodity_name" type="string" />
+      <attribute id="9" title="extraction_confidence" type="string" />
+      <attribute id="10" title="year" type="double" />
+      <attribute id="11" title="volume_unit" type="string" />
+      <attribute id="12" title="trade_volume" type="double" />
+      <attribute id="13" title="value_currency" type="string" />
+      <attribute id="14" title="trade_value" type="double" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="level" type="string" />
+      <attribute id="1" title="island_group" type="string" />
+      <attribute id="2" title="parent_province" type="string" />
+      <attribute id="3" title="lon" type="double" />
+      <attribute id="4" title="lat" type="double" />
+    </attributes>
+    <nodes>
+      <node id="3175" label="Kota Administrasi Jakarta Timur">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="31" />
+          <attvalue for="3" value="106.9" />
+          <attvalue for="4" value="-6.225" />
+        </attvalues>
+      </node>
+      <node id="3210" label="Kabupaten Majalengka">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="32" />
+          <attvalue for="3" value="108.27879" />
+          <attvalue for="4" value="-6.80736" />
+        </attvalues>
+      </node>
+      <node id="3212" label="Kabupaten Indramayu">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="32" />
+          <attvalue for="3" value="108.17647" />
+          <attvalue for="4" value="-6.44182" />
+        </attvalues>
+      </node>
+      <node id="3307" label="Kabupaten Wonosobo">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="33" />
+          <attvalue for="3" value="109.92096" />
+          <attvalue for="4" value="-7.3998" />
+        </attvalues>
+      </node>
+      <node id="3309" label="Kabupaten Boyolali">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="33" />
+          <attvalue for="3" value="110.70387" />
+          <attvalue for="4" value="-7.38721" />
+        </attvalues>
+      </node>
+      <node id="3321" label="Kabupaten Demak">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="33" />
+          <attvalue for="3" value="110.62767" />
+          <attvalue for="4" value="-6.9231" />
+        </attvalues>
+      </node>
+      <node id="3323" label="Kabupaten Temanggung">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="33" />
+          <attvalue for="3" value="110.12166" />
+          <attvalue for="4" value="-7.23976" />
+        </attvalues>
+      </node>
+      <node id="3324" label="Kabupaten Kendal">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="33" />
+          <attvalue for="3" value="110.13748" />
+          <attvalue for="4" value="-7.0191" />
+        </attvalues>
+      </node>
+      <node id="3329" label="Kabupaten Brebes">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="33" />
+          <attvalue for="3" value="108.88814" />
+          <attvalue for="4" value="-7.05207" />
+        </attvalues>
+      </node>
+      <node id="3404" label="Kabupaten Sleman">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="34" />
+          <attvalue for="3" value="110.38129" />
+          <attvalue for="4" value="-7.68942" />
+        </attvalues>
+      </node>
+      <node id="3508" label="Kabupaten Lumajang">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="35" />
+          <attvalue for="3" value="113.14367" />
+          <attvalue for="4" value="-8.12378" />
+        </attvalues>
+      </node>
+      <node id="3509" label="Kabupaten Jember">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="35" />
+          <attvalue for="3" value="113.62785" />
+          <attvalue for="4" value="-8.26332" />
+        </attvalues>
+      </node>
+      <node id="3510" label="Kabupaten Banyuwangi">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="35" />
+          <attvalue for="3" value="114.14158" />
+          <attvalue for="4" value="-8.33257" />
+        </attvalues>
+      </node>
+      <node id="3515" label="Kabupaten Sidoarjo">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="35" />
+          <attvalue for="3" value="112.65939" />
+          <attvalue for="4" value="-7.45398" />
+        </attvalues>
+      </node>
+      <node id="3517" label="Kabupaten Jombang">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="35" />
+          <attvalue for="3" value="112.2413" />
+          <attvalue for="4" value="-7.56146" />
+        </attvalues>
+      </node>
+      <node id="3518" label="Kabupaten Nganjuk">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="35" />
+          <attvalue for="3" value="111.94651" />
+          <attvalue for="4" value="-7.61502" />
+        </attvalues>
+      </node>
+      <node id="3522" label="Kabupaten Bojonegoro">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="35" />
+          <attvalue for="3" value="111.81462" />
+          <attvalue for="4" value="-7.22787" />
+        </attvalues>
+      </node>
+      <node id="3524" label="Kabupaten Lamongan">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="35" />
+          <attvalue for="3" value="112.32819" />
+          <attvalue for="4" value="-7.12293" />
+        </attvalues>
+      </node>
+      <node id="3525" label="Kabupaten Gresik">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="35" />
+          <attvalue for="3" value="112.651" />
+          <attvalue for="4" value="-7.157" />
+        </attvalues>
+      </node>
+      <node id="3529" label="Kabupaten Sumenep">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="35" />
+          <attvalue for="3" value="113.83767" />
+          <attvalue for="4" value="-6.99918" />
+        </attvalues>
+      </node>
+      <node id="3578" label="Kota Surabaya">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="35" />
+          <attvalue for="3" value="112.73777" />
+          <attvalue for="4" value="-7.24628" />
+        </attvalues>
+      </node>
+      <node id="6310" label="Kabupaten Tanah Bumbu">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Kalimantan" />
+          <attvalue for="2" value="63" />
+          <attvalue for="3" value="115.70639" />
+          <attvalue for="4" value="-3.44733" />
+        </attvalues>
+      </node>
+      <node id="7103" label="Kabupaten Kepulauan Sangihe">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Sulawesi" />
+          <attvalue for="2" value="71" />
+          <attvalue for="3" value="125.54656" />
+          <attvalue for="4" value="3.55271" />
+        </attvalues>
+      </node>
+      <node id="7104" label="Kabupaten Kepulauan Talaud">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Sulawesi" />
+          <attvalue for="2" value="71" />
+          <attvalue for="3" value="126.81355" />
+          <attvalue for="4" value="4.26949" />
+        </attvalues>
+      </node>
+      <node id="7109" label="Kabupaten Kep. Siau Tagulandang Biaro">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Sulawesi" />
+          <attvalue for="2" value="71" />
+          <attvalue for="3" value="125.36162" />
+          <attvalue for="4" value="2.74447" />
+        </attvalues>
+      </node>
+      <node id="7171" label="Kota Manado">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Sulawesi" />
+          <attvalue for="2" value="71" />
+          <attvalue for="3" value="124.84077" />
+          <attvalue for="4" value="1.49004" />
+        </attvalues>
+      </node>
+      <node id="7371" label="Kota Makassar">
+        <attvalues>
+          <attvalue for="0" value="kabupaten_kota" />
+          <attvalue for="1" value="Sulawesi" />
+          <attvalue for="2" value="73" />
+          <attvalue for="3" value="119.41243" />
+          <attvalue for="4" value="-5.1343" />
+        </attvalues>
+      </node>
+      <node id="11" label="Aceh">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Sumatra" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="95.32" />
+          <attvalue for="4" value="5.55" />
+        </attvalues>
+      </node>
+      <node id="12" label="Sumatera Utara">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Sumatra" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="98.67" />
+          <attvalue for="4" value="3.59" />
+        </attvalues>
+      </node>
+      <node id="13" label="Sumatera Barat">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Sumatra" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="100.35" />
+          <attvalue for="4" value="-0.95" />
+        </attvalues>
+      </node>
+      <node id="14" label="Riau">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Sumatra" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="101.45" />
+          <attvalue for="4" value="0.51" />
+        </attvalues>
+      </node>
+      <node id="15" label="Jambi">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Sumatra" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="103.61" />
+          <attvalue for="4" value="-1.61" />
+        </attvalues>
+      </node>
+      <node id="16" label="Sumatera Selatan">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Sumatra" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="104.76" />
+          <attvalue for="4" value="-2.98" />
+        </attvalues>
+      </node>
+      <node id="17" label="Bengkulu">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Sumatra" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="102.26" />
+          <attvalue for="4" value="-3.8" />
+        </attvalues>
+      </node>
+      <node id="18" label="Lampung">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Sumatra" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="105.26" />
+          <attvalue for="4" value="-5.43" />
+        </attvalues>
+      </node>
+      <node id="19" label="Kepulauan Bangka Belitung">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Sumatra" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="106.11" />
+          <attvalue for="4" value="-2.13" />
+        </attvalues>
+      </node>
+      <node id="21" label="Kepulauan Riau">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Sumatra" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="104.45" />
+          <attvalue for="4" value="0.92" />
+        </attvalues>
+      </node>
+      <node id="31" label="Daerah Khusus Ibukota Jakarta">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="106.85" />
+          <attvalue for="4" value="-6.05" />
+        </attvalues>
+      </node>
+      <node id="32" label="Jawa Barat">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="107.75" />
+          <attvalue for="4" value="-7.05" />
+        </attvalues>
+      </node>
+      <node id="33" label="Jawa Tengah">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="110.42" />
+          <attvalue for="4" value="-6.99" />
+        </attvalues>
+      </node>
+      <node id="34" label="Daerah Istimewa Yogyakarta">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="110.37" />
+          <attvalue for="4" value="-7.8" />
+        </attvalues>
+      </node>
+      <node id="35" label="Jawa Timur">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="112.75" />
+          <attvalue for="4" value="-7.25" />
+        </attvalues>
+      </node>
+      <node id="36" label="Banten">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Java" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="105.8" />
+          <attvalue for="4" value="-6.4" />
+        </attvalues>
+      </node>
+      <node id="51" label="Bali">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Bali-Nusa Tenggara" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="115.22" />
+          <attvalue for="4" value="-8.65" />
+        </attvalues>
+      </node>
+      <node id="52" label="Nusa Tenggara Barat">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Bali-Nusa Tenggara" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="116.12" />
+          <attvalue for="4" value="-8.58" />
+        </attvalues>
+      </node>
+      <node id="53" label="Nusa Tenggara Timur">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Bali-Nusa Tenggara" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="123.61" />
+          <attvalue for="4" value="-10.18" />
+        </attvalues>
+      </node>
+      <node id="61" label="Kalimantan Barat">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Kalimantan" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="109.33" />
+          <attvalue for="4" value="-0.03" />
+        </attvalues>
+      </node>
+      <node id="62" label="Kalimantan Tengah">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Kalimantan" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="113.92" />
+          <attvalue for="4" value="-2.21" />
+        </attvalues>
+      </node>
+      <node id="63" label="Kalimantan Selatan">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Kalimantan" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="114.83" />
+          <attvalue for="4" value="-3.44" />
+        </attvalues>
+      </node>
+      <node id="64" label="Kalimantan Timur">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Kalimantan" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="117.15" />
+          <attvalue for="4" value="-0.5" />
+        </attvalues>
+      </node>
+      <node id="65" label="Kalimantan Utara">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Kalimantan" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="117.36" />
+          <attvalue for="4" value="2.84" />
+        </attvalues>
+      </node>
+      <node id="71" label="Sulawesi Utara">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Sulawesi" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="124.84" />
+          <attvalue for="4" value="1.47" />
+        </attvalues>
+      </node>
+      <node id="72" label="Sulawesi Tengah">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Sulawesi" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="119.87" />
+          <attvalue for="4" value="-0.9" />
+        </attvalues>
+      </node>
+      <node id="73" label="Sulawesi Selatan">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Sulawesi" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="119.43" />
+          <attvalue for="4" value="-5.15" />
+        </attvalues>
+      </node>
+      <node id="74" label="Sulawesi Tenggara">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Sulawesi" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="122.51" />
+          <attvalue for="4" value="-3.97" />
+        </attvalues>
+      </node>
+      <node id="75" label="Gorontalo">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Sulawesi" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="123.06" />
+          <attvalue for="4" value="0.54" />
+        </attvalues>
+      </node>
+      <node id="76" label="Sulawesi Barat">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Sulawesi" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="118.89" />
+          <attvalue for="4" value="-2.68" />
+        </attvalues>
+      </node>
+      <node id="81" label="Maluku">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Maluku" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="128.18" />
+          <attvalue for="4" value="-3.7" />
+        </attvalues>
+      </node>
+      <node id="82" label="Maluku Utara">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Maluku" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="127.57" />
+          <attvalue for="4" value="0.73" />
+        </attvalues>
+      </node>
+      <node id="91" label="Papua">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Papua" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="140.72" />
+          <attvalue for="4" value="-2.53" />
+        </attvalues>
+      </node>
+      <node id="92" label="Papua Barat">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Papua" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="134.06" />
+          <attvalue for="4" value="-0.86" />
+        </attvalues>
+      </node>
+      <node id="93" label="Papua Selatan">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Papua" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="140.4" />
+          <attvalue for="4" value="-8.49" />
+        </attvalues>
+      </node>
+      <node id="94" label="Papua Tengah">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Papua" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="135.5" />
+          <attvalue for="4" value="-3.37" />
+        </attvalues>
+      </node>
+      <node id="95" label="Papua Pegunungan">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Papua" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="138.95" />
+          <attvalue for="4" value="-4.1" />
+        </attvalues>
+      </node>
+      <node id="96" label="Papua Barat Daya">
+        <attvalues>
+          <attvalue for="0" value="province" />
+          <attvalue for="1" value="Papua" />
+          <attvalue for="2" value="" />
+          <attvalue for="3" value="131.25" />
+          <attvalue for="4" value="-0.88" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="3175" target="31" id="0">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0001" />
+          <attvalue for="7" value="M0001" />
+        </attvalues>
+      </edge>
+      <edge source="3210" target="3175" id="1">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0001" />
+          <attvalue for="8" value="Bawang merah" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2016.0" />
+          <attvalue for="7" value="T0001" />
+        </attvalues>
+      </edge>
+      <edge source="3210" target="32" id="2">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0002" />
+          <attvalue for="7" value="M0002" />
+        </attvalues>
+      </edge>
+      <edge source="3212" target="3175" id="3">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0002" />
+          <attvalue for="8" value="Bawang merah" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2016.0" />
+          <attvalue for="7" value="T0002" />
+        </attvalues>
+      </edge>
+      <edge source="3212" target="32" id="4">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0003" />
+          <attvalue for="7" value="M0003" />
+        </attvalues>
+      </edge>
+      <edge source="3307" target="3175" id="5">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0003" />
+          <attvalue for="8" value="Cabai" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0003" />
+        </attvalues>
+      </edge>
+      <edge source="3307" target="33" id="6">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0004" />
+          <attvalue for="7" value="M0004" />
+        </attvalues>
+      </edge>
+      <edge source="3309" target="3175" id="7">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0004" />
+          <attvalue for="8" value="Cabai" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0004" />
+        </attvalues>
+      </edge>
+      <edge source="3309" target="33" id="8">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0005" />
+          <attvalue for="7" value="M0005" />
+        </attvalues>
+      </edge>
+      <edge source="3321" target="3175" id="9">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0005" />
+          <attvalue for="8" value="Bawang merah" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2016.0" />
+          <attvalue for="7" value="T0005" />
+        </attvalues>
+      </edge>
+      <edge source="3321" target="33" id="10">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0006" />
+          <attvalue for="7" value="M0006" />
+        </attvalues>
+      </edge>
+      <edge source="3323" target="3175" id="11">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0006" />
+          <attvalue for="8" value="Cabai" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2023.0" />
+          <attvalue for="7" value="T0006" />
+        </attvalues>
+      </edge>
+      <edge source="3323" target="3175" id="12">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0007" />
+          <attvalue for="8" value="Cabai" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0007" />
+        </attvalues>
+      </edge>
+      <edge source="3323" target="33" id="13">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0007" />
+          <attvalue for="7" value="M0007" />
+        </attvalues>
+      </edge>
+      <edge source="3324" target="3175" id="14">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0008" />
+          <attvalue for="8" value="Bawang merah" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2016.0" />
+          <attvalue for="7" value="T0008" />
+        </attvalues>
+      </edge>
+      <edge source="3324" target="33" id="15">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0008" />
+          <attvalue for="7" value="M0008" />
+        </attvalues>
+      </edge>
+      <edge source="3329" target="3175" id="16">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0009" />
+          <attvalue for="8" value="Bawang merah" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2016.0" />
+          <attvalue for="7" value="T0009" />
+        </attvalues>
+      </edge>
+      <edge source="3329" target="33" id="17">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0009" />
+          <attvalue for="7" value="M0009" />
+        </attvalues>
+      </edge>
+      <edge source="3404" target="3175" id="18">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0010" />
+          <attvalue for="8" value="Cabai" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0010" />
+        </attvalues>
+      </edge>
+      <edge source="3404" target="34" id="19">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0010" />
+          <attvalue for="7" value="M0010" />
+        </attvalues>
+      </edge>
+      <edge source="3508" target="3175" id="20">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0011" />
+          <attvalue for="8" value="Bawang merah" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2016.0" />
+          <attvalue for="7" value="T0011" />
+        </attvalues>
+      </edge>
+      <edge source="3508" target="3578" id="21">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0012" />
+          <attvalue for="8" value="Daging ayam ras" />
+          <attvalue for="9" value="High" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0012" />
+        </attvalues>
+      </edge>
+      <edge source="3508" target="3578" id="22">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0013" />
+          <attvalue for="8" value="Ikan" />
+          <attvalue for="9" value="High" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0013" />
+        </attvalues>
+      </edge>
+      <edge source="3508" target="35" id="23">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0011" />
+          <attvalue for="7" value="M0011" />
+        </attvalues>
+      </edge>
+      <edge source="3509" target="3578" id="24">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0014" />
+          <attvalue for="8" value="Beras" />
+          <attvalue for="9" value="High" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0014" />
+        </attvalues>
+      </edge>
+      <edge source="3509" target="3578" id="25">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0015" />
+          <attvalue for="8" value="Ikan" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0015" />
+        </attvalues>
+      </edge>
+      <edge source="3509" target="35" id="26">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0012" />
+          <attvalue for="7" value="M0012" />
+        </attvalues>
+      </edge>
+      <edge source="3510" target="3175" id="27">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0016" />
+          <attvalue for="8" value="Cabai" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0016" />
+        </attvalues>
+      </edge>
+      <edge source="3510" target="3578" id="28">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0017" />
+          <attvalue for="8" value="Beras" />
+          <attvalue for="9" value="High" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0017" />
+        </attvalues>
+      </edge>
+      <edge source="3510" target="3578" id="29">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0018" />
+          <attvalue for="8" value="Ikan" />
+          <attvalue for="9" value="High" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0018" />
+        </attvalues>
+      </edge>
+      <edge source="3510" target="35" id="30">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0013" />
+          <attvalue for="7" value="M0013" />
+        </attvalues>
+      </edge>
+      <edge source="3515" target="3578" id="31">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0019" />
+          <attvalue for="8" value="Beras" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0019" />
+        </attvalues>
+      </edge>
+      <edge source="3515" target="3578" id="32">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0020" />
+          <attvalue for="8" value="Ikan" />
+          <attvalue for="9" value="High" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0020" />
+        </attvalues>
+      </edge>
+      <edge source="3515" target="35" id="33">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0014" />
+          <attvalue for="7" value="M0014" />
+        </attvalues>
+      </edge>
+      <edge source="3517" target="3175" id="34">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0021" />
+          <attvalue for="8" value="Cabai" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0021" />
+        </attvalues>
+      </edge>
+      <edge source="3517" target="35" id="35">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0015" />
+          <attvalue for="7" value="M0015" />
+        </attvalues>
+      </edge>
+      <edge source="3518" target="3578" id="36">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0022" />
+          <attvalue for="8" value="Bawang merah" />
+          <attvalue for="9" value="High" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0022" />
+        </attvalues>
+      </edge>
+      <edge source="3518" target="3578" id="37">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0023" />
+          <attvalue for="8" value="Bawang merah" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0023" />
+        </attvalues>
+      </edge>
+      <edge source="3518" target="3578" id="38">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0024" />
+          <attvalue for="8" value="Bawang putih" />
+          <attvalue for="9" value="High" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0024" />
+        </attvalues>
+      </edge>
+      <edge source="3518" target="3578" id="39">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0025" />
+          <attvalue for="8" value="Daging sapi" />
+          <attvalue for="9" value="High" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0025" />
+        </attvalues>
+      </edge>
+      <edge source="3518" target="35" id="40">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0016" />
+          <attvalue for="7" value="M0016" />
+        </attvalues>
+      </edge>
+      <edge source="3522" target="3578" id="41">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0026" />
+          <attvalue for="8" value="Beras" />
+          <attvalue for="9" value="High" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0026" />
+        </attvalues>
+      </edge>
+      <edge source="3522" target="3578" id="42">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0027" />
+          <attvalue for="8" value="Daging ayam ras" />
+          <attvalue for="9" value="High" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0027" />
+        </attvalues>
+      </edge>
+      <edge source="3522" target="35" id="43">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0017" />
+          <attvalue for="7" value="M0017" />
+        </attvalues>
+      </edge>
+      <edge source="3524" target="3578" id="44">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0028" />
+          <attvalue for="8" value="Beras" />
+          <attvalue for="9" value="High" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0028" />
+        </attvalues>
+      </edge>
+      <edge source="3524" target="3578" id="45">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0029" />
+          <attvalue for="8" value="Daging ayam ras" />
+          <attvalue for="9" value="High" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0029" />
+        </attvalues>
+      </edge>
+      <edge source="3524" target="35" id="46">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0018" />
+          <attvalue for="7" value="M0018" />
+        </attvalues>
+      </edge>
+      <edge source="3525" target="3578" id="47">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0030" />
+          <attvalue for="8" value="Daging ayam ras" />
+          <attvalue for="9" value="High" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0030" />
+        </attvalues>
+      </edge>
+      <edge source="3525" target="3578" id="48">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0031" />
+          <attvalue for="8" value="Ikan" />
+          <attvalue for="9" value="High" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0031" />
+        </attvalues>
+      </edge>
+      <edge source="3525" target="35" id="49">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0019" />
+          <attvalue for="7" value="M0019" />
+        </attvalues>
+      </edge>
+      <edge source="3529" target="3578" id="50">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0032" />
+          <attvalue for="8" value="Ikan" />
+          <attvalue for="9" value="High" />
+          <attvalue for="10" value="2021.0" />
+          <attvalue for="7" value="T0032" />
+        </attvalues>
+      </edge>
+      <edge source="3529" target="35" id="51">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0020" />
+          <attvalue for="7" value="M0020" />
+        </attvalues>
+      </edge>
+      <edge source="3578" target="35" id="52">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0021" />
+          <attvalue for="7" value="M0021" />
+        </attvalues>
+      </edge>
+      <edge source="6310" target="63" id="53">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0022" />
+          <attvalue for="7" value="M0022" />
+        </attvalues>
+      </edge>
+      <edge source="7103" target="71" id="54">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0023" />
+          <attvalue for="7" value="M0023" />
+        </attvalues>
+      </edge>
+      <edge source="7104" target="71" id="55">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0024" />
+          <attvalue for="7" value="M0024" />
+        </attvalues>
+      </edge>
+      <edge source="7109" target="71" id="56">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0025" />
+          <attvalue for="7" value="M0025" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7103" id="57">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0033" />
+          <attvalue for="8" value="Bawang merah" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0033" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7103" id="58">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0034" />
+          <attvalue for="8" value="Bawang putih" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0034" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7103" id="59">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0035" />
+          <attvalue for="8" value="Beras" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0035" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7103" id="60">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0036" />
+          <attvalue for="8" value="Gula pasir" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0036" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7103" id="61">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0037" />
+          <attvalue for="8" value="Minyak goreng" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0037" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7103" id="62">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0038" />
+          <attvalue for="8" value="Telur" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0038" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7104" id="63">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0039" />
+          <attvalue for="8" value="Bawang merah" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0039" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7104" id="64">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0040" />
+          <attvalue for="8" value="Bawang putih" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0040" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7104" id="65">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0041" />
+          <attvalue for="8" value="Beras" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0041" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7104" id="66">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0042" />
+          <attvalue for="8" value="Gula pasir" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0042" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7104" id="67">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0043" />
+          <attvalue for="8" value="Minyak goreng" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0043" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7104" id="68">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0044" />
+          <attvalue for="8" value="Telur" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0044" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7109" id="69">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0045" />
+          <attvalue for="8" value="Bawang merah" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0045" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7109" id="70">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0046" />
+          <attvalue for="8" value="Bawang putih" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0046" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7109" id="71">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0047" />
+          <attvalue for="8" value="Beras" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0047" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7109" id="72">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0048" />
+          <attvalue for="8" value="Gula pasir" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0048" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7109" id="73">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0049" />
+          <attvalue for="8" value="Minyak goreng" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0049" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7109" id="74">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0050" />
+          <attvalue for="8" value="Telur" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="10" value="2025.0" />
+          <attvalue for="7" value="T0050" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="71" id="75">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0026" />
+          <attvalue for="7" value="M0026" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="6310" id="76">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0051" />
+          <attvalue for="8" value="Bawang merah" />
+          <attvalue for="11" value="tonnes" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="12" value="165.0" />
+          <attvalue for="10" value="2026.0" />
+          <attvalue for="7" value="T0051" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="6310" id="77">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0052" />
+          <attvalue for="8" value="Cabai" />
+          <attvalue for="11" value="tonnes" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="12" value="5.0" />
+          <attvalue for="10" value="2026.0" />
+          <attvalue for="7" value="T0052" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="6310" id="78">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0053" />
+          <attvalue for="8" value="Cabai merah" />
+          <attvalue for="11" value="tonnes" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="12" value="6.5" />
+          <attvalue for="10" value="2026.0" />
+          <attvalue for="7" value="T0053" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="6310" id="79">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0054" />
+          <attvalue for="8" value="Kubis/kol" />
+          <attvalue for="11" value="tonnes" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="12" value="1.6" />
+          <attvalue for="10" value="2026.0" />
+          <attvalue for="7" value="T0054" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="6310" id="80">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0055" />
+          <attvalue for="8" value="Labu siam" />
+          <attvalue for="11" value="tonnes" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="12" value="1.5" />
+          <attvalue for="10" value="2026.0" />
+          <attvalue for="7" value="T0055" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="6310" id="81">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0056" />
+          <attvalue for="8" value="Mangga" />
+          <attvalue for="11" value="tonnes" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="12" value="5.0" />
+          <attvalue for="10" value="2026.0" />
+          <attvalue for="7" value="T0056" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="6310" id="82">
+        <attvalues>
+          <attvalue for="5" value="kab_trade" />
+          <attvalue for="6" value="T0057" />
+          <attvalue for="8" value="Tomat" />
+          <attvalue for="11" value="tonnes" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="12" value="2.5" />
+          <attvalue for="10" value="2026.0" />
+          <attvalue for="7" value="T0057" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="73" id="83">
+        <attvalues>
+          <attvalue for="5" value="part_of" />
+          <attvalue for="6" value="M0027" />
+          <attvalue for="7" value="M0027" />
+        </attvalues>
+      </edge>
+      <edge source="11" target="12" id="84">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0001" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="17580.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0001" />
+        </attvalues>
+      </edge>
+      <edge source="11" target="31" id="85">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0002" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="3.8" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0002" />
+        </attvalues>
+      </edge>
+      <edge source="11" target="32" id="86">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0003" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="5.4" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0003" />
+        </attvalues>
+      </edge>
+      <edge source="12" target="11" id="87">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0004" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="137990.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0004" />
+        </attvalues>
+      </edge>
+      <edge source="12" target="14" id="88">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0005" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="63620.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0005" />
+        </attvalues>
+      </edge>
+      <edge source="12" target="32" id="89">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0006" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="3160.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0006" />
+        </attvalues>
+      </edge>
+      <edge source="12" target="91" id="90">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0007" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="692.21" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0007" />
+        </attvalues>
+      </edge>
+      <edge source="13" target="12" id="91">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0008" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1760.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0008" />
+        </attvalues>
+      </edge>
+      <edge source="13" target="14" id="92">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0009" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="4520.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0009" />
+        </attvalues>
+      </edge>
+      <edge source="13" target="17" id="93">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0010" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1610.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0010" />
+        </attvalues>
+      </edge>
+      <edge source="13" target="31" id="94">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0011" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="2880.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0011" />
+        </attvalues>
+      </edge>
+      <edge source="14" target="12" id="95">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0012" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="4050.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0012" />
+        </attvalues>
+      </edge>
+      <edge source="14" target="21" id="96">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0013" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="9670.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0013" />
+        </attvalues>
+      </edge>
+      <edge source="14" target="31" id="97">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0014" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="16080.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0014" />
+        </attvalues>
+      </edge>
+      <edge source="14" target="33" id="98">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0015" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="11230.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0015" />
+        </attvalues>
+      </edge>
+      <edge source="15" target="12" id="99">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0016" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1060.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0016" />
+        </attvalues>
+      </edge>
+      <edge source="15" target="13" id="100">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0017" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="4000.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0017" />
+        </attvalues>
+      </edge>
+      <edge source="15" target="14" id="101">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0018" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1750.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0018" />
+        </attvalues>
+      </edge>
+      <edge source="16" target="15" id="102">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0019" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="6980.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0019" />
+        </attvalues>
+      </edge>
+      <edge source="16" target="17" id="103">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0020" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="2800.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0020" />
+        </attvalues>
+      </edge>
+      <edge source="16" target="18" id="104">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0021" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="21090.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0021" />
+        </attvalues>
+      </edge>
+      <edge source="16" target="19" id="105">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0022" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1620.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0022" />
+        </attvalues>
+      </edge>
+      <edge source="16" target="32" id="106">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0023" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="6490.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0023" />
+        </attvalues>
+      </edge>
+      <edge source="17" target="18" id="107">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0024" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="3350.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0024" />
+        </attvalues>
+      </edge>
+      <edge source="17" target="31" id="108">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0025" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="7140.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0025" />
+        </attvalues>
+      </edge>
+      <edge source="18" target="16" id="109">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0026" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="1990.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0026" />
+        </attvalues>
+      </edge>
+      <edge source="18" target="19" id="110">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0027" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="542.67" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0027" />
+        </attvalues>
+      </edge>
+      <edge source="18" target="31" id="111">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0028" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="13040.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0028" />
+        </attvalues>
+      </edge>
+      <edge source="18" target="32" id="112">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0029" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="2190.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0029" />
+        </attvalues>
+      </edge>
+      <edge source="19" target="31" id="113">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0030" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1550.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0030" />
+        </attvalues>
+      </edge>
+      <edge source="19" target="36" id="114">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0031" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="983.84" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0031" />
+        </attvalues>
+      </edge>
+      <edge source="19" target="61" id="115">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0032" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="6910.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0032" />
+        </attvalues>
+      </edge>
+      <edge source="21" target="31" id="116">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0033" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="4870.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0033" />
+        </attvalues>
+      </edge>
+      <edge source="21" target="36" id="117">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0034" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1450.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0034" />
+        </attvalues>
+      </edge>
+      <edge source="21" target="63" id="118">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0035" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="826.57" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0035" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="11" id="119">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0036" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="781.63" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0036" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="12" id="120">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0037" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="6410.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0037" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="13" id="121">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0038" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="3310.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0038" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="14" id="122">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0039" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="11760.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0039" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="15" id="123">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0040" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="2377.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0040" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="16" id="124">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0041" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="21820.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0041" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="17" id="125">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0042" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="915.51" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0042" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="18" id="126">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0043" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="17720.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0043" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="19" id="127">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0044" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="2900.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0044" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="21" id="128">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0045" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="5900.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0045" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="32" id="129">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0046" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="124250.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0046" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="33" id="130">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0047" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="60800.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0047" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="34" id="131">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0048" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="3160.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0048" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="35" id="132">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0049" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="75050.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0049" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="36" id="133">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0050" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="20290.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0050" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="51" id="134">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0051" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="6820.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0051" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="53" id="135">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0052" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="2050.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0052" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="61" id="136">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0053" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="9650.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0053" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="64" id="137">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0054" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="24010.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0054" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="65" id="138">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0055" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="319.95" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0055" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="71" id="139">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0056" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1320.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0056" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="72" id="140">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0057" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="3810.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0057" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="73" id="141">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0058" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="12890.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0058" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="75" id="142">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0059" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="170.77" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0059" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="81" id="143">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0060" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1050.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0060" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="82" id="144">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0061" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1290.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0061" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="91" id="145">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0062" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="730.43" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0062" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="92" id="146">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0063" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="518.88" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0063" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="93" id="147">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0064" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="155.85" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0064" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="94" id="148">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0065" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="64.61" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0065" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="96" id="149">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0066" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="180.39" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0066" />
+        </attvalues>
+      </edge>
+      <edge source="32" target="16" id="150">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0067" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="2120.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0067" />
+        </attvalues>
+      </edge>
+      <edge source="32" target="31" id="151">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0068" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="63540.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0068" />
+        </attvalues>
+      </edge>
+      <edge source="32" target="33" id="152">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0069" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="18880.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0069" />
+        </attvalues>
+      </edge>
+      <edge source="32" target="35" id="153">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0070" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="13970.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0070" />
+        </attvalues>
+      </edge>
+      <edge source="32" target="36" id="154">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0071" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="12760.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0071" />
+        </attvalues>
+      </edge>
+      <edge source="33" target="18" id="155">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0072" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="4900.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0072" />
+        </attvalues>
+      </edge>
+      <edge source="33" target="31" id="156">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0073" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="14310.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0073" />
+        </attvalues>
+      </edge>
+      <edge source="33" target="32" id="157">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0074" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="14390.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0074" />
+        </attvalues>
+      </edge>
+      <edge source="33" target="34" id="158">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0075" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="5920.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0075" />
+        </attvalues>
+      </edge>
+      <edge source="33" target="35" id="159">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0076" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="26210.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0076" />
+        </attvalues>
+      </edge>
+      <edge source="33" target="64" id="160">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0077" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="3020.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0077" />
+        </attvalues>
+      </edge>
+      <edge source="34" target="31" id="161">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0078" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="440.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0078" />
+        </attvalues>
+      </edge>
+      <edge source="34" target="32" id="162">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0079" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="390.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0079" />
+        </attvalues>
+      </edge>
+      <edge source="34" target="33" id="163">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0080" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="9310.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0080" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="11" id="164">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0081" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="506.27" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0081" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="15" id="165">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0082" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1790.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0082" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="31" id="166">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0083" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="14160.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0083" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="32" id="167">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0084" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="18510.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0084" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="33" id="168">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0085" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="21830.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0085" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="34" id="169">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0086" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1710.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0086" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="36" id="170">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0087" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="3740.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0087" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="51" id="171">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0088" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="5090.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0088" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="52" id="172">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0089" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="3710.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0089" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="53" id="173">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0090" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="5330.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0090" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="61" id="174">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0091" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="5090.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0091" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="62" id="175">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0092" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="2490.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0092" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="63" id="176">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0093" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="3310.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0093" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="65" id="177">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0094" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="550.72" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0094" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="74" id="178">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0095" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1670.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0095" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="76" id="179">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0096" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="157.65" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0096" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="81" id="180">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0097" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="981.77" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0097" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="91" id="181">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0098" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="298.4" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0098" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="92" id="182">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0099" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="187.56" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0099" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="93" id="183">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0100" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="886.77" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0100" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="94" id="184">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0101" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="208.26" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0101" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="96" id="185">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0102" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="596.33" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0102" />
+        </attvalues>
+      </edge>
+      <edge source="36" target="31" id="186">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0103" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="46920.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0103" />
+        </attvalues>
+      </edge>
+      <edge source="36" target="32" id="187">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0104" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="78650.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0104" />
+        </attvalues>
+      </edge>
+      <edge source="36" target="33" id="188">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0105" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="7370.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0105" />
+        </attvalues>
+      </edge>
+      <edge source="51" target="31" id="189">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0106" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="536.55" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0106" />
+        </attvalues>
+      </edge>
+      <edge source="51" target="35" id="190">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0107" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1320.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0107" />
+        </attvalues>
+      </edge>
+      <edge source="51" target="52" id="191">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0108" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="543.8" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0108" />
+        </attvalues>
+      </edge>
+      <edge source="51" target="94" id="192">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0109" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="41.73" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0109" />
+        </attvalues>
+      </edge>
+      <edge source="52" target="35" id="193">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0110" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="5390.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0110" />
+        </attvalues>
+      </edge>
+      <edge source="52" target="51" id="194">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0111" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="613.08" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0111" />
+        </attvalues>
+      </edge>
+      <edge source="52" target="64" id="195">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0112" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="408.41" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0112" />
+        </attvalues>
+      </edge>
+      <edge source="53" target="35" id="196">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0113" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="451.93" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0113" />
+        </attvalues>
+      </edge>
+      <edge source="53" target="63" id="197">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0114" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="111.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0114" />
+        </attvalues>
+      </edge>
+      <edge source="53" target="73" id="198">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0115" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="127.1" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0115" />
+        </attvalues>
+      </edge>
+      <edge source="61" target="21" id="199">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0116" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="2610.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0116" />
+        </attvalues>
+      </edge>
+      <edge source="61" target="31" id="200">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0117" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="4530.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0117" />
+        </attvalues>
+      </edge>
+      <edge source="61" target="62" id="201">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0118" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="4320.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0118" />
+        </attvalues>
+      </edge>
+      <edge source="62" target="35" id="202">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0119" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="11700.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0119" />
+        </attvalues>
+      </edge>
+      <edge source="62" target="63" id="203">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0120" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="4250.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0120" />
+        </attvalues>
+      </edge>
+      <edge source="62" target="64" id="204">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0121" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="4660.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0121" />
+        </attvalues>
+      </edge>
+      <edge source="63" target="31" id="205">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0122" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="6110.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0122" />
+        </attvalues>
+      </edge>
+      <edge source="63" target="35" id="206">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0123" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="7670.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0123" />
+        </attvalues>
+      </edge>
+      <edge source="63" target="52" id="207">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0124" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1630.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0124" />
+        </attvalues>
+      </edge>
+      <edge source="63" target="62" id="208">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0125" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="6650.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0125" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="31" id="209">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0126" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="27570.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0126" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="33" id="210">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0127" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="44720.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0127" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="35" id="211">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0128" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="17350.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0128" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="51" id="212">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0129" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="3360.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0129" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="52" id="213">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0130" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="9000.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0130" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="65" id="214">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0131" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="2090.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0131" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="71" id="215">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0132" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1770.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0132" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="73" id="216">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0133" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1700.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0133" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="74" id="217">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0134" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1630.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0134" />
+        </attvalues>
+      </edge>
+      <edge source="65" target="35" id="218">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0135" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="10280.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0135" />
+        </attvalues>
+      </edge>
+      <edge source="65" target="64" id="219">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0136" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="2220.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0136" />
+        </attvalues>
+      </edge>
+      <edge source="65" target="82" id="220">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0137" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="2800.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0137" />
+        </attvalues>
+      </edge>
+      <edge source="71" target="31" id="221">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0138" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="9610.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0138" />
+        </attvalues>
+      </edge>
+      <edge source="71" target="35" id="222">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0139" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="428.39" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0139" />
+        </attvalues>
+      </edge>
+      <edge source="71" target="75" id="223">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0140" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="667.16" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0140" />
+        </attvalues>
+      </edge>
+      <edge source="72" target="53" id="224">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0141" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="4660.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0141" />
+        </attvalues>
+      </edge>
+      <edge source="72" target="71" id="225">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0142" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1540.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0142" />
+        </attvalues>
+      </edge>
+      <edge source="72" target="75" id="226">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0143" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="854.91" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0143" />
+        </attvalues>
+      </edge>
+      <edge source="72" target="76" id="227">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0144" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1670.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0144" />
+        </attvalues>
+      </edge>
+      <edge source="73" target="31" id="228">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0145" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="2350.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0145" />
+        </attvalues>
+      </edge>
+      <edge source="73" target="72" id="229">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0146" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="6510.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0146" />
+        </attvalues>
+      </edge>
+      <edge source="73" target="74" id="230">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0147" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="2180.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0147" />
+        </attvalues>
+      </edge>
+      <edge source="73" target="76" id="231">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0148" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="2970.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0148" />
+        </attvalues>
+      </edge>
+      <edge source="73" target="81" id="232">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0149" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="74.79" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0149" />
+        </attvalues>
+      </edge>
+      <edge source="73" target="93" id="233">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0150" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="33.77" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0150" />
+        </attvalues>
+      </edge>
+      <edge source="74" target="35" id="234">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0151" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="36510.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0151" />
+        </attvalues>
+      </edge>
+      <edge source="74" target="72" id="235">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0152" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="3800.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0152" />
+        </attvalues>
+      </edge>
+      <edge source="74" target="82" id="236">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0153" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="1670.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0153" />
+        </attvalues>
+      </edge>
+      <edge source="75" target="13" id="237">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0154" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="184.03" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0154" />
+        </attvalues>
+      </edge>
+      <edge source="75" target="71" id="238">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0155" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="325.8" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0155" />
+        </attvalues>
+      </edge>
+      <edge source="75" target="73" id="239">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0156" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="361.16" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0156" />
+        </attvalues>
+      </edge>
+      <edge source="76" target="63" id="240">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0157" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="162.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0157" />
+        </attvalues>
+      </edge>
+      <edge source="76" target="72" id="241">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0158" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="3280.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0158" />
+        </attvalues>
+      </edge>
+      <edge source="76" target="73" id="242">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0159" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="1700.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0159" />
+        </attvalues>
+      </edge>
+      <edge source="81" target="31" id="243">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0160" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="55.51" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0160" />
+        </attvalues>
+      </edge>
+      <edge source="81" target="35" id="244">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0161" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1380.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0161" />
+        </attvalues>
+      </edge>
+      <edge source="81" target="92" id="245">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0162" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="54.67" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0162" />
+        </attvalues>
+      </edge>
+      <edge source="82" target="64" id="246">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0163" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1450.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0163" />
+        </attvalues>
+      </edge>
+      <edge source="82" target="71" id="247">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0164" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="641.18" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0164" />
+        </attvalues>
+      </edge>
+      <edge source="82" target="74" id="248">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0165" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="792.74" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0165" />
+        </attvalues>
+      </edge>
+      <edge source="91" target="31" id="249">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0166" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="162.99" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0166" />
+        </attvalues>
+      </edge>
+      <edge source="91" target="63" id="250">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0167" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="40.5" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0167" />
+        </attvalues>
+      </edge>
+      <edge source="91" target="95" id="251">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0168" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="28.13" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0168" />
+        </attvalues>
+      </edge>
+      <edge source="92" target="35" id="252">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0169" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="493.59" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0169" />
+        </attvalues>
+      </edge>
+      <edge source="92" target="73" id="253">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0170" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="34.81" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0170" />
+        </attvalues>
+      </edge>
+      <edge source="92" target="96" id="254">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0171" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="227.56" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0171" />
+        </attvalues>
+      </edge>
+      <edge source="93" target="16" id="255">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0172" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="1040.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0172" />
+        </attvalues>
+      </edge>
+      <edge source="93" target="35" id="256">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0173" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="2980.0" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0173" />
+        </attvalues>
+      </edge>
+      <edge source="93" target="63" id="257">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0174" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="556.76" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0174" />
+        </attvalues>
+      </edge>
+      <edge source="93" target="95" id="258">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0175" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="7.2" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0175" />
+        </attvalues>
+      </edge>
+      <edge source="94" target="92" id="259">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0176" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="0.27" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0176" />
+        </attvalues>
+      </edge>
+      <edge source="94" target="93" id="260">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0177" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="0.037" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0177" />
+        </attvalues>
+      </edge>
+      <edge source="94" target="95" id="261">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0178" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="36.81" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0178" />
+        </attvalues>
+      </edge>
+      <edge source="95" target="91" id="262">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0179" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="0.072" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0179" />
+        </attvalues>
+      </edge>
+      <edge source="95" target="94" id="263">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0180" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="0.0048" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0180" />
+        </attvalues>
+      </edge>
+      <edge source="96" target="35" id="264">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0181" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="100.17" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0181" />
+        </attvalues>
+      </edge>
+      <edge source="96" target="91" id="265">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0182" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="Medium" />
+          <attvalue for="14" value="276.48" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0182" />
+        </attvalues>
+      </edge>
+      <edge source="96" target="92" id="266">
+        <attvalues>
+          <attvalue for="5" value="province_trade" />
+          <attvalue for="6" value="PV0183" />
+          <attvalue for="8" value="All commodities (total interregional trade)" />
+          <attvalue for="13" value="IDR billion" />
+          <attvalue for="9" value="High" />
+          <attvalue for="14" value="79.08" />
+          <attvalue for="10" value="2024.0" />
+          <attvalue for="7" value="PV0183" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

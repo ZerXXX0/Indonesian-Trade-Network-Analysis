@@ -1,0 +1,184 @@
+edge_id,source,target,commodity_code,commodity_name,trade_volume,volume_unit,trade_value,value_currency,year,trade_direction,source_page,source_type,extraction_confidence
+PV0001,11,12,ALL,All commodities (total interregional trade),,,17580.0,IDR billion,2024,,pdf p.38 (book p.24); pdf p.42 (book p.28),Image/visualization (VLM transcription),High
+PV0002,11,31,ALL,All commodities (total interregional trade),,,3.8,IDR billion,2024,,pdf p.38 (book p.24),Image/visualization (VLM transcription),Medium
+PV0003,11,32,ALL,All commodities (total interregional trade),,,5.4,IDR billion,2024,,pdf p.38 (book p.24),Image/visualization (VLM transcription),Medium
+PV0004,12,11,ALL,All commodities (total interregional trade),,,137990.0,IDR billion,2024,,pdf p.36 (book p.22); pdf p.44 (book p.30),Image/visualization (VLM transcription),High
+PV0005,12,14,ALL,All commodities (total interregional trade),,,63620.0,IDR billion,2024,,pdf p.44 (book p.30); pdf p.54 (book p.40),Image/visualization (VLM transcription),High
+PV0006,12,32,ALL,All commodities (total interregional trade),,,3160.0,IDR billion,2024,,pdf p.44 (book p.30),Image/visualization (VLM transcription),Medium
+PV0007,12,91,ALL,All commodities (total interregional trade),,,692.21,IDR billion,2024,,pdf p.240 (book p.226),Image/visualization (VLM transcription),Medium
+PV0008,13,12,ALL,All commodities (total interregional trade),,,1760.0,IDR billion,2024,,pdf p.50 (book p.36),Image/visualization (VLM transcription),Medium
+PV0009,13,14,ALL,All commodities (total interregional trade),,,4520.0,IDR billion,2024,,pdf p.50 (book p.36); pdf p.54 (book p.40),Image/visualization (VLM transcription),High
+PV0010,13,17,ALL,All commodities (total interregional trade),,,1610.0,IDR billion,2024,,pdf p.72 (book p.58),Image/visualization (VLM transcription),Medium
+PV0011,13,31,ALL,All commodities (total interregional trade),,,2880.0,IDR billion,2024,,pdf p.50 (book p.36),Image/visualization (VLM transcription),Medium
+PV0012,14,12,ALL,All commodities (total interregional trade),,,4050.0,IDR billion,2024,,pdf p.42 (book p.28),Image/visualization (VLM transcription),Medium
+PV0013,14,21,ALL,All commodities (total interregional trade),,,9670.0,IDR billion,2024,,pdf p.56 (book p.42); pdf p.90 (book p.76),Image/visualization (VLM transcription),High
+PV0014,14,31,ALL,All commodities (total interregional trade),,,16080.0,IDR billion,2024,,pdf p.56 (book p.42),Image/visualization (VLM transcription),Medium
+PV0015,14,33,ALL,All commodities (total interregional trade),,,11230.0,IDR billion,2024,,pdf p.56 (book p.42),Image/visualization (VLM transcription),Medium
+PV0016,15,12,ALL,All commodities (total interregional trade),,,1060.0,IDR billion,2024,,pdf p.62 (book p.48),Image/visualization (VLM transcription),Medium
+PV0017,15,13,ALL,All commodities (total interregional trade),,,4000.0,IDR billion,2024,,pdf p.48 (book p.34); pdf p.62 (book p.48),Image/visualization (VLM transcription),High
+PV0018,15,14,ALL,All commodities (total interregional trade),,,1750.0,IDR billion,2024,,pdf p.62 (book p.48),Image/visualization (VLM transcription),Medium
+PV0019,16,15,ALL,All commodities (total interregional trade),,,6980.0,IDR billion,2024,,pdf p.60 (book p.46); pdf p.68 (book p.54),Image/visualization (VLM transcription),High
+PV0020,16,17,ALL,All commodities (total interregional trade),,,2800.0,IDR billion,2024,,pdf p.72 (book p.58),Image/visualization (VLM transcription),Medium
+PV0021,16,18,ALL,All commodities (total interregional trade),,,21090.0,IDR billion,2024,,pdf p.68 (book p.54); pdf p.78 (book p.64),Image/visualization (VLM transcription),High
+PV0022,16,19,ALL,All commodities (total interregional trade),,,1620.0,IDR billion,2024,,pdf p.84 (book p.70),Image/visualization (VLM transcription),Medium
+PV0023,16,32,ALL,All commodities (total interregional trade),,,6490.0,IDR billion,2024,,pdf p.68 (book p.54),Image/visualization (VLM transcription),Medium
+PV0024,17,18,ALL,All commodities (total interregional trade),,,3350.0,IDR billion,2024,,pdf p.74 (book p.60),Image/visualization (VLM transcription),Medium
+PV0025,17,31,ALL,All commodities (total interregional trade),,,7140.0,IDR billion,2024,,pdf p.74 (book p.60),Image/visualization (VLM transcription),Medium
+PV0026,18,16,ALL,All commodities (total interregional trade),,,1990.0,IDR billion,2024,,pdf p.66 (book p.52); pdf p.80 (book p.66),Image/visualization (VLM transcription),High
+PV0027,18,19,ALL,All commodities (total interregional trade),,,542.67,IDR billion,2024,,pdf p.84 (book p.70),Image/visualization (VLM transcription),Medium
+PV0028,18,31,ALL,All commodities (total interregional trade),,,13040.0,IDR billion,2024,,pdf p.80 (book p.66),Image/visualization (VLM transcription),Medium
+PV0029,18,32,ALL,All commodities (total interregional trade),,,2190.0,IDR billion,2024,,pdf p.80 (book p.66),Image/visualization (VLM transcription),Medium
+PV0030,19,31,ALL,All commodities (total interregional trade),,,1550.0,IDR billion,2024,,pdf p.86 (book p.72),Image/visualization (VLM transcription),Medium
+PV0031,19,36,ALL,All commodities (total interregional trade),,,983.84,IDR billion,2024,,pdf p.86 (book p.72),Image/visualization (VLM transcription),Medium
+PV0032,19,61,ALL,All commodities (total interregional trade),,,6910.0,IDR billion,2024,,pdf p.86 (book p.72); pdf p.150 (book p.136),Image/visualization (VLM transcription),High
+PV0033,21,31,ALL,All commodities (total interregional trade),,,4870.0,IDR billion,2024,,pdf p.92 (book p.78),Image/visualization (VLM transcription),Medium
+PV0034,21,36,ALL,All commodities (total interregional trade),,,1450.0,IDR billion,2024,,pdf p.92 (book p.78),Image/visualization (VLM transcription),Medium
+PV0035,21,63,ALL,All commodities (total interregional trade),,,826.57,IDR billion,2024,,pdf p.92 (book p.78),Image/visualization (VLM transcription),Medium
+PV0036,31,11,ALL,All commodities (total interregional trade),,,781.63,IDR billion,2024,,pdf p.36 (book p.22),Image/visualization (VLM transcription),Medium
+PV0037,31,12,ALL,All commodities (total interregional trade),,,6410.0,IDR billion,2024,,pdf p.42 (book p.28),Image/visualization (VLM transcription),Medium
+PV0038,31,13,ALL,All commodities (total interregional trade),,,3310.0,IDR billion,2024,,pdf p.48 (book p.34),Image/visualization (VLM transcription),Medium
+PV0039,31,14,ALL,All commodities (total interregional trade),,,11760.0,IDR billion,2024,,pdf p.54 (book p.40),Image/visualization (VLM transcription),Medium
+PV0040,31,15,ALL,All commodities (total interregional trade),,,2377.0,IDR billion,2024,,pdf p.60 (book p.46),Image/visualization (VLM transcription),Medium
+PV0041,31,16,ALL,All commodities (total interregional trade),,,21820.0,IDR billion,2024,,pdf p.66 (book p.52),Image/visualization (VLM transcription),Medium
+PV0042,31,17,ALL,All commodities (total interregional trade),,,915.51,IDR billion,2024,,pdf p.72 (book p.58),Image/visualization (VLM transcription),Medium
+PV0043,31,18,ALL,All commodities (total interregional trade),,,17720.0,IDR billion,2024,,pdf p.78 (book p.64),Image/visualization (VLM transcription),Medium
+PV0044,31,19,ALL,All commodities (total interregional trade),,,2900.0,IDR billion,2024,,pdf p.84 (book p.70),Image/visualization (VLM transcription),Medium
+PV0045,31,21,ALL,All commodities (total interregional trade),,,5900.0,IDR billion,2024,,pdf p.90 (book p.76),Image/visualization (VLM transcription),Medium
+PV0046,31,32,ALL,All commodities (total interregional trade),,,124250.0,IDR billion,2024,,pdf p.98 (book p.84); pdf p.102 (book p.88),Image/visualization (VLM transcription),High
+PV0047,31,33,ALL,All commodities (total interregional trade),,,60800.0,IDR billion,2024,,pdf p.108 (book p.94),Image/visualization (VLM transcription),Medium
+PV0048,31,34,ALL,All commodities (total interregional trade),,,3160.0,IDR billion,2024,,pdf p.114 (book p.100),Image/visualization (VLM transcription),Medium
+PV0049,31,35,ALL,All commodities (total interregional trade),,,75050.0,IDR billion,2024,,pdf p.98 (book p.84); pdf p.120 (book p.106),Image/visualization (VLM transcription),High
+PV0050,31,36,ALL,All commodities (total interregional trade),,,20290.0,IDR billion,2024,,pdf p.126 (book p.112),Image/visualization (VLM transcription),Medium
+PV0051,31,51,ALL,All commodities (total interregional trade),,,6820.0,IDR billion,2024,,pdf p.132 (book p.118),Image/visualization (VLM transcription),Medium
+PV0052,31,53,ALL,All commodities (total interregional trade),,,2050.0,IDR billion,2024,,pdf p.144 (book p.130),Image/visualization (VLM transcription),Medium
+PV0053,31,61,ALL,All commodities (total interregional trade),,,9650.0,IDR billion,2024,,pdf p.150 (book p.136),Image/visualization (VLM transcription),Medium
+PV0054,31,64,ALL,All commodities (total interregional trade),,,24010.0,IDR billion,2024,,pdf p.168 (book p.154),Image/visualization (VLM transcription),Medium
+PV0055,31,65,ALL,All commodities (total interregional trade),,,319.95,IDR billion,2024,,pdf p.174 (book p.160),Image/visualization (VLM transcription),Medium
+PV0056,31,71,ALL,All commodities (total interregional trade),,,1320.0,IDR billion,2024,,pdf p.180 (book p.166),Image/visualization (VLM transcription),Medium
+PV0057,31,72,ALL,All commodities (total interregional trade),,,3810.0,IDR billion,2024,,pdf p.186 (book p.172),Image/visualization (VLM transcription),Medium
+PV0058,31,73,ALL,All commodities (total interregional trade),,,12890.0,IDR billion,2024,,pdf p.192 (book p.178),Image/visualization (VLM transcription),Medium
+PV0059,31,75,ALL,All commodities (total interregional trade),,,170.77,IDR billion,2024,,pdf p.204 (book p.190),Image/visualization (VLM transcription),Medium
+PV0060,31,81,ALL,All commodities (total interregional trade),,,1050.0,IDR billion,2024,,pdf p.216 (book p.202),Image/visualization (VLM transcription),Medium
+PV0061,31,82,ALL,All commodities (total interregional trade),,,1290.0,IDR billion,2024,,pdf p.222 (book p.208),Image/visualization (VLM transcription),Medium
+PV0062,31,91,ALL,All commodities (total interregional trade),,,730.43,IDR billion,2024,,pdf p.240 (book p.226),Image/visualization (VLM transcription),Medium
+PV0063,31,92,ALL,All commodities (total interregional trade),,,518.88,IDR billion,2024,,pdf p.228 (book p.214),Image/visualization (VLM transcription),Medium
+PV0064,31,93,ALL,All commodities (total interregional trade),,,155.85,IDR billion,2024,,pdf p.246 (book p.232),Image/visualization (VLM transcription),Medium
+PV0065,31,94,ALL,All commodities (total interregional trade),,,64.61,IDR billion,2024,,pdf p.252 (book p.238),Image/visualization (VLM transcription),Medium
+PV0066,31,96,ALL,All commodities (total interregional trade),,,180.39,IDR billion,2024,,pdf p.234 (book p.220),Image/visualization (VLM transcription),Medium
+PV0067,32,16,ALL,All commodities (total interregional trade),,,2120.0,IDR billion,2024,,pdf p.66 (book p.52),Image/visualization (VLM transcription),Medium
+PV0068,32,31,ALL,All commodities (total interregional trade),,,63540.0,IDR billion,2024,,pdf p.96 (book p.82); pdf p.104 (book p.90),Image/visualization (VLM transcription),High
+PV0069,32,33,ALL,All commodities (total interregional trade),,,18880.0,IDR billion,2024,,pdf p.104 (book p.90),Image/visualization (VLM transcription),Medium
+PV0070,32,35,ALL,All commodities (total interregional trade),,,13970.0,IDR billion,2024,,pdf p.104 (book p.90),Image/visualization (VLM transcription),Medium
+PV0071,32,36,ALL,All commodities (total interregional trade),,,12760.0,IDR billion,2024,,pdf p.126 (book p.112),Image/visualization (VLM transcription),Medium
+PV0072,33,18,ALL,All commodities (total interregional trade),,,4900.0,IDR billion,2024,,pdf p.78 (book p.64),Image/visualization (VLM transcription),Medium
+PV0073,33,31,ALL,All commodities (total interregional trade),,,14310.0,IDR billion,2024,,pdf p.110 (book p.96),Image/visualization (VLM transcription),Medium
+PV0074,33,32,ALL,All commodities (total interregional trade),,,14390.0,IDR billion,2024,,pdf p.110 (book p.96),Image/visualization (VLM transcription),Medium
+PV0075,33,34,ALL,All commodities (total interregional trade),,,5920.0,IDR billion,2024,,pdf p.114 (book p.100),Image/visualization (VLM transcription),Medium
+PV0076,33,35,ALL,All commodities (total interregional trade),,,26210.0,IDR billion,2024,,pdf p.110 (book p.96); pdf p.120 (book p.106),Image/visualization (VLM transcription),High
+PV0077,33,64,ALL,All commodities (total interregional trade),,,3020.0,IDR billion,2024,,pdf p.168 (book p.154),Image/visualization (VLM transcription),Medium
+PV0078,34,31,ALL,All commodities (total interregional trade),,,440.0,IDR billion,2024,,pdf p.116 (book p.102),Image/visualization (VLM transcription),Medium
+PV0079,34,32,ALL,All commodities (total interregional trade),,,390.0,IDR billion,2024,,pdf p.116 (book p.102),Image/visualization (VLM transcription),Medium
+PV0080,34,33,ALL,All commodities (total interregional trade),,,9310.0,IDR billion,2024,,pdf p.116 (book p.102),Image/visualization (VLM transcription),Medium
+PV0081,35,11,ALL,All commodities (total interregional trade),,,506.27,IDR billion,2024,,pdf p.36 (book p.22),Image/visualization (VLM transcription),Medium
+PV0082,35,15,ALL,All commodities (total interregional trade),,,1790.0,IDR billion,2024,,pdf p.60 (book p.46),Image/visualization (VLM transcription),Medium
+PV0083,35,31,ALL,All commodities (total interregional trade),,,14160.0,IDR billion,2024,,pdf p.122 (book p.108),Image/visualization (VLM transcription),Medium
+PV0084,35,32,ALL,All commodities (total interregional trade),,,18510.0,IDR billion,2024,,pdf p.102 (book p.88); pdf p.122 (book p.108),Image/visualization (VLM transcription),High
+PV0085,35,33,ALL,All commodities (total interregional trade),,,21830.0,IDR billion,2024,,pdf p.108 (book p.94); pdf p.122 (book p.108),Image/visualization (VLM transcription),High
+PV0086,35,34,ALL,All commodities (total interregional trade),,,1710.0,IDR billion,2024,,pdf p.114 (book p.100),Image/visualization (VLM transcription),Medium
+PV0087,35,36,ALL,All commodities (total interregional trade),,,3740.0,IDR billion,2024,,pdf p.126 (book p.112),Image/visualization (VLM transcription),Medium
+PV0088,35,51,ALL,All commodities (total interregional trade),,,5090.0,IDR billion,2024,,pdf p.132 (book p.118),Image/visualization (VLM transcription),Medium
+PV0089,35,52,ALL,All commodities (total interregional trade),,,3710.0,IDR billion,2024,,pdf p.138 (book p.124),Image/visualization (VLM transcription),Medium
+PV0090,35,53,ALL,All commodities (total interregional trade),,,5330.0,IDR billion,2024,,pdf p.144 (book p.130),Image/visualization (VLM transcription),Medium
+PV0091,35,61,ALL,All commodities (total interregional trade),,,5090.0,IDR billion,2024,,pdf p.150 (book p.136),Image/visualization (VLM transcription),Medium
+PV0092,35,62,ALL,All commodities (total interregional trade),,,2490.0,IDR billion,2024,,pdf p.156 (book p.142),Image/visualization (VLM transcription),Medium
+PV0093,35,63,ALL,All commodities (total interregional trade),,,3310.0,IDR billion,2024,,pdf p.162 (book p.148),Image/visualization (VLM transcription),Medium
+PV0094,35,65,ALL,All commodities (total interregional trade),,,550.72,IDR billion,2024,,pdf p.174 (book p.160),Image/visualization (VLM transcription),Medium
+PV0095,35,74,ALL,All commodities (total interregional trade),,,1670.0,IDR billion,2024,,pdf p.198 (book p.184),Image/visualization (VLM transcription),Medium
+PV0096,35,76,ALL,All commodities (total interregional trade),,,157.65,IDR billion,2024,,pdf p.210 (book p.196),Image/visualization (VLM transcription),Medium
+PV0097,35,81,ALL,All commodities (total interregional trade),,,981.77,IDR billion,2024,,pdf p.216 (book p.202),Image/visualization (VLM transcription),Medium
+PV0098,35,91,ALL,All commodities (total interregional trade),,,298.4,IDR billion,2024,,pdf p.240 (book p.226),Image/visualization (VLM transcription),Medium
+PV0099,35,92,ALL,All commodities (total interregional trade),,,187.56,IDR billion,2024,,pdf p.228 (book p.214),Image/visualization (VLM transcription),Medium
+PV0100,35,93,ALL,All commodities (total interregional trade),,,886.77,IDR billion,2024,,pdf p.246 (book p.232),Image/visualization (VLM transcription),Medium
+PV0101,35,94,ALL,All commodities (total interregional trade),,,208.26,IDR billion,2024,,pdf p.252 (book p.238),Image/visualization (VLM transcription),Medium
+PV0102,35,96,ALL,All commodities (total interregional trade),,,596.33,IDR billion,2024,,pdf p.234 (book p.220),Image/visualization (VLM transcription),Medium
+PV0103,36,31,ALL,All commodities (total interregional trade),,,46920.0,IDR billion,2024,,pdf p.96 (book p.82); pdf p.128 (book p.114),Image/visualization (VLM transcription),High
+PV0104,36,32,ALL,All commodities (total interregional trade),,,78650.0,IDR billion,2024,,pdf p.102 (book p.88); pdf p.128 (book p.114),Image/visualization (VLM transcription),High
+PV0105,36,33,ALL,All commodities (total interregional trade),,,7370.0,IDR billion,2024,,pdf p.128 (book p.114),Image/visualization (VLM transcription),Medium
+PV0106,51,31,ALL,All commodities (total interregional trade),,,536.55,IDR billion,2024,,pdf p.134 (book p.120),Image/visualization (VLM transcription),Medium
+PV0107,51,35,ALL,All commodities (total interregional trade),,,1320.0,IDR billion,2024,,pdf p.134 (book p.120),Image/visualization (VLM transcription),Medium
+PV0108,51,52,ALL,All commodities (total interregional trade),,,543.8,IDR billion,2024,,pdf p.134 (book p.120),Image/visualization (VLM transcription),Medium
+PV0109,51,94,ALL,All commodities (total interregional trade),,,41.73,IDR billion,2024,,pdf p.252 (book p.238),Image/visualization (VLM transcription),Medium
+PV0110,52,35,ALL,All commodities (total interregional trade),,,5390.0,IDR billion,2024,,pdf p.140 (book p.126),Image/visualization (VLM transcription),Medium
+PV0111,52,51,ALL,All commodities (total interregional trade),,,613.08,IDR billion,2024,,pdf p.140 (book p.126),Image/visualization (VLM transcription),Medium
+PV0112,52,64,ALL,All commodities (total interregional trade),,,408.41,IDR billion,2024,,pdf p.140 (book p.126),Image/visualization (VLM transcription),Medium
+PV0113,53,35,ALL,All commodities (total interregional trade),,,451.93,IDR billion,2024,,pdf p.146 (book p.132),Image/visualization (VLM transcription),Medium
+PV0114,53,63,ALL,All commodities (total interregional trade),,,111.0,IDR billion,2024,,pdf p.146 (book p.132),Image/visualization (VLM transcription),Medium
+PV0115,53,73,ALL,All commodities (total interregional trade),,,127.1,IDR billion,2024,,pdf p.146 (book p.132),Image/visualization (VLM transcription),Medium
+PV0116,61,21,ALL,All commodities (total interregional trade),,,2610.0,IDR billion,2024,,pdf p.90 (book p.76); pdf p.152 (book p.138),Image/visualization (VLM transcription),High
+PV0117,61,31,ALL,All commodities (total interregional trade),,,4530.0,IDR billion,2024,,pdf p.152 (book p.138),Image/visualization (VLM transcription),Medium
+PV0118,61,62,ALL,All commodities (total interregional trade),,,4320.0,IDR billion,2024,,pdf p.152 (book p.138); pdf p.156 (book p.142),Image/visualization (VLM transcription),High
+PV0119,62,35,ALL,All commodities (total interregional trade),,,11700.0,IDR billion,2024,,pdf p.158 (book p.144),Image/visualization (VLM transcription),Medium
+PV0120,62,63,ALL,All commodities (total interregional trade),,,4250.0,IDR billion,2024,,pdf p.158 (book p.144); pdf p.162 (book p.148),Image/visualization (VLM transcription),High
+PV0121,62,64,ALL,All commodities (total interregional trade),,,4660.0,IDR billion,2024,,pdf p.158 (book p.144); pdf p.168 (book p.154),Image/visualization (VLM transcription),High
+PV0122,63,31,ALL,All commodities (total interregional trade),,,6110.0,IDR billion,2024,,pdf p.164 (book p.150),Image/visualization (VLM transcription),Medium
+PV0123,63,35,ALL,All commodities (total interregional trade),,,7670.0,IDR billion,2024,,pdf p.164 (book p.150),Image/visualization (VLM transcription),Medium
+PV0124,63,52,ALL,All commodities (total interregional trade),,,1630.0,IDR billion,2024,,pdf p.138 (book p.124),Image/visualization (VLM transcription),Medium
+PV0125,63,62,ALL,All commodities (total interregional trade),,,6650.0,IDR billion,2024,,pdf p.156 (book p.142); pdf p.164 (book p.150),Image/visualization (VLM transcription),High
+PV0126,64,31,ALL,All commodities (total interregional trade),,,27570.0,IDR billion,2024,,pdf p.96 (book p.82); pdf p.170 (book p.156),Image/visualization (VLM transcription),High
+PV0127,64,33,ALL,All commodities (total interregional trade),,,44720.0,IDR billion,2024,,pdf p.108 (book p.94); pdf p.170 (book p.156),Image/visualization (VLM transcription),High
+PV0128,64,35,ALL,All commodities (total interregional trade),,,17350.0,IDR billion,2024,,pdf p.170 (book p.156),Image/visualization (VLM transcription),Medium
+PV0129,64,51,ALL,All commodities (total interregional trade),,,3360.0,IDR billion,2024,,pdf p.132 (book p.118),Image/visualization (VLM transcription),Medium
+PV0130,64,52,ALL,All commodities (total interregional trade),,,9000.0,IDR billion,2024,,pdf p.138 (book p.124),Image/visualization (VLM transcription),Medium
+PV0131,64,65,ALL,All commodities (total interregional trade),,,2090.0,IDR billion,2024,,pdf p.174 (book p.160),Image/visualization (VLM transcription),Medium
+PV0132,64,71,ALL,All commodities (total interregional trade),,,1770.0,IDR billion,2024,,pdf p.180 (book p.166),Image/visualization (VLM transcription),Medium
+PV0133,64,73,ALL,All commodities (total interregional trade),,,1700.0,IDR billion,2024,,pdf p.192 (book p.178),Image/visualization (VLM transcription),Medium
+PV0134,64,74,ALL,All commodities (total interregional trade),,,1630.0,IDR billion,2024,,pdf p.198 (book p.184),Image/visualization (VLM transcription),Medium
+PV0135,65,35,ALL,All commodities (total interregional trade),,,10280.0,IDR billion,2024,,pdf p.176 (book p.162),Image/visualization (VLM transcription),Medium
+PV0136,65,64,ALL,All commodities (total interregional trade),,,2220.0,IDR billion,2024,,pdf p.176 (book p.162),Image/visualization (VLM transcription),Medium
+PV0137,65,82,ALL,All commodities (total interregional trade),,,2800.0,IDR billion,2024,,pdf p.176 (book p.162); pdf p.222 (book p.208),Image/visualization (VLM transcription),High
+PV0138,71,31,ALL,All commodities (total interregional trade),,,9610.0,IDR billion,2024,,pdf p.182 (book p.168),Image/visualization (VLM transcription),Medium
+PV0139,71,35,ALL,All commodities (total interregional trade),,,428.39,IDR billion,2024,,pdf p.182 (book p.168),Image/visualization (VLM transcription),Medium
+PV0140,71,75,ALL,All commodities (total interregional trade),,,667.16,IDR billion,2024,,pdf p.182 (book p.168); pdf p.204 (book p.190),Image/visualization (VLM transcription),High
+PV0141,72,53,ALL,All commodities (total interregional trade),,,4660.0,IDR billion,2024,,pdf p.144 (book p.130),Image/visualization (VLM transcription),Medium
+PV0142,72,71,ALL,All commodities (total interregional trade),,,1540.0,IDR billion,2024,,pdf p.180 (book p.166),Image/visualization (VLM transcription),Medium
+PV0143,72,75,ALL,All commodities (total interregional trade),,,854.91,IDR billion,2024,,pdf p.204 (book p.190),Image/visualization (VLM transcription),Medium
+PV0144,72,76,ALL,All commodities (total interregional trade),,,1670.0,IDR billion,2024,,pdf p.210 (book p.196),Image/visualization (VLM transcription),Medium
+PV0145,73,31,ALL,All commodities (total interregional trade),,,2350.0,IDR billion,2024,,pdf p.194 (book p.180),Image/visualization (VLM transcription),Medium
+PV0146,73,72,ALL,All commodities (total interregional trade),,,6510.0,IDR billion,2024,,pdf p.186 (book p.172); pdf p.194 (book p.180),Image/visualization (VLM transcription),High
+PV0147,73,74,ALL,All commodities (total interregional trade),,,2180.0,IDR billion,2024,,pdf p.198 (book p.184),Image/visualization (VLM transcription),Medium
+PV0148,73,76,ALL,All commodities (total interregional trade),,,2970.0,IDR billion,2024,,pdf p.194 (book p.180); pdf p.210 (book p.196),Image/visualization (VLM transcription),High
+PV0149,73,81,ALL,All commodities (total interregional trade),,,74.79,IDR billion,2024,,pdf p.216 (book p.202),Image/visualization (VLM transcription),Medium
+PV0150,73,93,ALL,All commodities (total interregional trade),,,33.77,IDR billion,2024,,pdf p.246 (book p.232),Image/visualization (VLM transcription),Medium
+PV0151,74,35,ALL,All commodities (total interregional trade),,,36510.0,IDR billion,2024,,pdf p.120 (book p.106); pdf p.200 (book p.186),Image/visualization (VLM transcription),High
+PV0152,74,72,ALL,All commodities (total interregional trade),,,3800.0,IDR billion,2024,,pdf p.186 (book p.172); pdf p.200 (book p.186),Image/visualization (VLM transcription),High
+PV0153,74,82,ALL,All commodities (total interregional trade),,,1670.0,IDR billion,2024,,pdf p.200 (book p.186); pdf p.222 (book p.208),Image/visualization (VLM transcription),High
+PV0154,75,13,ALL,All commodities (total interregional trade),,,184.03,IDR billion,2024,,pdf p.206 (book p.192),Image/visualization (VLM transcription),Medium
+PV0155,75,71,ALL,All commodities (total interregional trade),,,325.8,IDR billion,2024,,pdf p.206 (book p.192),Image/visualization (VLM transcription),Medium
+PV0156,75,73,ALL,All commodities (total interregional trade),,,361.16,IDR billion,2024,,pdf p.206 (book p.192),Image/visualization (VLM transcription),Medium
+PV0157,76,63,ALL,All commodities (total interregional trade),,,162.0,IDR billion,2024,,pdf p.212 (book p.198),Image/visualization (VLM transcription),Medium
+PV0158,76,72,ALL,All commodities (total interregional trade),,,3280.0,IDR billion,2024,,pdf p.212 (book p.198),Image/visualization (VLM transcription),Medium
+PV0159,76,73,ALL,All commodities (total interregional trade),,,1700.0,IDR billion,2024,,pdf p.192 (book p.178); pdf p.212 (book p.198),Image/visualization (VLM transcription),High
+PV0160,81,31,ALL,All commodities (total interregional trade),,,55.51,IDR billion,2024,,pdf p.218 (book p.204),Image/visualization (VLM transcription),Medium
+PV0161,81,35,ALL,All commodities (total interregional trade),,,1380.0,IDR billion,2024,,pdf p.218 (book p.204),Image/visualization (VLM transcription),Medium
+PV0162,81,92,ALL,All commodities (total interregional trade),,,54.67,IDR billion,2024,,pdf p.218 (book p.204),Image/visualization (VLM transcription),Medium
+PV0163,82,64,ALL,All commodities (total interregional trade),,,1450.0,IDR billion,2024,,pdf p.224 (book p.210),Image/visualization (VLM transcription),Medium
+PV0164,82,71,ALL,All commodities (total interregional trade),,,641.18,IDR billion,2024,,pdf p.224 (book p.210),Image/visualization (VLM transcription),Medium
+PV0165,82,74,ALL,All commodities (total interregional trade),,,792.74,IDR billion,2024,,pdf p.224 (book p.210),Image/visualization (VLM transcription),Medium
+PV0166,91,31,ALL,All commodities (total interregional trade),,,162.99,IDR billion,2024,,pdf p.242 (book p.228),Image/visualization (VLM transcription),Medium
+PV0167,91,63,ALL,All commodities (total interregional trade),,,40.5,IDR billion,2024,,pdf p.242 (book p.228),Image/visualization (VLM transcription),Medium
+PV0168,91,95,ALL,All commodities (total interregional trade),,,28.13,IDR billion,2024,,pdf p.242 (book p.228); pdf p.258 (book p.244),Image/visualization (VLM transcription),High
+PV0169,92,35,ALL,All commodities (total interregional trade),,,493.59,IDR billion,2024,,pdf p.230 (book p.216),Image/visualization (VLM transcription),Medium
+PV0170,92,73,ALL,All commodities (total interregional trade),,,34.81,IDR billion,2024,,pdf p.230 (book p.216),Image/visualization (VLM transcription),Medium
+PV0171,92,96,ALL,All commodities (total interregional trade),,,227.56,IDR billion,2024,,pdf p.230 (book p.216); pdf p.234 (book p.220),Image/visualization (VLM transcription),High
+PV0172,93,16,ALL,All commodities (total interregional trade),,,1040.0,IDR billion,2024,,pdf p.248 (book p.234),Image/visualization (VLM transcription),Medium
+PV0173,93,35,ALL,All commodities (total interregional trade),,,2980.0,IDR billion,2024,,pdf p.248 (book p.234),Image/visualization (VLM transcription),Medium
+PV0174,93,63,ALL,All commodities (total interregional trade),,,556.76,IDR billion,2024,,pdf p.248 (book p.234),Image/visualization (VLM transcription),Medium
+PV0175,93,95,ALL,All commodities (total interregional trade),,,7.2,IDR billion,2024,,pdf p.258 (book p.244),Image/visualization (VLM transcription),Medium
+PV0176,94,92,ALL,All commodities (total interregional trade),,,0.27,IDR billion,2024,,pdf p.254 (book p.240),Image/visualization (VLM transcription),Medium
+PV0177,94,93,ALL,All commodities (total interregional trade),,,0.037,IDR billion,2024,,pdf p.254 (book p.240),Image/visualization (VLM transcription),Medium
+PV0178,94,95,ALL,All commodities (total interregional trade),,,36.81,IDR billion,2024,,pdf p.254 (book p.240); pdf p.258 (book p.244),Image/visualization (VLM transcription),High
+PV0179,95,91,ALL,All commodities (total interregional trade),,,0.072,IDR billion,2024,,pdf p.260 (book p.246),Image/visualization (VLM transcription),Medium
+PV0180,95,94,ALL,All commodities (total interregional trade),,,0.0048,IDR billion,2024,,pdf p.260 (book p.246),Image/visualization (VLM transcription),Medium
+PV0181,96,35,ALL,All commodities (total interregional trade),,,100.17,IDR billion,2024,,pdf p.236 (book p.222),Image/visualization (VLM transcription),Medium
+PV0182,96,91,ALL,All commodities (total interregional trade),,,276.48,IDR billion,2024,,pdf p.236 (book p.222),Image/visualization (VLM transcription),Medium
+PV0183,96,92,ALL,All commodities (total interregional trade),,,79.08,IDR billion,2024,,pdf p.228 (book p.214); pdf p.236 (book p.222),Image/visualization (VLM transcription),High

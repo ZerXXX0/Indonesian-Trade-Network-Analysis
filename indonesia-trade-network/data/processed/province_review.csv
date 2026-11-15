@@ -1,0 +1,6 @@
+edge_id,source,target,commodity_code,commodity_name,trade_volume,volume_unit,trade_value,value_currency,year,trade_direction,source_page,source_type,extraction_confidence,verification,n_reports,values_reported
+PV0024,17,13,ALL,All commodities (total interregional trade),,,,IDR billion,2024,,pdf p.48 (book p.34); pdf p.74 (book p.60),Image/visualization (VLM transcription),Low,mirror_conflict,2,pembelian:6590; penjualan:7000
+PV0054,31,63,ALL,All commodities (total interregional trade),,,,IDR billion,2024,,pdf p.98 (book p.84); pdf p.162 (book p.148),Image/visualization (VLM transcription),Low,mirror_conflict,2,penjualan:60800; pembelian:5220
+PV0141,72,35,ALL,All commodities (total interregional trade),,,,IDR billion,2024,,pdf p.188 (book p.174),Image/visualization (VLM transcription),Low,suspected_publication_error,1,penjualan:10280
+PV0142,72,64,ALL,All commodities (total interregional trade),,,,IDR billion,2024,,pdf p.188 (book p.174),Image/visualization (VLM transcription),Low,suspected_publication_error,1,penjualan:2220
+PV0145,72,82,ALL,All commodities (total interregional trade),,,,IDR billion,2024,,pdf p.188 (book p.174),Image/visualization (VLM transcription),Low,suspected_publication_error,1,penjualan:2800

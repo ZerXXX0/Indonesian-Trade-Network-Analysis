@@ -1,0 +1,85 @@
+{
+ "dataset": "Indonesia Kabupaten/Kota Interregional Trade and Logistics Network",
+ "generated": "2026-11-12T22:58:38",
+ "node_id_scheme": "Kemendagri kode wilayah (Kepmendagri 300.2.2-2138/2025) PP.KK with the dot removed; region_code keeps the dotted official code. Kemendagri codes are used because the BPS code service is protected by an anti-bot challenge; they coincide with BPS codes for almost all kab/kota but equivalence is not asserted.",
+ "reference_regions": 514,
+ "trade_network": {
+  "nodes": 27,
+  "edges_commodity_level": 57,
+  "distinct_directed_pairs": 25,
+  "edges_with_volume": 7,
+  "edges_with_value": 0,
+  "years": [
+   2016,
+   2021,
+   2023,
+   2025,
+   2026
+  ],
+  "confidence": {
+   "Medium": 41,
+   "High": 16
+  }
+ },
+ "logistics_network": {
+  "nodes": 137,
+  "edges": 233,
+  "by_layer": {
+   "pioneer_sea_route": 153,
+   "ferry_crossing": 80
+  },
+  "note": "Transport connectivity (ferry crossings, scheduled pioneer shipping legs). NOT commodity trade."
+ },
+ "review_records": 2093,
+ "source_type_values": {
+  "Table": "structured table/dataset row",
+  "Narrative text": "official narrative web page (no table); excerpt stored in edge_evidence.csv"
+ },
+ "commodity_code_scheme": "HS 2022 (prefix 'HS2022:'), chapter/heading level where the product is generic",
+ "units": {
+  "trade_volume": "as in volume_unit (tonnes)",
+  "vehicles_per_year": "vehicle units, two-way total",
+  "scheduled_voyages_per_year": "sum over routes of target round voyages per year using the leg"
+ },
+ "licenses_and_terms": "Government open data / public documents; OSM geocoding results (c) OpenStreetMap contributors, ODbL.",
+ "province_network": {
+  "source": "S21 BPS Perdagangan Antarwilayah Indonesia 2024 (VLM transcription of top-3 partner boxes)",
+  "nodes": 38,
+  "edges": 183,
+  "by_confidence": {
+   "Medium": 146,
+   "High": 37
+  },
+  "review_records": 5,
+  "year": 2024,
+  "weight": "trade_value, IDR billion (all commodities)",
+  "note": "Province x province top-3 backbone. Not kabupaten/kota; never merged into edges.csv."
+ },
+ "multilevel_network": {
+  "nodes_total": 65,
+  "kab_nodes": 27,
+  "province_nodes": 38,
+  "edges_total": 267,
+  "kab_trade_edges": 57,
+  "province_trade_edges": 183,
+  "part_of_edges": 27,
+  "wcc_whole_graph": 1,
+  "wcc_kab_layer": 3,
+  "wcc_province_layer": 1,
+  "kab_edges_intra_province": 37,
+  "kab_edges_inter_province": 20,
+  "rollup_province_pairs": 5,
+  "rollup_pairs_in_province_layer": 4,
+  "coord_sources": {
+   "osm_nominatim_verified": 24,
+   "manual_seat_coordinates": 2,
+   "osm_nominatim_province_match": 1
+  },
+  "layers": [
+   "kab_trade",
+   "province_trade",
+   "part_of"
+  ],
+  "note": "Two-level graph; weights stay in their own units; compute measures per level."
+ }
+}

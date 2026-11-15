@@ -1,0 +1,58 @@
+edge_id,source,target,commodity_code,commodity_name,trade_volume,volume_unit,trade_value,value_currency,year,trade_direction,source_page,source_type,extraction_confidence
+T0001,3210,3175,HS2022:0703.10,Bawang merah,,,,,2016,,,Narrative text,Medium
+T0002,3212,3175,HS2022:0703.10,Bawang merah,,,,,2016,,,Narrative text,Medium
+T0003,3307,3175,HS2022:0709.60,Cabai,,,,,2025,,,Narrative text,Medium
+T0004,3309,3175,HS2022:0709.60,Cabai,,,,,2025,,,Narrative text,Medium
+T0005,3321,3175,HS2022:0703.10,Bawang merah,,,,,2016,,,Narrative text,Medium
+T0006,3323,3175,HS2022:0709.60,Cabai,,,,,2023,,,Narrative text,Medium
+T0007,3323,3175,HS2022:0709.60,Cabai,,,,,2025,,,Narrative text,Medium
+T0008,3324,3175,HS2022:0703.10,Bawang merah,,,,,2016,,,Narrative text,Medium
+T0009,3329,3175,HS2022:0703.10,Bawang merah,,,,,2016,,,Narrative text,Medium
+T0010,3404,3175,HS2022:0709.60,Cabai,,,,,2025,,,Narrative text,Medium
+T0011,3508,3175,HS2022:0703.10,Bawang merah,,,,,2016,,,Narrative text,Medium
+T0012,3508,3578,HS2022:0207.1,Daging ayam ras,,,,,2021,,,Table,High
+T0013,3508,3578,HS2022:03,Ikan,,,,,2021,,,Table,High
+T0014,3509,3578,HS2022:1006.30,Beras,,,,,2021,,,Table,High
+T0015,3509,3578,HS2022:03,Ikan,,,,,2021,,,Table,Medium
+T0016,3510,3175,HS2022:0709.60,Cabai,,,,,2025,,,Narrative text,Medium
+T0017,3510,3578,HS2022:1006.30,Beras,,,,,2021,,,Table,High
+T0018,3510,3578,HS2022:03,Ikan,,,,,2021,,,Table,High
+T0019,3515,3578,HS2022:1006.30,Beras,,,,,2021,,,Table,Medium
+T0020,3515,3578,HS2022:03,Ikan,,,,,2021,,,Table,High
+T0021,3517,3175,HS2022:0709.60,Cabai,,,,,2025,,,Narrative text,Medium
+T0022,3518,3578,HS2022:0703.10,Bawang merah,,,,,2021,,,Table,High
+T0023,3518,3578,HS2022:0703.10,Bawang merah,,,,,2025,,,Narrative text,Medium
+T0024,3518,3578,HS2022:0703.20,Bawang putih,,,,,2021,,,Table,High
+T0025,3518,3578,HS2022:0201,Daging sapi,,,,,2021,,,Table,High
+T0026,3522,3578,HS2022:1006.30,Beras,,,,,2021,,,Table,High
+T0027,3522,3578,HS2022:0207.1,Daging ayam ras,,,,,2021,,,Table,High
+T0028,3524,3578,HS2022:1006.30,Beras,,,,,2021,,,Table,High
+T0029,3524,3578,HS2022:0207.1,Daging ayam ras,,,,,2021,,,Table,High
+T0030,3525,3578,HS2022:0207.1,Daging ayam ras,,,,,2021,,,Table,High
+T0031,3525,3578,HS2022:03,Ikan,,,,,2021,,,Table,High
+T0032,3529,3578,HS2022:03,Ikan,,,,,2021,,,Table,High
+T0033,7171,7103,HS2022:0703.10,Bawang merah,,,,,2025,,,Narrative text,Medium
+T0034,7171,7103,HS2022:0703.20,Bawang putih,,,,,2025,,,Narrative text,Medium
+T0035,7171,7103,HS2022:1006.30,Beras,,,,,2025,,,Narrative text,Medium
+T0036,7171,7103,HS2022:1701.99,Gula pasir,,,,,2025,,,Narrative text,Medium
+T0037,7171,7103,HS2022:15,Minyak goreng,,,,,2025,,,Narrative text,Medium
+T0038,7171,7103,HS2022:0407,Telur,,,,,2025,,,Narrative text,Medium
+T0039,7171,7104,HS2022:0703.10,Bawang merah,,,,,2025,,,Narrative text,Medium
+T0040,7171,7104,HS2022:0703.20,Bawang putih,,,,,2025,,,Narrative text,Medium
+T0041,7171,7104,HS2022:1006.30,Beras,,,,,2025,,,Narrative text,Medium
+T0042,7171,7104,HS2022:1701.99,Gula pasir,,,,,2025,,,Narrative text,Medium
+T0043,7171,7104,HS2022:15,Minyak goreng,,,,,2025,,,Narrative text,Medium
+T0044,7171,7104,HS2022:0407,Telur,,,,,2025,,,Narrative text,Medium
+T0045,7171,7109,HS2022:0703.10,Bawang merah,,,,,2025,,,Narrative text,Medium
+T0046,7171,7109,HS2022:0703.20,Bawang putih,,,,,2025,,,Narrative text,Medium
+T0047,7171,7109,HS2022:1006.30,Beras,,,,,2025,,,Narrative text,Medium
+T0048,7171,7109,HS2022:1701.99,Gula pasir,,,,,2025,,,Narrative text,Medium
+T0049,7171,7109,HS2022:15,Minyak goreng,,,,,2025,,,Narrative text,Medium
+T0050,7171,7109,HS2022:0407,Telur,,,,,2025,,,Narrative text,Medium
+T0051,7371,6310,HS2022:0703.10,Bawang merah,165.0,tonnes,,,2026,,,Narrative text,Medium
+T0052,7371,6310,HS2022:0709.60,Cabai,5.0,tonnes,,,2026,,,Narrative text,Medium
+T0053,7371,6310,HS2022:0709.60,Cabai merah,6.5,tonnes,,,2026,,,Narrative text,Medium
+T0054,7371,6310,HS2022:0704.90,Kubis/kol,1.6,tonnes,,,2026,,,Narrative text,Medium
+T0055,7371,6310,HS2022:0709.99,Labu siam,1.5,tonnes,,,2026,,,Narrative text,Medium
+T0056,7371,6310,HS2022:0804.50,Mangga,5.0,tonnes,,,2026,,,Narrative text,Medium
+T0057,7371,6310,HS2022:0702.00,Tomat,2.5,tonnes,,,2026,,,Narrative text,Medium

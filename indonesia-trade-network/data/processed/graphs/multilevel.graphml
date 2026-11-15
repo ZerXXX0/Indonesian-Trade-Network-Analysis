@@ -1,0 +1,2705 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d14" for="edge" attr.name="trade_value" attr.type="double"/>
+<key id="d13" for="edge" attr.name="value_currency" attr.type="string"/>
+<key id="d12" for="edge" attr.name="trade_volume" attr.type="double"/>
+<key id="d11" for="edge" attr.name="volume_unit" attr.type="string"/>
+<key id="d10" for="edge" attr.name="year" attr.type="double"/>
+<key id="d9" for="edge" attr.name="extraction_confidence" attr.type="string"/>
+<key id="d8" for="edge" attr.name="commodity_name" attr.type="string"/>
+<key id="d7" for="edge" attr.name="edge_id" attr.type="string"/>
+<key id="d6" for="edge" attr.name="layer" attr.type="string"/>
+<key id="d5" for="node" attr.name="lat" attr.type="double"/>
+<key id="d4" for="node" attr.name="lon" attr.type="double"/>
+<key id="d3" for="node" attr.name="parent_province" attr.type="string"/>
+<key id="d2" for="node" attr.name="island_group" attr.type="string"/>
+<key id="d1" for="node" attr.name="level" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="directed"><node id="3175">
+  <data key="d0">Kota Administrasi Jakarta Timur</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">31</data>
+  <data key="d4">106.9</data>
+  <data key="d5">-6.225</data>
+</node>
+<node id="3210">
+  <data key="d0">Kabupaten Majalengka</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">32</data>
+  <data key="d4">108.27879</data>
+  <data key="d5">-6.80736</data>
+</node>
+<node id="3212">
+  <data key="d0">Kabupaten Indramayu</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">32</data>
+  <data key="d4">108.17647</data>
+  <data key="d5">-6.44182</data>
+</node>
+<node id="3307">
+  <data key="d0">Kabupaten Wonosobo</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">33</data>
+  <data key="d4">109.92096</data>
+  <data key="d5">-7.3998</data>
+</node>
+<node id="3309">
+  <data key="d0">Kabupaten Boyolali</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">33</data>
+  <data key="d4">110.70387</data>
+  <data key="d5">-7.38721</data>
+</node>
+<node id="3321">
+  <data key="d0">Kabupaten Demak</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">33</data>
+  <data key="d4">110.62767</data>
+  <data key="d5">-6.9231</data>
+</node>
+<node id="3323">
+  <data key="d0">Kabupaten Temanggung</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">33</data>
+  <data key="d4">110.12166</data>
+  <data key="d5">-7.23976</data>
+</node>
+<node id="3324">
+  <data key="d0">Kabupaten Kendal</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">33</data>
+  <data key="d4">110.13748</data>
+  <data key="d5">-7.0191</data>
+</node>
+<node id="3329">
+  <data key="d0">Kabupaten Brebes</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">33</data>
+  <data key="d4">108.88814</data>
+  <data key="d5">-7.05207</data>
+</node>
+<node id="3404">
+  <data key="d0">Kabupaten Sleman</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">34</data>
+  <data key="d4">110.38129</data>
+  <data key="d5">-7.68942</data>
+</node>
+<node id="3508">
+  <data key="d0">Kabupaten Lumajang</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">35</data>
+  <data key="d4">113.14367</data>
+  <data key="d5">-8.12378</data>
+</node>
+<node id="3509">
+  <data key="d0">Kabupaten Jember</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">35</data>
+  <data key="d4">113.62785</data>
+  <data key="d5">-8.26332</data>
+</node>
+<node id="3510">
+  <data key="d0">Kabupaten Banyuwangi</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">35</data>
+  <data key="d4">114.14158</data>
+  <data key="d5">-8.33257</data>
+</node>
+<node id="3515">
+  <data key="d0">Kabupaten Sidoarjo</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">35</data>
+  <data key="d4">112.65939</data>
+  <data key="d5">-7.45398</data>
+</node>
+<node id="3517">
+  <data key="d0">Kabupaten Jombang</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">35</data>
+  <data key="d4">112.2413</data>
+  <data key="d5">-7.56146</data>
+</node>
+<node id="3518">
+  <data key="d0">Kabupaten Nganjuk</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">35</data>
+  <data key="d4">111.94651</data>
+  <data key="d5">-7.61502</data>
+</node>
+<node id="3522">
+  <data key="d0">Kabupaten Bojonegoro</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">35</data>
+  <data key="d4">111.81462</data>
+  <data key="d5">-7.22787</data>
+</node>
+<node id="3524">
+  <data key="d0">Kabupaten Lamongan</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">35</data>
+  <data key="d4">112.32819</data>
+  <data key="d5">-7.12293</data>
+</node>
+<node id="3525">
+  <data key="d0">Kabupaten Gresik</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">35</data>
+  <data key="d4">112.651</data>
+  <data key="d5">-7.157</data>
+</node>
+<node id="3529">
+  <data key="d0">Kabupaten Sumenep</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">35</data>
+  <data key="d4">113.83767</data>
+  <data key="d5">-6.99918</data>
+</node>
+<node id="3578">
+  <data key="d0">Kota Surabaya</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Java</data>
+  <data key="d3">35</data>
+  <data key="d4">112.73777</data>
+  <data key="d5">-7.24628</data>
+</node>
+<node id="6310">
+  <data key="d0">Kabupaten Tanah Bumbu</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Kalimantan</data>
+  <data key="d3">63</data>
+  <data key="d4">115.70639</data>
+  <data key="d5">-3.44733</data>
+</node>
+<node id="7103">
+  <data key="d0">Kabupaten Kepulauan Sangihe</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Sulawesi</data>
+  <data key="d3">71</data>
+  <data key="d4">125.54656</data>
+  <data key="d5">3.55271</data>
+</node>
+<node id="7104">
+  <data key="d0">Kabupaten Kepulauan Talaud</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Sulawesi</data>
+  <data key="d3">71</data>
+  <data key="d4">126.81355</data>
+  <data key="d5">4.26949</data>
+</node>
+<node id="7109">
+  <data key="d0">Kabupaten Kep. Siau Tagulandang Biaro</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Sulawesi</data>
+  <data key="d3">71</data>
+  <data key="d4">125.36162</data>
+  <data key="d5">2.74447</data>
+</node>
+<node id="7171">
+  <data key="d0">Kota Manado</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Sulawesi</data>
+  <data key="d3">71</data>
+  <data key="d4">124.84077</data>
+  <data key="d5">1.49004</data>
+</node>
+<node id="7371">
+  <data key="d0">Kota Makassar</data>
+  <data key="d1">kabupaten_kota</data>
+  <data key="d2">Sulawesi</data>
+  <data key="d3">73</data>
+  <data key="d4">119.41243</data>
+  <data key="d5">-5.1343</data>
+</node>
+<node id="11">
+  <data key="d0">Aceh</data>
+  <data key="d1">province</data>
+  <data key="d2">Sumatra</data>
+  <data key="d3"></data>
+  <data key="d4">95.32</data>
+  <data key="d5">5.55</data>
+</node>
+<node id="12">
+  <data key="d0">Sumatera Utara</data>
+  <data key="d1">province</data>
+  <data key="d2">Sumatra</data>
+  <data key="d3"></data>
+  <data key="d4">98.67</data>
+  <data key="d5">3.59</data>
+</node>
+<node id="13">
+  <data key="d0">Sumatera Barat</data>
+  <data key="d1">province</data>
+  <data key="d2">Sumatra</data>
+  <data key="d3"></data>
+  <data key="d4">100.35</data>
+  <data key="d5">-0.95</data>
+</node>
+<node id="14">
+  <data key="d0">Riau</data>
+  <data key="d1">province</data>
+  <data key="d2">Sumatra</data>
+  <data key="d3"></data>
+  <data key="d4">101.45</data>
+  <data key="d5">0.51</data>
+</node>
+<node id="15">
+  <data key="d0">Jambi</data>
+  <data key="d1">province</data>
+  <data key="d2">Sumatra</data>
+  <data key="d3"></data>
+  <data key="d4">103.61</data>
+  <data key="d5">-1.61</data>
+</node>
+<node id="16">
+  <data key="d0">Sumatera Selatan</data>
+  <data key="d1">province</data>
+  <data key="d2">Sumatra</data>
+  <data key="d3"></data>
+  <data key="d4">104.76</data>
+  <data key="d5">-2.98</data>
+</node>
+<node id="17">
+  <data key="d0">Bengkulu</data>
+  <data key="d1">province</data>
+  <data key="d2">Sumatra</data>
+  <data key="d3"></data>
+  <data key="d4">102.26</data>
+  <data key="d5">-3.8</data>
+</node>
+<node id="18">
+  <data key="d0">Lampung</data>
+  <data key="d1">province</data>
+  <data key="d2">Sumatra</data>
+  <data key="d3"></data>
+  <data key="d4">105.26</data>
+  <data key="d5">-5.43</data>
+</node>
+<node id="19">
+  <data key="d0">Kepulauan Bangka Belitung</data>
+  <data key="d1">province</data>
+  <data key="d2">Sumatra</data>
+  <data key="d3"></data>
+  <data key="d4">106.11</data>
+  <data key="d5">-2.13</data>
+</node>
+<node id="21">
+  <data key="d0">Kepulauan Riau</data>
+  <data key="d1">province</data>
+  <data key="d2">Sumatra</data>
+  <data key="d3"></data>
+  <data key="d4">104.45</data>
+  <data key="d5">0.92</data>
+</node>
+<node id="31">
+  <data key="d0">Daerah Khusus Ibukota Jakarta</data>
+  <data key="d1">province</data>
+  <data key="d2">Java</data>
+  <data key="d3"></data>
+  <data key="d4">106.85</data>
+  <data key="d5">-6.05</data>
+</node>
+<node id="32">
+  <data key="d0">Jawa Barat</data>
+  <data key="d1">province</data>
+  <data key="d2">Java</data>
+  <data key="d3"></data>
+  <data key="d4">107.75</data>
+  <data key="d5">-7.05</data>
+</node>
+<node id="33">
+  <data key="d0">Jawa Tengah</data>
+  <data key="d1">province</data>
+  <data key="d2">Java</data>
+  <data key="d3"></data>
+  <data key="d4">110.42</data>
+  <data key="d5">-6.99</data>
+</node>
+<node id="34">
+  <data key="d0">Daerah Istimewa Yogyakarta</data>
+  <data key="d1">province</data>
+  <data key="d2">Java</data>
+  <data key="d3"></data>
+  <data key="d4">110.37</data>
+  <data key="d5">-7.8</data>
+</node>
+<node id="35">
+  <data key="d0">Jawa Timur</data>
+  <data key="d1">province</data>
+  <data key="d2">Java</data>
+  <data key="d3"></data>
+  <data key="d4">112.75</data>
+  <data key="d5">-7.25</data>
+</node>
+<node id="36">
+  <data key="d0">Banten</data>
+  <data key="d1">province</data>
+  <data key="d2">Java</data>
+  <data key="d3"></data>
+  <data key="d4">105.8</data>
+  <data key="d5">-6.4</data>
+</node>
+<node id="51">
+  <data key="d0">Bali</data>
+  <data key="d1">province</data>
+  <data key="d2">Bali-Nusa Tenggara</data>
+  <data key="d3"></data>
+  <data key="d4">115.22</data>
+  <data key="d5">-8.65</data>
+</node>
+<node id="52">
+  <data key="d0">Nusa Tenggara Barat</data>
+  <data key="d1">province</data>
+  <data key="d2">Bali-Nusa Tenggara</data>
+  <data key="d3"></data>
+  <data key="d4">116.12</data>
+  <data key="d5">-8.58</data>
+</node>
+<node id="53">
+  <data key="d0">Nusa Tenggara Timur</data>
+  <data key="d1">province</data>
+  <data key="d2">Bali-Nusa Tenggara</data>
+  <data key="d3"></data>
+  <data key="d4">123.61</data>
+  <data key="d5">-10.18</data>
+</node>
+<node id="61">
+  <data key="d0">Kalimantan Barat</data>
+  <data key="d1">province</data>
+  <data key="d2">Kalimantan</data>
+  <data key="d3"></data>
+  <data key="d4">109.33</data>
+  <data key="d5">-0.03</data>
+</node>
+<node id="62">
+  <data key="d0">Kalimantan Tengah</data>
+  <data key="d1">province</data>
+  <data key="d2">Kalimantan</data>
+  <data key="d3"></data>
+  <data key="d4">113.92</data>
+  <data key="d5">-2.21</data>
+</node>
+<node id="63">
+  <data key="d0">Kalimantan Selatan</data>
+  <data key="d1">province</data>
+  <data key="d2">Kalimantan</data>
+  <data key="d3"></data>
+  <data key="d4">114.83</data>
+  <data key="d5">-3.44</data>
+</node>
+<node id="64">
+  <data key="d0">Kalimantan Timur</data>
+  <data key="d1">province</data>
+  <data key="d2">Kalimantan</data>
+  <data key="d3"></data>
+  <data key="d4">117.15</data>
+  <data key="d5">-0.5</data>
+</node>
+<node id="65">
+  <data key="d0">Kalimantan Utara</data>
+  <data key="d1">province</data>
+  <data key="d2">Kalimantan</data>
+  <data key="d3"></data>
+  <data key="d4">117.36</data>
+  <data key="d5">2.84</data>
+</node>
+<node id="71">
+  <data key="d0">Sulawesi Utara</data>
+  <data key="d1">province</data>
+  <data key="d2">Sulawesi</data>
+  <data key="d3"></data>
+  <data key="d4">124.84</data>
+  <data key="d5">1.47</data>
+</node>
+<node id="72">
+  <data key="d0">Sulawesi Tengah</data>
+  <data key="d1">province</data>
+  <data key="d2">Sulawesi</data>
+  <data key="d3"></data>
+  <data key="d4">119.87</data>
+  <data key="d5">-0.9</data>
+</node>
+<node id="73">
+  <data key="d0">Sulawesi Selatan</data>
+  <data key="d1">province</data>
+  <data key="d2">Sulawesi</data>
+  <data key="d3"></data>
+  <data key="d4">119.43</data>
+  <data key="d5">-5.15</data>
+</node>
+<node id="74">
+  <data key="d0">Sulawesi Tenggara</data>
+  <data key="d1">province</data>
+  <data key="d2">Sulawesi</data>
+  <data key="d3"></data>
+  <data key="d4">122.51</data>
+  <data key="d5">-3.97</data>
+</node>
+<node id="75">
+  <data key="d0">Gorontalo</data>
+  <data key="d1">province</data>
+  <data key="d2">Sulawesi</data>
+  <data key="d3"></data>
+  <data key="d4">123.06</data>
+  <data key="d5">0.54</data>
+</node>
+<node id="76">
+  <data key="d0">Sulawesi Barat</data>
+  <data key="d1">province</data>
+  <data key="d2">Sulawesi</data>
+  <data key="d3"></data>
+  <data key="d4">118.89</data>
+  <data key="d5">-2.68</data>
+</node>
+<node id="81">
+  <data key="d0">Maluku</data>
+  <data key="d1">province</data>
+  <data key="d2">Maluku</data>
+  <data key="d3"></data>
+  <data key="d4">128.18</data>
+  <data key="d5">-3.7</data>
+</node>
+<node id="82">
+  <data key="d0">Maluku Utara</data>
+  <data key="d1">province</data>
+  <data key="d2">Maluku</data>
+  <data key="d3"></data>
+  <data key="d4">127.57</data>
+  <data key="d5">0.73</data>
+</node>
+<node id="91">
+  <data key="d0">Papua</data>
+  <data key="d1">province</data>
+  <data key="d2">Papua</data>
+  <data key="d3"></data>
+  <data key="d4">140.72</data>
+  <data key="d5">-2.53</data>
+</node>
+<node id="92">
+  <data key="d0">Papua Barat</data>
+  <data key="d1">province</data>
+  <data key="d2">Papua</data>
+  <data key="d3"></data>
+  <data key="d4">134.06</data>
+  <data key="d5">-0.86</data>
+</node>
+<node id="93">
+  <data key="d0">Papua Selatan</data>
+  <data key="d1">province</data>
+  <data key="d2">Papua</data>
+  <data key="d3"></data>
+  <data key="d4">140.4</data>
+  <data key="d5">-8.49</data>
+</node>
+<node id="94">
+  <data key="d0">Papua Tengah</data>
+  <data key="d1">province</data>
+  <data key="d2">Papua</data>
+  <data key="d3"></data>
+  <data key="d4">135.5</data>
+  <data key="d5">-3.37</data>
+</node>
+<node id="95">
+  <data key="d0">Papua Pegunungan</data>
+  <data key="d1">province</data>
+  <data key="d2">Papua</data>
+  <data key="d3"></data>
+  <data key="d4">138.95</data>
+  <data key="d5">-4.1</data>
+</node>
+<node id="96">
+  <data key="d0">Papua Barat Daya</data>
+  <data key="d1">province</data>
+  <data key="d2">Papua</data>
+  <data key="d3"></data>
+  <data key="d4">131.25</data>
+  <data key="d5">-0.88</data>
+</node>
+<edge source="3175" target="31" id="M0001">
+  <data key="d6">part_of</data>
+  <data key="d7">M0001</data>
+</edge>
+<edge source="3210" target="3175" id="T0001">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0001</data>
+  <data key="d8">Bawang merah</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2016.0</data>
+</edge>
+<edge source="3210" target="32" id="M0002">
+  <data key="d6">part_of</data>
+  <data key="d7">M0002</data>
+</edge>
+<edge source="3212" target="3175" id="T0002">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0002</data>
+  <data key="d8">Bawang merah</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2016.0</data>
+</edge>
+<edge source="3212" target="32" id="M0003">
+  <data key="d6">part_of</data>
+  <data key="d7">M0003</data>
+</edge>
+<edge source="3307" target="3175" id="T0003">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0003</data>
+  <data key="d8">Cabai</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="3307" target="33" id="M0004">
+  <data key="d6">part_of</data>
+  <data key="d7">M0004</data>
+</edge>
+<edge source="3309" target="3175" id="T0004">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0004</data>
+  <data key="d8">Cabai</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="3309" target="33" id="M0005">
+  <data key="d6">part_of</data>
+  <data key="d7">M0005</data>
+</edge>
+<edge source="3321" target="3175" id="T0005">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0005</data>
+  <data key="d8">Bawang merah</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2016.0</data>
+</edge>
+<edge source="3321" target="33" id="M0006">
+  <data key="d6">part_of</data>
+  <data key="d7">M0006</data>
+</edge>
+<edge source="3323" target="3175" id="T0006">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0006</data>
+  <data key="d8">Cabai</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2023.0</data>
+</edge>
+<edge source="3323" target="3175" id="T0007">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0007</data>
+  <data key="d8">Cabai</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="3323" target="33" id="M0007">
+  <data key="d6">part_of</data>
+  <data key="d7">M0007</data>
+</edge>
+<edge source="3324" target="3175" id="T0008">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0008</data>
+  <data key="d8">Bawang merah</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2016.0</data>
+</edge>
+<edge source="3324" target="33" id="M0008">
+  <data key="d6">part_of</data>
+  <data key="d7">M0008</data>
+</edge>
+<edge source="3329" target="3175" id="T0009">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0009</data>
+  <data key="d8">Bawang merah</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2016.0</data>
+</edge>
+<edge source="3329" target="33" id="M0009">
+  <data key="d6">part_of</data>
+  <data key="d7">M0009</data>
+</edge>
+<edge source="3404" target="3175" id="T0010">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0010</data>
+  <data key="d8">Cabai</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="3404" target="34" id="M0010">
+  <data key="d6">part_of</data>
+  <data key="d7">M0010</data>
+</edge>
+<edge source="3508" target="3175" id="T0011">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0011</data>
+  <data key="d8">Bawang merah</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2016.0</data>
+</edge>
+<edge source="3508" target="3578" id="T0012">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0012</data>
+  <data key="d8">Daging ayam ras</data>
+  <data key="d9">High</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3508" target="3578" id="T0013">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0013</data>
+  <data key="d8">Ikan</data>
+  <data key="d9">High</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3508" target="35" id="M0011">
+  <data key="d6">part_of</data>
+  <data key="d7">M0011</data>
+</edge>
+<edge source="3509" target="3578" id="T0014">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0014</data>
+  <data key="d8">Beras</data>
+  <data key="d9">High</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3509" target="3578" id="T0015">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0015</data>
+  <data key="d8">Ikan</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3509" target="35" id="M0012">
+  <data key="d6">part_of</data>
+  <data key="d7">M0012</data>
+</edge>
+<edge source="3510" target="3175" id="T0016">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0016</data>
+  <data key="d8">Cabai</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="3510" target="3578" id="T0017">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0017</data>
+  <data key="d8">Beras</data>
+  <data key="d9">High</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3510" target="3578" id="T0018">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0018</data>
+  <data key="d8">Ikan</data>
+  <data key="d9">High</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3510" target="35" id="M0013">
+  <data key="d6">part_of</data>
+  <data key="d7">M0013</data>
+</edge>
+<edge source="3515" target="3578" id="T0019">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0019</data>
+  <data key="d8">Beras</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3515" target="3578" id="T0020">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0020</data>
+  <data key="d8">Ikan</data>
+  <data key="d9">High</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3515" target="35" id="M0014">
+  <data key="d6">part_of</data>
+  <data key="d7">M0014</data>
+</edge>
+<edge source="3517" target="3175" id="T0021">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0021</data>
+  <data key="d8">Cabai</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="3517" target="35" id="M0015">
+  <data key="d6">part_of</data>
+  <data key="d7">M0015</data>
+</edge>
+<edge source="3518" target="3578" id="T0022">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0022</data>
+  <data key="d8">Bawang merah</data>
+  <data key="d9">High</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3518" target="3578" id="T0023">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0023</data>
+  <data key="d8">Bawang merah</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="3518" target="3578" id="T0024">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0024</data>
+  <data key="d8">Bawang putih</data>
+  <data key="d9">High</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3518" target="3578" id="T0025">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0025</data>
+  <data key="d8">Daging sapi</data>
+  <data key="d9">High</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3518" target="35" id="M0016">
+  <data key="d6">part_of</data>
+  <data key="d7">M0016</data>
+</edge>
+<edge source="3522" target="3578" id="T0026">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0026</data>
+  <data key="d8">Beras</data>
+  <data key="d9">High</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3522" target="3578" id="T0027">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0027</data>
+  <data key="d8">Daging ayam ras</data>
+  <data key="d9">High</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3522" target="35" id="M0017">
+  <data key="d6">part_of</data>
+  <data key="d7">M0017</data>
+</edge>
+<edge source="3524" target="3578" id="T0028">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0028</data>
+  <data key="d8">Beras</data>
+  <data key="d9">High</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3524" target="3578" id="T0029">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0029</data>
+  <data key="d8">Daging ayam ras</data>
+  <data key="d9">High</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3524" target="35" id="M0018">
+  <data key="d6">part_of</data>
+  <data key="d7">M0018</data>
+</edge>
+<edge source="3525" target="3578" id="T0030">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0030</data>
+  <data key="d8">Daging ayam ras</data>
+  <data key="d9">High</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3525" target="3578" id="T0031">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0031</data>
+  <data key="d8">Ikan</data>
+  <data key="d9">High</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3525" target="35" id="M0019">
+  <data key="d6">part_of</data>
+  <data key="d7">M0019</data>
+</edge>
+<edge source="3529" target="3578" id="T0032">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0032</data>
+  <data key="d8">Ikan</data>
+  <data key="d9">High</data>
+  <data key="d10">2021.0</data>
+</edge>
+<edge source="3529" target="35" id="M0020">
+  <data key="d6">part_of</data>
+  <data key="d7">M0020</data>
+</edge>
+<edge source="3578" target="35" id="M0021">
+  <data key="d6">part_of</data>
+  <data key="d7">M0021</data>
+</edge>
+<edge source="6310" target="63" id="M0022">
+  <data key="d6">part_of</data>
+  <data key="d7">M0022</data>
+</edge>
+<edge source="7103" target="71" id="M0023">
+  <data key="d6">part_of</data>
+  <data key="d7">M0023</data>
+</edge>
+<edge source="7104" target="71" id="M0024">
+  <data key="d6">part_of</data>
+  <data key="d7">M0024</data>
+</edge>
+<edge source="7109" target="71" id="M0025">
+  <data key="d6">part_of</data>
+  <data key="d7">M0025</data>
+</edge>
+<edge source="7171" target="7103" id="T0033">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0033</data>
+  <data key="d8">Bawang merah</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7103" id="T0034">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0034</data>
+  <data key="d8">Bawang putih</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7103" id="T0035">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0035</data>
+  <data key="d8">Beras</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7103" id="T0036">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0036</data>
+  <data key="d8">Gula pasir</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7103" id="T0037">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0037</data>
+  <data key="d8">Minyak goreng</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7103" id="T0038">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0038</data>
+  <data key="d8">Telur</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7104" id="T0039">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0039</data>
+  <data key="d8">Bawang merah</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7104" id="T0040">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0040</data>
+  <data key="d8">Bawang putih</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7104" id="T0041">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0041</data>
+  <data key="d8">Beras</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7104" id="T0042">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0042</data>
+  <data key="d8">Gula pasir</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7104" id="T0043">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0043</data>
+  <data key="d8">Minyak goreng</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7104" id="T0044">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0044</data>
+  <data key="d8">Telur</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7109" id="T0045">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0045</data>
+  <data key="d8">Bawang merah</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7109" id="T0046">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0046</data>
+  <data key="d8">Bawang putih</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7109" id="T0047">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0047</data>
+  <data key="d8">Beras</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7109" id="T0048">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0048</data>
+  <data key="d8">Gula pasir</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7109" id="T0049">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0049</data>
+  <data key="d8">Minyak goreng</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="7109" id="T0050">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0050</data>
+  <data key="d8">Telur</data>
+  <data key="d9">Medium</data>
+  <data key="d10">2025.0</data>
+</edge>
+<edge source="7171" target="71" id="M0026">
+  <data key="d6">part_of</data>
+  <data key="d7">M0026</data>
+</edge>
+<edge source="7371" target="6310" id="T0051">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0051</data>
+  <data key="d8">Bawang merah</data>
+  <data key="d11">tonnes</data>
+  <data key="d9">Medium</data>
+  <data key="d12">165.0</data>
+  <data key="d10">2026.0</data>
+</edge>
+<edge source="7371" target="6310" id="T0052">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0052</data>
+  <data key="d8">Cabai</data>
+  <data key="d11">tonnes</data>
+  <data key="d9">Medium</data>
+  <data key="d12">5.0</data>
+  <data key="d10">2026.0</data>
+</edge>
+<edge source="7371" target="6310" id="T0053">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0053</data>
+  <data key="d8">Cabai merah</data>
+  <data key="d11">tonnes</data>
+  <data key="d9">Medium</data>
+  <data key="d12">6.5</data>
+  <data key="d10">2026.0</data>
+</edge>
+<edge source="7371" target="6310" id="T0054">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0054</data>
+  <data key="d8">Kubis/kol</data>
+  <data key="d11">tonnes</data>
+  <data key="d9">Medium</data>
+  <data key="d12">1.6</data>
+  <data key="d10">2026.0</data>
+</edge>
+<edge source="7371" target="6310" id="T0055">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0055</data>
+  <data key="d8">Labu siam</data>
+  <data key="d11">tonnes</data>
+  <data key="d9">Medium</data>
+  <data key="d12">1.5</data>
+  <data key="d10">2026.0</data>
+</edge>
+<edge source="7371" target="6310" id="T0056">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0056</data>
+  <data key="d8">Mangga</data>
+  <data key="d11">tonnes</data>
+  <data key="d9">Medium</data>
+  <data key="d12">5.0</data>
+  <data key="d10">2026.0</data>
+</edge>
+<edge source="7371" target="6310" id="T0057">
+  <data key="d6">kab_trade</data>
+  <data key="d7">T0057</data>
+  <data key="d8">Tomat</data>
+  <data key="d11">tonnes</data>
+  <data key="d9">Medium</data>
+  <data key="d12">2.5</data>
+  <data key="d10">2026.0</data>
+</edge>
+<edge source="7371" target="73" id="M0027">
+  <data key="d6">part_of</data>
+  <data key="d7">M0027</data>
+</edge>
+<edge source="11" target="12" id="PV0001">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0001</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">17580.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="11" target="31" id="PV0002">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0002</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">3.8</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="11" target="32" id="PV0003">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0003</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">5.4</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="12" target="11" id="PV0004">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0004</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">137990.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="12" target="14" id="PV0005">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0005</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">63620.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="12" target="32" id="PV0006">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0006</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">3160.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="12" target="91" id="PV0007">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0007</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">692.21</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="13" target="12" id="PV0008">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0008</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1760.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="13" target="14" id="PV0009">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0009</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">4520.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="13" target="17" id="PV0010">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0010</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1610.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="13" target="31" id="PV0011">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0011</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">2880.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="14" target="12" id="PV0012">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0012</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">4050.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="14" target="21" id="PV0013">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0013</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">9670.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="14" target="31" id="PV0014">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0014</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">16080.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="14" target="33" id="PV0015">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0015</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">11230.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="15" target="12" id="PV0016">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0016</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1060.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="15" target="13" id="PV0017">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0017</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">4000.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="15" target="14" id="PV0018">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0018</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1750.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="16" target="15" id="PV0019">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0019</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">6980.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="16" target="17" id="PV0020">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0020</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">2800.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="16" target="18" id="PV0021">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0021</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">21090.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="16" target="19" id="PV0022">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0022</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1620.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="16" target="32" id="PV0023">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0023</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">6490.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="17" target="18" id="PV0024">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0024</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">3350.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="17" target="31" id="PV0025">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0025</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">7140.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="18" target="16" id="PV0026">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0026</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">1990.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="18" target="19" id="PV0027">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0027</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">542.67</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="18" target="31" id="PV0028">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0028</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">13040.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="18" target="32" id="PV0029">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0029</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">2190.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="19" target="31" id="PV0030">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0030</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1550.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="19" target="36" id="PV0031">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0031</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">983.84</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="19" target="61" id="PV0032">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0032</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">6910.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="21" target="31" id="PV0033">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0033</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">4870.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="21" target="36" id="PV0034">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0034</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1450.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="21" target="63" id="PV0035">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0035</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">826.57</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="11" id="PV0036">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0036</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">781.63</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="12" id="PV0037">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0037</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">6410.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="13" id="PV0038">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0038</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">3310.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="14" id="PV0039">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0039</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">11760.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="15" id="PV0040">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0040</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">2377.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="16" id="PV0041">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0041</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">21820.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="17" id="PV0042">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0042</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">915.51</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="18" id="PV0043">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0043</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">17720.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="19" id="PV0044">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0044</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">2900.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="21" id="PV0045">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0045</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">5900.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="32" id="PV0046">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0046</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">124250.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="33" id="PV0047">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0047</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">60800.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="34" id="PV0048">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0048</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">3160.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="35" id="PV0049">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0049</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">75050.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="36" id="PV0050">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0050</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">20290.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="51" id="PV0051">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0051</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">6820.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="53" id="PV0052">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0052</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">2050.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="61" id="PV0053">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0053</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">9650.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="64" id="PV0054">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0054</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">24010.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="65" id="PV0055">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0055</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">319.95</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="71" id="PV0056">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0056</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1320.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="72" id="PV0057">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0057</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">3810.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="73" id="PV0058">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0058</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">12890.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="75" id="PV0059">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0059</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">170.77</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="81" id="PV0060">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0060</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1050.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="82" id="PV0061">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0061</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1290.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="91" id="PV0062">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0062</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">730.43</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="92" id="PV0063">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0063</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">518.88</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="93" id="PV0064">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0064</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">155.85</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="94" id="PV0065">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0065</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">64.61</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="31" target="96" id="PV0066">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0066</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">180.39</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="32" target="16" id="PV0067">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0067</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">2120.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="32" target="31" id="PV0068">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0068</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">63540.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="32" target="33" id="PV0069">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0069</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">18880.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="32" target="35" id="PV0070">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0070</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">13970.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="32" target="36" id="PV0071">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0071</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">12760.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="33" target="18" id="PV0072">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0072</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">4900.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="33" target="31" id="PV0073">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0073</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">14310.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="33" target="32" id="PV0074">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0074</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">14390.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="33" target="34" id="PV0075">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0075</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">5920.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="33" target="35" id="PV0076">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0076</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">26210.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="33" target="64" id="PV0077">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0077</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">3020.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="34" target="31" id="PV0078">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0078</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">440.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="34" target="32" id="PV0079">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0079</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">390.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="34" target="33" id="PV0080">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0080</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">9310.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="11" id="PV0081">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0081</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">506.27</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="15" id="PV0082">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0082</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1790.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="31" id="PV0083">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0083</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">14160.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="32" id="PV0084">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0084</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">18510.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="33" id="PV0085">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0085</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">21830.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="34" id="PV0086">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0086</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1710.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="36" id="PV0087">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0087</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">3740.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="51" id="PV0088">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0088</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">5090.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="52" id="PV0089">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0089</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">3710.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="53" id="PV0090">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0090</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">5330.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="61" id="PV0091">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0091</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">5090.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="62" id="PV0092">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0092</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">2490.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="63" id="PV0093">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0093</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">3310.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="65" id="PV0094">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0094</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">550.72</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="74" id="PV0095">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0095</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1670.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="76" id="PV0096">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0096</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">157.65</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="81" id="PV0097">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0097</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">981.77</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="91" id="PV0098">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0098</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">298.4</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="92" id="PV0099">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0099</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">187.56</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="93" id="PV0100">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0100</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">886.77</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="94" id="PV0101">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0101</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">208.26</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="35" target="96" id="PV0102">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0102</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">596.33</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="36" target="31" id="PV0103">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0103</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">46920.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="36" target="32" id="PV0104">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0104</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">78650.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="36" target="33" id="PV0105">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0105</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">7370.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="51" target="31" id="PV0106">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0106</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">536.55</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="51" target="35" id="PV0107">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0107</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1320.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="51" target="52" id="PV0108">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0108</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">543.8</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="51" target="94" id="PV0109">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0109</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">41.73</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="52" target="35" id="PV0110">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0110</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">5390.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="52" target="51" id="PV0111">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0111</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">613.08</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="52" target="64" id="PV0112">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0112</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">408.41</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="53" target="35" id="PV0113">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0113</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">451.93</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="53" target="63" id="PV0114">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0114</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">111.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="53" target="73" id="PV0115">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0115</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">127.1</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="61" target="21" id="PV0116">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0116</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">2610.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="61" target="31" id="PV0117">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0117</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">4530.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="61" target="62" id="PV0118">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0118</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">4320.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="62" target="35" id="PV0119">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0119</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">11700.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="62" target="63" id="PV0120">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0120</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">4250.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="62" target="64" id="PV0121">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0121</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">4660.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="63" target="31" id="PV0122">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0122</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">6110.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="63" target="35" id="PV0123">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0123</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">7670.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="63" target="52" id="PV0124">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0124</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1630.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="63" target="62" id="PV0125">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0125</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">6650.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="64" target="31" id="PV0126">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0126</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">27570.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="64" target="33" id="PV0127">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0127</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">44720.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="64" target="35" id="PV0128">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0128</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">17350.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="64" target="51" id="PV0129">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0129</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">3360.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="64" target="52" id="PV0130">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0130</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">9000.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="64" target="65" id="PV0131">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0131</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">2090.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="64" target="71" id="PV0132">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0132</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1770.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="64" target="73" id="PV0133">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0133</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1700.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="64" target="74" id="PV0134">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0134</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1630.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="65" target="35" id="PV0135">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0135</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">10280.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="65" target="64" id="PV0136">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0136</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">2220.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="65" target="82" id="PV0137">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0137</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">2800.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="71" target="31" id="PV0138">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0138</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">9610.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="71" target="35" id="PV0139">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0139</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">428.39</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="71" target="75" id="PV0140">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0140</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">667.16</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="72" target="53" id="PV0141">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0141</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">4660.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="72" target="71" id="PV0142">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0142</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1540.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="72" target="75" id="PV0143">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0143</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">854.91</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="72" target="76" id="PV0144">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0144</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1670.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="73" target="31" id="PV0145">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0145</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">2350.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="73" target="72" id="PV0146">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0146</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">6510.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="73" target="74" id="PV0147">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0147</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">2180.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="73" target="76" id="PV0148">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0148</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">2970.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="73" target="81" id="PV0149">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0149</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">74.79</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="73" target="93" id="PV0150">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0150</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">33.77</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="74" target="35" id="PV0151">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0151</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">36510.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="74" target="72" id="PV0152">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0152</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">3800.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="74" target="82" id="PV0153">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0153</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">1670.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="75" target="13" id="PV0154">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0154</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">184.03</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="75" target="71" id="PV0155">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0155</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">325.8</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="75" target="73" id="PV0156">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0156</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">361.16</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="76" target="63" id="PV0157">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0157</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">162.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="76" target="72" id="PV0158">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0158</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">3280.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="76" target="73" id="PV0159">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0159</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">1700.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="81" target="31" id="PV0160">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0160</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">55.51</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="81" target="35" id="PV0161">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0161</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1380.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="81" target="92" id="PV0162">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0162</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">54.67</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="82" target="64" id="PV0163">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0163</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1450.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="82" target="71" id="PV0164">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0164</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">641.18</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="82" target="74" id="PV0165">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0165</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">792.74</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="91" target="31" id="PV0166">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0166</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">162.99</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="91" target="63" id="PV0167">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0167</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">40.5</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="91" target="95" id="PV0168">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0168</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">28.13</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="92" target="35" id="PV0169">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0169</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">493.59</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="92" target="73" id="PV0170">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0170</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">34.81</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="92" target="96" id="PV0171">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0171</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">227.56</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="93" target="16" id="PV0172">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0172</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">1040.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="93" target="35" id="PV0173">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0173</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">2980.0</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="93" target="63" id="PV0174">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0174</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">556.76</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="93" target="95" id="PV0175">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0175</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">7.2</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="94" target="92" id="PV0176">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0176</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">0.27</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="94" target="93" id="PV0177">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0177</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">0.037</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="94" target="95" id="PV0178">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0178</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">36.81</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="95" target="91" id="PV0179">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0179</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">0.072</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="95" target="94" id="PV0180">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0180</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">0.0048</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="96" target="35" id="PV0181">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0181</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">100.17</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="96" target="91" id="PV0182">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0182</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">Medium</data>
+  <data key="d14">276.48</data>
+  <data key="d10">2024.0</data>
+</edge>
+<edge source="96" target="92" id="PV0183">
+  <data key="d6">province_trade</data>
+  <data key="d7">PV0183</data>
+  <data key="d8">All commodities (total interregional trade)</data>
+  <data key="d13">IDR billion</data>
+  <data key="d9">High</data>
+  <data key="d14">79.08</data>
+  <data key="d10">2024.0</data>
+</edge>
+</graph></graphml>

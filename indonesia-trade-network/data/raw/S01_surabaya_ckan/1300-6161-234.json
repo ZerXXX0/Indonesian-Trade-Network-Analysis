@@ -1,0 +1,237 @@
+{
+ "retrieval_date": "2026-11-12",
+ "package_url": "https://opendata.surabaya.go.id/dataset/1300-6161-234",
+ "api_url": "https://ckan.surabaya.go.id/api/3/action/datastore_search?resource_id=57cf3e02-59e8-4cff-8f7b-c2397c649f9f",
+ "package": {
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "8e2a25e1-a9ca-48ec-81e7-4a35c90c0a1d",
+  "id": "001aaca1-5d27-4fbf-baf2-5c14518314df",
+  "isopen": false,
+  "license_id": null,
+  "license_title": null,
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2022-06-20T03:23:41.759894",
+  "metadata_modified": "2025-08-13T07:28:21.427561",
+  "name": "1300-6161-234",
+  "notes": null,
+  "num_resources": 1,
+  "num_tags": 3,
+  "organization": {
+   "id": "4af0beb8-f439-4a65-a28d-afd9e9a57087",
+   "name": "dkpp",
+   "title": "Dinas Ketahanan Pangan dan Pertanian",
+   "type": "organization",
+   "description": "",
+   "image_url": "2025-02-06-082526.320434Dinas-Ketahanan-Pangan-dan-Pertanian.jpg",
+   "created": "2021-11-15T15:42:33.041668",
+   "is_organization": true,
+   "approval_status": "approved",
+   "state": "active"
+  },
+  "owner_org": "4af0beb8-f439-4a65-a28d-afd9e9a57087",
+  "private": false,
+  "state": "active",
+  "title": "Jumlah komoditas bahan pangan yang diperoleh OD",
+  "type": "dataset",
+  "url": null,
+  "version": null,
+  "extras": [
+   {
+    "key": "Satuan",
+    "value": "jenis"
+   },
+   {
+    "key": "Tahun Realisasi",
+    "value": "2021"
+   },
+   {
+    "key": "Update Data",
+    "value": "2021-12-09 10:00:02"
+   },
+   {
+    "key": "Urusan",
+    "value": "Pangan"
+   }
+  ],
+  "groups": [
+   {
+    "description": "",
+    "display_name": "Pertanian dan Ketahanan Pangan",
+    "id": "abfe0f59-9cf1-4a52-bdf7-6f5053117d60",
+    "image_display_url": "https://ckan.surabaya.go.id/uploads/group/2022-05-18-034414.276458pertanian.png",
+    "name": "pertanian-dan-ketahanan-pangan",
+    "title": "Pertanian dan Ketahanan Pangan"
+   }
+  ],
+  "resources": [
+   {
+    "cache_last_updated": null,
+    "cache_url": null,
+    "created": "2022-06-20T03:23:42.371340",
+    "datastore_active": true,
+    "description": null,
+    "format": "CSV",
+    "hash": "",
+    "id": "57cf3e02-59e8-4cff-8f7b-c2397c649f9f",
+    "last_modified": "2022-06-20T03:23:42.343845",
+    "metadata_modified": "2025-08-13T07:11:27.815668",
+    "mimetype": "text/csv",
+    "mimetype_inner": null,
+    "name": "Jumlah komoditas bahan pangan yang diperoleh OD 2021",
+    "package_id": "001aaca1-5d27-4fbf-baf2-5c14518314df",
+    "position": 0,
+    "resource_type": null,
+    "size": 1512,
+    "state": "active",
+    "url": "https://ckan.surabaya.go.id/dataset/001aaca1-5d27-4fbf-baf2-5c14518314df/resource/57cf3e02-59e8-4cff-8f7b-c2397c649f9f/download/kode11300kode26161kode3234.csv",
+    "url_type": "upload"
+   }
+  ],
+  "tags": [
+   {
+    "display_name": "Penguatan",
+    "id": "dfb71a7b-be76-4672-8e8a-2b046e29b943",
+    "name": "Penguatan",
+    "state": "active",
+    "vocabulary_id": null
+   },
+   {
+    "display_name": "cadangan",
+    "id": "bd704554-1eb6-4113-bfd6-69be3982f949",
+    "name": "cadangan",
+    "state": "active",
+    "vocabulary_id": null
+   },
+   {
+    "display_name": "pangan",
+    "id": "5e210c00-4b73-461a-85a6-4a7f5e1f8781",
+    "name": "pangan",
+    "state": "active",
+    "vocabulary_id": null
+   }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+ },
+ "datastore": {
+  "include_total": true,
+  "limit": 1000,
+  "records_format": "objects",
+  "resource_id": "57cf3e02-59e8-4cff-8f7b-c2397c649f9f",
+  "total_estimation_threshold": null,
+  "records": [
+   {
+    "_id": 1,
+    "Jenis komoditas bahan pangan": "Probolinggo, Malang, Kediri, Blitar",
+    "Kebutuhan per kapita per tahun": "Asemrowo, Balongsari, Genteng, Kendangsari, Pabean, Pucang Anom, Simo, Tambahrejo, Tembok Dukuh, Wonokromo",
+    "Lokasi asal (origin)": "-",
+    "Lokasi tujuan pasar di Surabaya (destination)": "Cabe Rawit",
+    "Jumlah pasokan rata-rata per bulan (kg)": 2368768.909090909,
+    "Tindak lanjut kerjasama": "",
+    "Tahun": 6.8693
+   },
+   {
+    "_id": 2,
+    "Jenis komoditas bahan pangan": "Probolinggo, Malang, Kediri, Blitar",
+    "Kebutuhan per kapita per tahun": "Asemrowo, Balongsari, Genteng, Kendangsari, Pabean, Pucang Anom, Simo, Tambahrejo, Tembok Dukuh, Wonokromo",
+    "Lokasi asal (origin)": "-",
+    "Lokasi tujuan pasar di Surabaya (destination)": "Cabe Merah",
+    "Jumlah pasokan rata-rata per bulan (kg)": 2564843,
+    "Tindak lanjut kerjasama": "",
+    "Tahun": 3.7814
+   },
+   {
+    "_id": 3,
+    "Jenis komoditas bahan pangan": "Blitar, Malang, Kediri",
+    "Kebutuhan per kapita per tahun": "Asemrowo, Balongsari, Genteng, Kembang, Kendangsari, Keputran Selatan, Pabean, Pecindilan, Pucang Anom, Simo, Tambahrejo, Tembok Dukuh, Wonokromo",
+    "Lokasi asal (origin)": "-",
+    "Lokasi tujuan pasar di Surabaya (destination)": "Telor ayam ras",
+    "Jumlah pasokan rata-rata per bulan (kg)": 944452.1818181818,
+    "Tindak lanjut kerjasama": "",
+    "Tahun": 12.0377
+   },
+   {
+    "_id": 4,
+    "Jenis komoditas bahan pangan": "Blitar, Malang, Kediri",
+    "Kebutuhan per kapita per tahun": "Asemrowo, Balongsari, Genteng, Kendangsari, Pabean, Pucang Anom, Simo, Tambahrejo, Tembok Dukuh, Wonokromo",
+    "Lokasi asal (origin)": "-",
+    "Lokasi tujuan pasar di Surabaya (destination)": "Daging Itik",
+    "Jumlah pasokan rata-rata per bulan (kg)": 186382.18181818182,
+    "Tindak lanjut kerjasama": "",
+    "Tahun": 0.58
+   },
+   {
+    "_id": 5,
+    "Jenis komoditas bahan pangan": "Blitar, Malang, Kediri",
+    "Kebutuhan per kapita per tahun": "Asemrowo, Balongsari, Genteng, Kendangsari, Pabean, Pucang Anom, Simo, Tambahrejo, Tembok Dukuh, Wonokromo",
+    "Lokasi asal (origin)": "-",
+    "Lokasi tujuan pasar di Surabaya (destination)": "Daging Ayam Kampung",
+    "Jumlah pasokan rata-rata per bulan (kg)": 434682.7272727273,
+    "Tindak lanjut kerjasama": "",
+    "Tahun": 1.57
+   },
+   {
+    "_id": 6,
+    "Jenis komoditas bahan pangan": "Import (cina), Madura, Probolinggo, Nganjuk",
+    "Kebutuhan per kapita per tahun": "Asemrowo, Balongsari, Genteng, Kendangsari, Keputran Utara, Pabean, Pucang Anom, Simo, Tambahrejo, Tembodukuh, Wonokromo",
+    "Lokasi asal (origin)": "-",
+    "Lokasi tujuan pasar di Surabaya (destination)": "Bawang Putih",
+    "Jumlah pasokan rata-rata per bulan (kg)": 2532369.727272727,
+    "Tindak lanjut kerjasama": "",
+    "Tahun": 3.71
+   },
+   {
+    "_id": 7,
+    "Jenis komoditas bahan pangan": "Puger, Sidoarjo, Banyuwangi, Lumajang, Sumenep, Probolinggo, Gresik",
+    "Kebutuhan per kapita per tahun": "Balongsari, Genteng, Keputran Selatan, Pabean",
+    "Lokasi asal (origin)": "-",
+    "Lokasi tujuan pasar di Surabaya (destination)": "Ikan",
+    "Jumlah pasokan rata-rata per bulan (kg)": 2510807.1818181816,
+    "Tindak lanjut kerjasama": "",
+    "Tahun": 14.83
+   }
+  ],
+  "fields": [
+   {
+    "id": "_id",
+    "type": "int"
+   },
+   {
+    "id": "Jenis komoditas bahan pangan",
+    "type": "text"
+   },
+   {
+    "id": "Kebutuhan per kapita per tahun",
+    "type": "text"
+   },
+   {
+    "id": "Lokasi asal (origin)",
+    "type": "text"
+   },
+   {
+    "id": "Lokasi tujuan pasar di Surabaya (destination)",
+    "type": "text"
+   },
+   {
+    "id": "Jumlah pasokan rata-rata per bulan (kg)",
+    "type": "numeric"
+   },
+   {
+    "id": "Tindak lanjut kerjasama",
+    "type": "text"
+   },
+   {
+    "id": "Tahun",
+    "type": "numeric"
+   }
+  ],
+  "_links": {
+   "start": "/api/3/action/datastore_search?resource_id=57cf3e02-59e8-4cff-8f7b-c2397c649f9f&limit=1000",
+   "next": "/api/3/action/datastore_search?resource_id=57cf3e02-59e8-4cff-8f7b-c2397c649f9f&limit=1000&offset=1000"
+  },
+  "total": 7,
+  "total_was_estimated": false
+ }
+}

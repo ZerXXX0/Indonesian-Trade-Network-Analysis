@@ -1,0 +1,300 @@
+portal,query,count_or_error
+https://ckan.surabaya.go.id,asal,64
+https://ckan.surabaya.go.id,daerah asal,28
+https://ckan.surabaya.go.id,tujuan,67
+https://ckan.surabaya.go.id,pemasaran,6
+https://ckan.surabaya.go.id,pengiriman,0
+https://ckan.surabaya.go.id,pasokan,0
+https://ckan.surabaya.go.id,distribusi,ERR ReadTimeout
+https://data.jatengprov.go.id,asal,419
+https://data.jatengprov.go.id,daerah asal,184
+https://data.jatengprov.go.id,tujuan,468
+https://data.jatengprov.go.id,pemasaran,504
+https://data.jatengprov.go.id,pengiriman,124
+https://data.jatengprov.go.id,pasokan,37
+https://data.jatengprov.go.id,distribusi,1184
+https://data.jatengprov.go.id,antar daerah,54
+https://data.jatengprov.go.id,antar pulau,3
+https://data.jatengprov.go.id,lalu lintas ternak,360
+https://data.jatengprov.go.id,pemasukan ternak,31
+https://data.jatengprov.go.id,pengeluaran ternak,ERR HTTPError
+https://opendata.sumselprov.go.id,asal,5
+https://opendata.sumselprov.go.id,daerah asal,1
+https://opendata.sumselprov.go.id,tujuan,9
+https://opendata.sumselprov.go.id,pemasaran,2
+https://opendata.sumselprov.go.id,pengiriman,0
+https://opendata.sumselprov.go.id,pasokan,2
+https://opendata.sumselprov.go.id,distribusi,18
+https://opendata.sumselprov.go.id,antar daerah,4
+https://opendata.sumselprov.go.id,antar pulau,0
+https://opendata.sumselprov.go.id,lalu lintas ternak,2
+https://opendata.sumselprov.go.id,pemasukan ternak,0
+https://opendata.sumselprov.go.id,pengeluaran ternak,0
+https://opendata.sumselprov.go.id,perdagangan antar,1
+https://data.purbalinggakab.go.id,asal,10
+https://data.purbalinggakab.go.id,daerah asal,2
+https://data.purbalinggakab.go.id,tujuan,131
+https://data.purbalinggakab.go.id,pemasaran,17
+https://data.purbalinggakab.go.id,pengiriman,ERR ConnectTimeout
+https://data.beraukab.go.id,asal,5
+https://data.beraukab.go.id,daerah asal,0
+https://data.beraukab.go.id,tujuan,1
+https://data.beraukab.go.id,pemasaran,2
+https://data.beraukab.go.id,pengiriman,0
+https://data.beraukab.go.id,pasokan,2
+https://data.beraukab.go.id,distribusi,9
+https://data.beraukab.go.id,antar daerah,0
+https://data.beraukab.go.id,antar pulau,0
+https://data.beraukab.go.id,lalu lintas ternak,3
+https://data.beraukab.go.id,pemasukan ternak,0
+https://data.beraukab.go.id,pengeluaran ternak,0
+https://data.beraukab.go.id,perdagangan antar,0
+https://satudata.asahankab.go.id,asal,4
+https://satudata.asahankab.go.id,daerah asal,2
+https://satudata.asahankab.go.id,tujuan,27
+https://satudata.asahankab.go.id,pemasaran,0
+https://satudata.asahankab.go.id,pengiriman,0
+https://satudata.asahankab.go.id,pasokan,1
+https://satudata.asahankab.go.id,distribusi,1
+https://satudata.asahankab.go.id,antar daerah,1
+https://satudata.asahankab.go.id,antar pulau,0
+https://satudata.asahankab.go.id,lalu lintas ternak,3
+https://satudata.asahankab.go.id,pemasukan ternak,1
+https://satudata.asahankab.go.id,pengeluaran ternak,0
+https://satudata.asahankab.go.id,perdagangan antar,1
+https://data.semarangkota.go.id,asal,ERR HTTPError
+https://data.jogjaprov.go.id,asal,ERR ConnectionError
+https://data.ntbprov.go.id,asal,ERR HTTPError
+https://data.kalbarprov.go.id,asal,54
+https://data.kalbarprov.go.id,daerah asal,4
+https://data.kalbarprov.go.id,tujuan,73
+https://data.kalbarprov.go.id,pemasaran,25
+https://data.kalbarprov.go.id,pengiriman,12
+https://data.kalbarprov.go.id,pasokan,39
+https://data.kalbarprov.go.id,distribusi,179
+https://data.kalbarprov.go.id,antar daerah,10
+https://data.kalbarprov.go.id,antar pulau,3
+https://data.kalbarprov.go.id,lalu lintas ternak,15
+https://data.kalbarprov.go.id,pemasukan ternak,0
+https://data.kalbarprov.go.id,pengeluaran ternak,0
+https://data.kalbarprov.go.id,perdagangan antar,2
+https://opendata.bantenprov.go.id,asal,ERR ConnectionError
+https://data.kaltimprov.go.id,asal,39
+https://data.kaltimprov.go.id,daerah asal,16
+https://data.kaltimprov.go.id,tujuan,206
+https://data.kaltimprov.go.id,pemasaran,96
+https://data.kaltimprov.go.id,pengiriman,5
+https://data.kaltimprov.go.id,pasokan,17
+https://data.kaltimprov.go.id,distribusi,141
+https://data.kaltimprov.go.id,antar daerah,43
+https://data.kaltimprov.go.id,antar pulau,3
+https://data.kaltimprov.go.id,lalu lintas ternak,78
+https://data.kaltimprov.go.id,pemasukan ternak,0
+https://data.kaltimprov.go.id,pengeluaran ternak,0
+https://data.kaltimprov.go.id,perdagangan antar,5
+https://data.bandung.go.id,asal,ERR HTTPError
+https://opendata.jatimprov.go.id,asal,ERR HTTPError
+https://data.sumbarprov.go.id,asal,ERR ReadTimeout
+https://data.sulselprov.go.id,asal,ERR HTTPError
+https://data.riau.go.id,asal,ERR ConnectionError
+https://data.lampungprov.go.id,asal,ERR HTTPError
+https://opendata.bogorkab.go.id,asal,ERR HTTPError
+https://data.kebumenkab.go.id,asal,ERR ConnectionError
+https://data.banyumaskab.go.id,asal,14
+https://data.banyumaskab.go.id,daerah asal,2
+https://data.banyumaskab.go.id,tujuan,21
+https://data.banyumaskab.go.id,pemasaran,0
+https://data.banyumaskab.go.id,pengiriman,11
+https://data.banyumaskab.go.id,pasokan,0
+https://data.banyumaskab.go.id,distribusi,12
+https://data.banyumaskab.go.id,antar daerah,1
+https://data.banyumaskab.go.id,antar pulau,0
+https://data.banyumaskab.go.id,lalu lintas ternak,21
+https://data.banyumaskab.go.id,pemasukan ternak,0
+https://data.banyumaskab.go.id,pengeluaran ternak,ERR ConnectTimeout
+https://data.magelangkab.go.id,asal,ERR ConnectTimeout
+https://data.bojonegorokab.go.id,asal,ERR ReadTimeout
+https://data.malangkota.go.id,asal,9
+https://data.malangkota.go.id,daerah asal,5
+https://data.malangkota.go.id,tujuan,11
+https://data.malangkota.go.id,pemasaran,4
+https://data.malangkota.go.id,pengiriman,2
+https://data.malangkota.go.id,pasokan,0
+https://data.malangkota.go.id,distribusi,131
+https://data.malangkota.go.id,antar daerah,2
+https://data.malangkota.go.id,antar pulau,0
+https://data.malangkota.go.id,lalu lintas ternak,1
+https://data.malangkota.go.id,pemasukan ternak,0
+https://data.malangkota.go.id,pengeluaran ternak,0
+https://data.malangkota.go.id,perdagangan antar,7
+https://data.kotabogor.go.id,asal,ERR HTTPError
+https://data.tegalkab.go.id,asal,ERR JSONDecodeError
+https://data.brebeskab.go.id,asal,ERR ConnectionError
+https://data.batangkab.go.id,asal,2
+https://data.batangkab.go.id,daerah asal,0
+https://data.batangkab.go.id,tujuan,7
+https://data.batangkab.go.id,pemasaran,8
+https://data.batangkab.go.id,pengiriman,2
+https://data.batangkab.go.id,pasokan,0
+https://data.batangkab.go.id,distribusi,9
+https://data.batangkab.go.id,antar daerah,2
+https://data.batangkab.go.id,antar pulau,0
+https://data.batangkab.go.id,lalu lintas ternak,52
+https://data.batangkab.go.id,pemasukan ternak,0
+https://data.batangkab.go.id,pengeluaran ternak,0
+https://data.batangkab.go.id,perdagangan antar,0
+https://data.wonosobokab.go.id,asal,ERR ConnectionError
+https://data.kendalkab.go.id,asal,0
+https://data.kendalkab.go.id,daerah asal,0
+https://data.kendalkab.go.id,tujuan,3
+https://data.kendalkab.go.id,pemasaran,0
+https://data.kendalkab.go.id,pengiriman,0
+https://data.kendalkab.go.id,pasokan,0
+https://data.kendalkab.go.id,distribusi,1
+https://data.kendalkab.go.id,antar daerah,0
+https://data.kendalkab.go.id,antar pulau,0
+https://data.kendalkab.go.id,lalu lintas ternak,0
+https://data.kendalkab.go.id,pemasukan ternak,0
+https://data.kendalkab.go.id,pengeluaran ternak,0
+https://data.kendalkab.go.id,perdagangan antar,0
+https://data.temanggungkab.go.id,asal,2
+https://data.temanggungkab.go.id,daerah asal,0
+https://data.temanggungkab.go.id,tujuan,3
+https://data.temanggungkab.go.id,pemasaran,0
+https://data.temanggungkab.go.id,pengiriman,0
+https://data.temanggungkab.go.id,pasokan,0
+https://data.temanggungkab.go.id,distribusi,1
+https://data.temanggungkab.go.id,antar daerah,0
+https://data.temanggungkab.go.id,antar pulau,0
+https://data.temanggungkab.go.id,lalu lintas ternak,3
+https://data.temanggungkab.go.id,pemasukan ternak,0
+https://data.temanggungkab.go.id,pengeluaran ternak,0
+https://data.temanggungkab.go.id,perdagangan antar,0
+https://data.karanganyarkab.go.id,asal,ERR HTTPError
+https://data.sragenkab.go.id,asal,0
+https://data.sragenkab.go.id,daerah asal,0
+https://data.sragenkab.go.id,tujuan,0
+https://data.sragenkab.go.id,pemasaran,0
+https://data.sragenkab.go.id,pengiriman,0
+https://data.sragenkab.go.id,pasokan,0
+https://data.sragenkab.go.id,distribusi,6
+https://data.sragenkab.go.id,antar daerah,0
+https://data.sragenkab.go.id,antar pulau,0
+https://data.sragenkab.go.id,lalu lintas ternak,3
+https://data.sragenkab.go.id,pemasukan ternak,0
+https://data.sragenkab.go.id,pengeluaran ternak,0
+https://data.sragenkab.go.id,perdagangan antar,0
+https://data.klatenkab.go.id,asal,ERR ConnectionError
+https://data.pemalangkab.go.id,asal,ERR ConnectionError
+https://data.cilacapkab.go.id,asal,2
+https://data.cilacapkab.go.id,daerah asal,0
+https://data.cilacapkab.go.id,tujuan,4
+https://data.cilacapkab.go.id,pemasaran,2
+https://data.cilacapkab.go.id,pengiriman,2
+https://data.cilacapkab.go.id,pasokan,0
+https://data.cilacapkab.go.id,distribusi,24
+https://data.cilacapkab.go.id,antar daerah,0
+https://data.cilacapkab.go.id,antar pulau,0
+https://data.cilacapkab.go.id,lalu lintas ternak,13
+https://data.cilacapkab.go.id,pemasukan ternak,0
+https://data.cilacapkab.go.id,pengeluaran ternak,9
+https://data.cilacapkab.go.id,perdagangan antar,0
+https://data.demakkab.go.id,asal,107
+https://data.demakkab.go.id,daerah asal,1
+https://data.demakkab.go.id,tujuan,36
+https://data.demakkab.go.id,pemasaran,452
+https://data.demakkab.go.id,pengiriman,12
+https://data.demakkab.go.id,pasokan,0
+https://data.demakkab.go.id,distribusi,826
+https://data.demakkab.go.id,antar daerah,3
+https://data.demakkab.go.id,antar pulau,0
+https://data.demakkab.go.id,lalu lintas ternak,10
+https://data.demakkab.go.id,pemasukan ternak,0
+https://data.demakkab.go.id,pengeluaran ternak,0
+https://data.demakkab.go.id,perdagangan antar,0
+https://data.kuduskab.go.id,asal,2
+https://data.kuduskab.go.id,daerah asal,0
+https://data.kuduskab.go.id,tujuan,33
+https://data.kuduskab.go.id,pemasaran,3
+https://data.kuduskab.go.id,pengiriman,5
+https://data.kuduskab.go.id,pasokan,4
+https://data.kuduskab.go.id,distribusi,8
+https://data.kuduskab.go.id,antar daerah,5
+https://data.kuduskab.go.id,antar pulau,0
+https://data.kuduskab.go.id,lalu lintas ternak,43
+https://data.kuduskab.go.id,pemasukan ternak,0
+https://data.kuduskab.go.id,pengeluaran ternak,0
+https://data.kuduskab.go.id,perdagangan antar,2
+https://data.patikab.go.id,asal,ERR ConnectionError
+https://data.grobogan.go.id,asal,4
+https://data.grobogan.go.id,daerah asal,3
+https://data.grobogan.go.id,tujuan,9
+https://data.grobogan.go.id,pemasaran,0
+https://data.grobogan.go.id,pengiriman,0
+https://data.grobogan.go.id,pasokan,0
+https://data.grobogan.go.id,distribusi,4
+https://data.grobogan.go.id,antar daerah,3
+https://data.grobogan.go.id,antar pulau,0
+https://data.grobogan.go.id,lalu lintas ternak,0
+https://data.grobogan.go.id,pemasukan ternak,0
+https://data.grobogan.go.id,pengeluaran ternak,0
+https://data.grobogan.go.id,perdagangan antar,0
+https://data.blorakab.go.id,asal,ERR HTTPError
+https://data.rembangkab.go.id,asal,1
+https://data.rembangkab.go.id,daerah asal,0
+https://data.rembangkab.go.id,tujuan,0
+https://data.rembangkab.go.id,pemasaran,0
+https://data.rembangkab.go.id,pengiriman,0
+https://data.rembangkab.go.id,pasokan,0
+https://data.rembangkab.go.id,distribusi,6
+https://data.rembangkab.go.id,antar daerah,1
+https://data.rembangkab.go.id,antar pulau,0
+https://data.rembangkab.go.id,lalu lintas ternak,7
+https://data.rembangkab.go.id,pemasukan ternak,0
+https://data.rembangkab.go.id,pengeluaran ternak,0
+https://data.rembangkab.go.id,perdagangan antar,0
+https://data.jeparakab.go.id,asal,ERR ConnectionError
+https://data.surakarta.go.id,asal,ERR ConnectionError
+https://data.pekalongankab.go.id,asal,ERR ConnectTimeout
+https://data.banjarnegarakab.go.id,asal,ERR ConnectionError
+https://data.boyolali.go.id,asal,5
+https://data.boyolali.go.id,daerah asal,1
+https://data.boyolali.go.id,tujuan,3
+https://data.boyolali.go.id,pemasaran,0
+https://data.boyolali.go.id,pengiriman,0
+https://data.boyolali.go.id,pasokan,2
+https://data.boyolali.go.id,distribusi,5
+https://data.boyolali.go.id,antar daerah,1
+https://data.boyolali.go.id,antar pulau,0
+https://data.boyolali.go.id,lalu lintas ternak,0
+https://data.boyolali.go.id,pemasukan ternak,0
+https://data.boyolali.go.id,pengeluaran ternak,0
+https://data.boyolali.go.id,perdagangan antar,0
+https://data.wonogirikab.go.id,asal,ERR HTTPError
+https://data.sukoharjokab.go.id,asal,8
+https://data.sukoharjokab.go.id,daerah asal,0
+https://data.sukoharjokab.go.id,tujuan,4
+https://data.sukoharjokab.go.id,pemasaran,0
+https://data.sukoharjokab.go.id,pengiriman,20
+https://data.sukoharjokab.go.id,pasokan,0
+https://data.sukoharjokab.go.id,distribusi,7
+https://data.sukoharjokab.go.id,antar daerah,1
+https://data.sukoharjokab.go.id,antar pulau,0
+https://data.sukoharjokab.go.id,lalu lintas ternak,9
+https://data.sukoharjokab.go.id,pemasukan ternak,0
+https://data.sukoharjokab.go.id,pengeluaran ternak,0
+https://data.sukoharjokab.go.id,perdagangan antar,1
+https://data.semarangkab.go.id,asal,ERR HTTPError
+https://data.purworejokab.go.id,asal,6
+https://data.purworejokab.go.id,daerah asal,0
+https://data.purworejokab.go.id,tujuan,2
+https://data.purworejokab.go.id,pemasaran,1
+https://data.purworejokab.go.id,pengiriman,0
+https://data.purworejokab.go.id,pasokan,0
+https://data.purworejokab.go.id,distribusi,1
+https://data.purworejokab.go.id,antar daerah,0
+https://data.purworejokab.go.id,antar pulau,0
+https://data.purworejokab.go.id,lalu lintas ternak,9
+https://data.purworejokab.go.id,pemasukan ternak,0
+https://data.purworejokab.go.id,pengeluaran ternak,0
+https://data.purworejokab.go.id,perdagangan antar,0

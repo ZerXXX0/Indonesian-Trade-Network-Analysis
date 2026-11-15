@@ -1,0 +1,527 @@
+<title>Interprovincial Trade Backbone</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@400;500;600&display=swap">
+<style>
+/* Layout: a sea-tinted map plate of the archipelago carries both network levels; a side ledger reads out the selection. */
+:root {
+  --page: #f6f7f7;
+  --plate: #eaf0f3;
+  --ink: #101418;
+  --ink-2: #4b545c;
+  --muted: #7d868e;
+  --grid: #d6dfe4;
+  --rule: #d3d8db;
+  --node: #3b444c;
+  --ring: #eaf0f3;
+  --high: #2a78d6;
+  --medium: #eb6834;
+  --kab: #1baf7a;
+  --kab-ink: #0b7a54;
+  --bar: #2a78d6;
+  --focus: #101418;
+  --panel: #ffffff;
+  --font-ui: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-label: "IBM Plex Sans Condensed", "Arial Narrow", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --page: #0f1214; --plate: #151c21; --ink: #eef1f2; --ink-2: #b9c1c7; --muted: #7f8a92;
+    --grid: #233038; --rule: #2a3339; --node: #c9d1d6; --ring: #151c21;
+    --high: #3987e5; --medium: #d95926; --kab: #199e70; --kab-ink: #5fd3a8; --bar: #3987e5; --focus: #eef1f2; --panel: #13181b;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --page: #0f1214; --plate: #151c21; --ink: #eef1f2; --ink-2: #b9c1c7; --muted: #7f8a92;
+  --grid: #233038; --rule: #2a3339; --node: #c9d1d6; --ring: #151c21;
+  --high: #3987e5; --medium: #d95926; --kab: #199e70; --kab-ink: #5fd3a8; --bar: #3987e5; --focus: #eef1f2; --panel: #13181b;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--page); color: var(--ink); font-family: var(--font-ui); font-size: 14px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 24px 40px;
+}
+.wrap { max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+header { display: flex; flex-direction: column; gap: 6px; }
+.eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font-size: clamp(22px, 3vw, 30px); line-height: 1.15; margin: 0; font-weight: 600; text-wrap: balance; }
+.lede { margin: 0; color: var(--ink-2); max-width: 72ch; }
+.facts { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 4px 0 0; padding: 0; list-style: none; color: var(--ink-2); }
+.facts b { color: var(--ink); font-weight: 600; font-size: 16px; margin-right: 4px; }
+
+.controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: end; }
+.ctl { display: flex; flex-direction: column; gap: 4px; }
+.ctl > span { font-size: 12px; color: var(--muted); letter-spacing: .04em; }
+select, button { font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--rule); border-radius: 6px; padding: 6px 10px; }
+button { cursor: pointer; }
+button:hover, select:hover { border-color: var(--muted); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+.seg button { border: 0; border-radius: 0; background: var(--panel); }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--page); }
+.zoom { display: inline-flex; gap: 6px; margin-left: auto; }
+.zoom button { min-width: 36px; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; color: var(--ink-2); font-size: 13px; }
+.legend .key { display: inline-flex; align-items: center; gap: 8px; }
+.legend svg { display: block; overflow: visible; }
+
+.main { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 18px; align-items: start; }
+@media (max-width: 900px) { .main { grid-template-columns: minmax(0, 1fr); } }
+.plate { position: relative; background: var(--plate); border-radius: 10px; overflow: hidden; touch-action: none; }
+#map { display: block; width: 100%; height: auto; cursor: grab; user-select: none; }
+#map.dragging { cursor: grabbing; }
+.grat { stroke: var(--grid); stroke-width: 1; fill: none; }
+.grat-label { fill: var(--muted); font: 11px var(--font-label); }
+.region { fill: var(--muted); opacity: .55; font: 600 11px var(--font-label); letter-spacing: .32em; }
+.edge { fill: none; stroke-linecap: round; transition: opacity .15s; }
+.edge.high { stroke: var(--high); }
+.edge.medium { stroke: var(--medium); stroke-dasharray: 5 4; }
+.edge.kab { stroke: var(--kab); }
+.edge.kab.medium-k { stroke-dasharray: 4 3; }
+.arrow.high { fill: var(--high); } .arrow.medium { fill: var(--medium); } .arrow.kab { fill: var(--kab); }
+.member { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 1 3; fill: none; opacity: .8; }
+.hit { fill: none; stroke: transparent; pointer-events: stroke; cursor: pointer; }
+.node { fill: var(--node); stroke: var(--ring); stroke-width: 2; cursor: pointer; }
+.node.sel { stroke: var(--focus); stroke-width: 2.5; }
+.knode { fill: var(--kab); stroke: var(--ring); stroke-width: 1.5; cursor: pointer; }
+.knode.sel { stroke: var(--focus); stroke-width: 2.5; }
+.nlabel { fill: var(--ink); font: 500 11.5px var(--font-label); paint-order: stroke; stroke: var(--plate); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.klabel { fill: var(--kab-ink); font: 500 10.5px var(--font-label); paint-order: stroke; stroke: var(--plate); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.dim { opacity: .07; }
+@media (prefers-reduced-motion: reduce) { .edge { transition: none; } }
+
+.tip { position: absolute; pointer-events: none; background: var(--panel); color: var(--ink); border: 1px solid var(--rule);
+  border-radius: 8px; padding: 8px 10px; font-size: 13px; line-height: 1.4; max-width: 280px; box-shadow: 0 6px 20px rgba(0,0,0,.14); z-index: 2; }
+.tip .v { font-size: 16px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.tip .m { color: var(--ink-2); }
+.tip ul { margin: 4px 0 0; padding-left: 16px; color: var(--ink-2); }
+.hint { position: absolute; left: 10px; bottom: 8px; font-size: 11px; color: var(--muted); }
+
+aside { background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+aside h2 { font-size: 16px; margin: 0; font-weight: 600; text-wrap: balance; }
+aside h3 { font-size: 12px; margin: 0; color: var(--muted); font-weight: 500; letter-spacing: .06em; text-transform: uppercase; }
+.sub { color: var(--ink-2); margin: 0; font-size: 13px; }
+.rows { display: flex; flex-direction: column; gap: 7px; margin: 0; padding: 0; list-style: none; }
+.row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; font-size: 13px; }
+.row .n { overflow-wrap: anywhere; }
+.row .val { font-variant-numeric: tabular-nums; color: var(--ink-2); text-align: right; }
+.row .bar { grid-column: 1 / -1; height: 4px; background: var(--grid); border-radius: 2px; overflow: hidden; }
+.row .bar i { display: block; height: 100%; background: var(--bar); border-radius: 0 2px 2px 0; }
+.row .tag { font-size: 11px; color: var(--muted); margin-left: 4px; }
+.row .det { grid-column: 1 / -1; color: var(--ink-2); font-size: 12px; }
+.empty { color: var(--muted); font-size: 13px; margin: 0; }
+
+.notes { color: var(--ink-2); font-size: 13px; max-width: 82ch; display: flex; flex-direction: column; gap: 6px; }
+.notes p { margin: 0; }
+details { border-top: 1px solid var(--rule); padding-top: 12px; }
+summary { cursor: pointer; font-weight: 500; }
+.tablewrap { overflow-x: auto; margin-top: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+th { color: var(--muted); font-weight: 500; font-size: 12px; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Indonesia trade network · province layer (BPS 2024) + kabupaten/kota layer</div>
+    <h1>Trade flows between provinces and between kabupaten/kota</h1>
+    <p class="lede">The province level shows each province's three largest trading partners in 2024 (BPS), sized by rupiah value. The kabupaten/kota level shows documented commodity supply links from official tables and government news. Each kab/kota is linked to its own province by a dotted line. Values are never moved between levels.</p>
+    <ul class="facts" id="facts"></ul>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lbl-level">Level</span>
+      <div class="seg" role="group" aria-labelledby="lbl-level">
+        <button type="button" data-level="both" aria-pressed="true">Both</button>
+        <button type="button" data-level="prov" aria-pressed="false">Provinces</button>
+        <button type="button" data-level="kab" aria-pressed="false">Kab/kota</button>
+      </div>
+    </div>
+    <div class="ctl"><span id="lbl-conf">Evidence</span>
+      <div class="seg" role="group" aria-labelledby="lbl-conf">
+        <button type="button" id="conf-all" aria-pressed="true">All flows</button>
+        <button type="button" id="conf-high" aria-pressed="false">High confidence only</button>
+      </div>
+    </div>
+    <label class="ctl"><span>Minimum province value</span>
+      <select id="minv">
+        <option value="0">Any value</option>
+        <option value="100">Rp 100 bn and up</option>
+        <option value="1000">Rp 1 tn and up</option>
+        <option value="10000">Rp 10 tn and up</option>
+      </select>
+    </label>
+    <label class="ctl"><span>Region</span>
+      <select id="prov"></select>
+    </label>
+    <div class="ctl"><span id="lbl-dir">Direction</span>
+      <div class="seg" role="group" aria-labelledby="lbl-dir">
+        <button type="button" data-dir="both" aria-pressed="true">Both</button>
+        <button type="button" data-dir="in" aria-pressed="false">Buys from</button>
+        <button type="button" data-dir="out" aria-pressed="false">Sells to</button>
+      </div>
+    </div>
+    <div class="zoom">
+      <button type="button" id="zin" aria-label="Zoom in">+</button>
+      <button type="button" id="zout" aria-label="Zoom out">−</button>
+      <button type="button" id="zjava">Java</button>
+      <button type="button" id="zreset">Whole country</button>
+    </div>
+  </div>
+
+  <div class="legend" id="legend"></div>
+
+  <div class="main">
+    <div class="plate" id="plate">
+      <svg id="map" role="img" aria-label="Map of trade flows in Indonesia at province and kabupaten/kota level"></svg>
+      <div class="tip" id="tip" hidden></div>
+      <div class="hint">Scroll or use the buttons to zoom · drag to pan · click a node · kab/kota names appear when zoomed in</div>
+    </div>
+    <aside id="panel" aria-live="polite"></aside>
+  </div>
+
+  <div class="notes">
+    <p><b>How to read it.</b> Province arrows show only each province's top three partners, so a missing arrow means "not in the top three", not zero trade. Kab/kota arrows show documented supply links. Most have no volume, because the sources give one combined total for several origins. Never compare rupiah (province) with tonnes (kab/kota).</p>
+    <p><b>Evidence.</b> Province level: solid blue arrows were printed by both provinces with the same value; dashed orange arrows were printed by one province only. Kab/kota level: solid green arrows come from an official data table (High); dashed green arrows come from official news text (Medium). <span id="reviewnote"></span> Province points sit at provincial capitals, nudged apart around Jakarta. Kab/kota points come from OpenStreetMap, with two placed by hand at their seat of government.</p>
+  </div>
+
+  <details>
+    <summary id="tablesum">Province flows as a table</summary>
+    <div class="tablewrap"><table id="table"></table></div>
+  </details>
+  <details>
+    <summary id="ktablesum">Kab/kota flows as a table</summary>
+    <div class="tablewrap"><table id="ktable"></table></div>
+  </details>
+</div>
+
+<script>
+const DATA = {"nodes": [{"id": "11", "name": "Aceh", "short": "Aceh", "lon": 95.32, "lat": 5.55, "lp": "r", "island": "Sumatra", "buy": 139764.127}, {"id": "12", "name": "Sumatera Utara", "short": "Sumut", "lon": 98.67, "lat": 3.59, "lp": "r", "island": "Sumatra", "buy": 40127.944}, {"id": "13", "name": "Sumatera Barat", "short": "Sumbar", "lon": 100.35, "lat": -0.95, "lp": "l", "island": "Sumatra", "buy": 18649.31}, {"id": "14", "name": "Riau", "short": "Riau", "lon": 101.45, "lat": 0.51, "lp": "r", "island": "Sumatra", "buy": 87155.812}, {"id": "15", "name": "Jambi", "short": "Jambi", "lon": 103.61, "lat": -1.61, "lp": "r", "island": "Sumatra", "buy": 14815.388}, {"id": "16", "name": "Sumatera Selatan", "short": "Sumsel", "lon": 104.76, "lat": -2.98, "lp": "r", "island": "Sumatra", "buy": 32067.849}, {"id": "17", "name": "Bengkulu", "short": "Bengkulu", "lon": 102.26, "lat": -3.8, "lp": "l", "island": "Sumatra", "buy": 6587.462}, {"id": "18", "name": "Lampung", "short": "Lampung", "lon": 105.26, "lat": -5.43, "lp": "l", "island": "Sumatra", "buy": 53415.853}, {"id": "19", "name": "Kepulauan Bangka Belitung", "short": "Babel", "lon": 106.11, "lat": -2.13, "lp": "r", "island": "Sumatra", "buy": 6696.411}, {"id": "21", "name": "Kepulauan Riau", "short": "Kepri", "lon": 104.45, "lat": 0.92, "lp": "t", "island": "Sumatra", "buy": 22217.514}, {"id": "31", "name": "DKI Jakarta", "short": "Jakarta", "lon": 106.85, "lat": -6.05, "lp": "t", "island": "Java", "buy": 242014.837}, {"id": "32", "name": "Jawa Barat", "short": "Jabar", "lon": 107.75, "lat": -7.05, "lp": "b", "island": "Java", "buy": 268253.8}, {"id": "33", "name": "Jawa Tengah", "short": "Jateng", "lon": 110.42, "lat": -6.99, "lp": "t", "island": "Java", "buy": 179346.447}, {"id": "34", "name": "DI Yogyakarta", "short": "DIY", "lon": 110.37, "lat": -7.8, "lp": "b", "island": "Java", "buy": 12123.241}, {"id": "35", "name": "Jawa Timur", "short": "Jatim", "lon": 112.75, "lat": -7.25, "lp": "r", "island": "Java", "buy": 229301.951}, {"id": "36", "name": "Banten", "short": "Banten", "lon": 105.8, "lat": -6.4, "lp": "l", "island": "Java", "buy": 47228.165}, {"id": "51", "name": "Bali", "short": "Bali", "lon": 115.22, "lat": -8.65, "lp": "bl", "island": "Bali-Nusa Tenggara", "buy": 18912.282}, {"id": "52", "name": "Nusa Tenggara Barat", "short": "NTB", "lon": 116.12, "lat": -8.58, "lp": "br", "island": "Bali-Nusa Tenggara", "buy": 17003.885}, {"id": "53", "name": "Nusa Tenggara Timur", "short": "NTT", "lon": 123.61, "lat": -10.18, "lp": "r", "island": "Bali-Nusa Tenggara", "buy": 13018.345}, {"id": "61", "name": "Kalimantan Barat", "short": "Kalbar", "lon": 109.33, "lat": -0.03, "lp": "r", "island": "Kalimantan", "buy": 24966.582}, {"id": "62", "name": "Kalimantan Tengah", "short": "Kalteng", "lon": 113.92, "lat": -2.21, "lp": "l", "island": "Kalimantan", "buy": 17625.406}, {"id": "63", "name": "Kalimantan Selatan", "short": "Kalsel", "lon": 114.83, "lat": -3.44, "lp": "r", "island": "Kalimantan", "buy": 19209.662}, {"id": "64", "name": "Kalimantan Timur", "short": "Kaltim", "lon": 117.15, "lat": -0.5, "lp": "l", "island": "Kalimantan", "buy": 46249.3}, {"id": "65", "name": "Kalimantan Utara", "short": "Kaltara", "lon": 117.36, "lat": 2.84, "lp": "r", "island": "Kalimantan", "buy": 3325.783}, {"id": "71", "name": "Sulawesi Utara", "short": "Sulut", "lon": 124.84, "lat": 1.47, "lp": "r", "island": "Sulawesi", "buy": 8470.776}, {"id": "72", "name": "Sulawesi Tengah", "short": "Sulteng", "lon": 119.87, "lat": -0.9, "lp": "r", "island": "Sulawesi", "buy": 22246.707}, {"id": "73", "name": "Sulawesi Selatan", "short": "Sulsel", "lon": 119.43, "lat": -5.15, "lp": "b", "island": "Sulawesi", "buy": 20815.494}, {"id": "74", "name": "Sulawesi Tenggara", "short": "Sultra", "lon": 122.51, "lat": -3.97, "lp": "r", "island": "Sulawesi", "buy": 7557.917}, {"id": "75", "name": "Gorontalo", "short": "Gorontalo", "lon": 123.06, "lat": 0.54, "lp": "b", "island": "Sulawesi", "buy": 1910.402}, {"id": "76", "name": "Sulawesi Barat", "short": "Sulbar", "lon": 118.89, "lat": -2.68, "lp": "l", "island": "Sulawesi", "buy": 4905.029}, {"id": "81", "name": "Maluku", "short": "Maluku", "lon": 128.18, "lat": -3.7, "lp": "r", "island": "Maluku", "buy": 2175.213}, {"id": "82", "name": "Maluku Utara", "short": "Malut", "lon": 127.57, "lat": 0.73, "lp": "r", "island": "Maluku", "buy": 7807.594}, {"id": "91", "name": "Papua", "short": "Papua", "lon": 140.72, "lat": -2.53, "lp": "t", "island": "Papua", "buy": 2196.138}, {"id": "92", "name": "Papua Barat", "short": "Papua Barat", "lon": 134.06, "lat": -0.86, "lp": "t", "island": "Papua", "buy": 867.445}, {"id": "93", "name": "Papua Selatan", "short": "Papua Selatan", "lon": 140.4, "lat": -8.49, "lp": "l", "island": "Papua", "buy": 1144.141}, {"id": "94", "name": "Papua Tengah", "short": "Papua Tengah", "lon": 135.5, "lat": -3.37, "lp": "b", "island": "Papua", "buy": 377.335}, {"id": "95", "name": "Papua Pegunungan", "short": "Papua Pegunungan", "lon": 138.95, "lat": -4.1, "lp": "b", "island": "Papua", "buy": 81.035}, {"id": "96", "name": "Papua Barat Daya", "short": "PBD", "lon": 131.25, "lat": -0.88, "lp": "t", "island": "Papua", "buy": 1124.024}], "edges": [{"id": "PV0001", "s": "11", "t": "12", "v": 17580.0, "conf": "High", "reported": [{"map": "penjualan", "page": 38}, {"map": "pembelian", "page": 42}]}, {"id": "PV0002", "s": "11", "t": "31", "v": 3.8, "conf": "Medium", "reported": [{"map": "penjualan", "page": 38}]}, {"id": "PV0003", "s": "11", "t": "32", "v": 5.4, "conf": "Medium", "reported": [{"map": "penjualan", "page": 38}]}, {"id": "PV0004", "s": "12", "t": "11", "v": 137990.0, "conf": "High", "reported": [{"map": "pembelian", "page": 36}, {"map": "penjualan", "page": 44}]}, {"id": "PV0005", "s": "12", "t": "14", "v": 63620.0, "conf": "High", "reported": [{"map": "penjualan", "page": 44}, {"map": "pembelian", "page": 54}]}, {"id": "PV0006", "s": "12", "t": "32", "v": 3160.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 44}]}, {"id": "PV0007", "s": "12", "t": "91", "v": 692.21, "conf": "Medium", "reported": [{"map": "pembelian", "page": 240}]}, {"id": "PV0008", "s": "13", "t": "12", "v": 1760.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 50}]}, {"id": "PV0009", "s": "13", "t": "14", "v": 4520.0, "conf": "High", "reported": [{"map": "penjualan", "page": 50}, {"map": "pembelian", "page": 54}]}, {"id": "PV0010", "s": "13", "t": "17", "v": 1610.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 72}]}, {"id": "PV0011", "s": "13", "t": "31", "v": 2880.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 50}]}, {"id": "PV0012", "s": "14", "t": "12", "v": 4050.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 42}]}, {"id": "PV0013", "s": "14", "t": "21", "v": 9670.0, "conf": "High", "reported": [{"map": "penjualan", "page": 56}, {"map": "pembelian", "page": 90}]}, {"id": "PV0014", "s": "14", "t": "31", "v": 16080.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 56}]}, {"id": "PV0015", "s": "14", "t": "33", "v": 11230.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 56}]}, {"id": "PV0016", "s": "15", "t": "12", "v": 1060.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 62}]}, {"id": "PV0017", "s": "15", "t": "13", "v": 4000.0, "conf": "High", "reported": [{"map": "pembelian", "page": 48}, {"map": "penjualan", "page": 62}]}, {"id": "PV0018", "s": "15", "t": "14", "v": 1750.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 62}]}, {"id": "PV0019", "s": "16", "t": "15", "v": 6980.0, "conf": "High", "reported": [{"map": "pembelian", "page": 60}, {"map": "penjualan", "page": 68}]}, {"id": "PV0020", "s": "16", "t": "17", "v": 2800.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 72}]}, {"id": "PV0021", "s": "16", "t": "18", "v": 21090.0, "conf": "High", "reported": [{"map": "penjualan", "page": 68}, {"map": "pembelian", "page": 78}]}, {"id": "PV0022", "s": "16", "t": "19", "v": 1620.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 84}]}, {"id": "PV0023", "s": "16", "t": "32", "v": 6490.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 68}]}, {"id": "PV0024", "s": "17", "t": "18", "v": 3350.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 74}]}, {"id": "PV0025", "s": "17", "t": "31", "v": 7140.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 74}]}, {"id": "PV0026", "s": "18", "t": "16", "v": 1990.0, "conf": "High", "reported": [{"map": "pembelian", "page": 66}, {"map": "penjualan", "page": 80}]}, {"id": "PV0027", "s": "18", "t": "19", "v": 542.67, "conf": "Medium", "reported": [{"map": "pembelian", "page": 84}]}, {"id": "PV0028", "s": "18", "t": "31", "v": 13040.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 80}]}, {"id": "PV0029", "s": "18", "t": "32", "v": 2190.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 80}]}, {"id": "PV0030", "s": "19", "t": "31", "v": 1550.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 86}]}, {"id": "PV0031", "s": "19", "t": "36", "v": 983.84, "conf": "Medium", "reported": [{"map": "penjualan", "page": 86}]}, {"id": "PV0032", "s": "19", "t": "61", "v": 6910.0, "conf": "High", "reported": [{"map": "penjualan", "page": 86}, {"map": "pembelian", "page": 150}]}, {"id": "PV0033", "s": "21", "t": "31", "v": 4870.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 92}]}, {"id": "PV0034", "s": "21", "t": "36", "v": 1450.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 92}]}, {"id": "PV0035", "s": "21", "t": "63", "v": 826.57, "conf": "Medium", "reported": [{"map": "penjualan", "page": 92}]}, {"id": "PV0036", "s": "31", "t": "11", "v": 781.63, "conf": "Medium", "reported": [{"map": "pembelian", "page": 36}]}, {"id": "PV0037", "s": "31", "t": "12", "v": 6410.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 42}]}, {"id": "PV0038", "s": "31", "t": "13", "v": 3310.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 48}]}, {"id": "PV0039", "s": "31", "t": "14", "v": 11760.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 54}]}, {"id": "PV0040", "s": "31", "t": "15", "v": 2377.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 60}]}, {"id": "PV0041", "s": "31", "t": "16", "v": 21820.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 66}]}, {"id": "PV0042", "s": "31", "t": "17", "v": 915.51, "conf": "Medium", "reported": [{"map": "pembelian", "page": 72}]}, {"id": "PV0043", "s": "31", "t": "18", "v": 17720.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 78}]}, {"id": "PV0044", "s": "31", "t": "19", "v": 2900.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 84}]}, {"id": "PV0045", "s": "31", "t": "21", "v": 5900.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 90}]}, {"id": "PV0046", "s": "31", "t": "32", "v": 124250.0, "conf": "High", "reported": [{"map": "penjualan", "page": 98}, {"map": "pembelian", "page": 102}]}, {"id": "PV0047", "s": "31", "t": "33", "v": 60800.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 108}]}, {"id": "PV0048", "s": "31", "t": "34", "v": 3160.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 114}]}, {"id": "PV0049", "s": "31", "t": "35", "v": 75050.0, "conf": "High", "reported": [{"map": "penjualan", "page": 98}, {"map": "pembelian", "page": 120}]}, {"id": "PV0050", "s": "31", "t": "36", "v": 20290.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 126}]}, {"id": "PV0051", "s": "31", "t": "51", "v": 6820.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 132}]}, {"id": "PV0052", "s": "31", "t": "53", "v": 2050.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 144}]}, {"id": "PV0053", "s": "31", "t": "61", "v": 9650.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 150}]}, {"id": "PV0054", "s": "31", "t": "64", "v": 24010.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 168}]}, {"id": "PV0055", "s": "31", "t": "65", "v": 319.95, "conf": "Medium", "reported": [{"map": "pembelian", "page": 174}]}, {"id": "PV0056", "s": "31", "t": "71", "v": 1320.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 180}]}, {"id": "PV0057", "s": "31", "t": "72", "v": 3810.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 186}]}, {"id": "PV0058", "s": "31", "t": "73", "v": 12890.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 192}]}, {"id": "PV0059", "s": "31", "t": "75", "v": 170.77, "conf": "Medium", "reported": [{"map": "pembelian", "page": 204}]}, {"id": "PV0060", "s": "31", "t": "81", "v": 1050.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 216}]}, {"id": "PV0061", "s": "31", "t": "82", "v": 1290.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 222}]}, {"id": "PV0062", "s": "31", "t": "91", "v": 730.43, "conf": "Medium", "reported": [{"map": "pembelian", "page": 240}]}, {"id": "PV0063", "s": "31", "t": "92", "v": 518.88, "conf": "Medium", "reported": [{"map": "pembelian", "page": 228}]}, {"id": "PV0064", "s": "31", "t": "93", "v": 155.85, "conf": "Medium", "reported": [{"map": "pembelian", "page": 246}]}, {"id": "PV0065", "s": "31", "t": "94", "v": 64.61, "conf": "Medium", "reported": [{"map": "pembelian", "page": 252}]}, {"id": "PV0066", "s": "31", "t": "96", "v": 180.39, "conf": "Medium", "reported": [{"map": "pembelian", "page": 234}]}, {"id": "PV0067", "s": "32", "t": "16", "v": 2120.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 66}]}, {"id": "PV0068", "s": "32", "t": "31", "v": 63540.0, "conf": "High", "reported": [{"map": "pembelian", "page": 96}, {"map": "penjualan", "page": 104}]}, {"id": "PV0069", "s": "32", "t": "33", "v": 18880.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 104}]}, {"id": "PV0070", "s": "32", "t": "35", "v": 13970.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 104}]}, {"id": "PV0071", "s": "32", "t": "36", "v": 12760.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 126}]}, {"id": "PV0072", "s": "33", "t": "18", "v": 4900.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 78}]}, {"id": "PV0073", "s": "33", "t": "31", "v": 14310.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 110}]}, {"id": "PV0074", "s": "33", "t": "32", "v": 14390.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 110}]}, {"id": "PV0075", "s": "33", "t": "34", "v": 5920.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 114}]}, {"id": "PV0076", "s": "33", "t": "35", "v": 26210.0, "conf": "High", "reported": [{"map": "penjualan", "page": 110}, {"map": "pembelian", "page": 120}]}, {"id": "PV0077", "s": "33", "t": "64", "v": 3020.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 168}]}, {"id": "PV0078", "s": "34", "t": "31", "v": 440.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 116}]}, {"id": "PV0079", "s": "34", "t": "32", "v": 390.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 116}]}, {"id": "PV0080", "s": "34", "t": "33", "v": 9310.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 116}]}, {"id": "PV0081", "s": "35", "t": "11", "v": 506.27, "conf": "Medium", "reported": [{"map": "pembelian", "page": 36}]}, {"id": "PV0082", "s": "35", "t": "15", "v": 1790.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 60}]}, {"id": "PV0083", "s": "35", "t": "31", "v": 14160.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 122}]}, {"id": "PV0084", "s": "35", "t": "32", "v": 18510.0, "conf": "High", "reported": [{"map": "pembelian", "page": 102}, {"map": "penjualan", "page": 122}]}, {"id": "PV0085", "s": "35", "t": "33", "v": 21830.0, "conf": "High", "reported": [{"map": "pembelian", "page": 108}, {"map": "penjualan", "page": 122}]}, {"id": "PV0086", "s": "35", "t": "34", "v": 1710.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 114}]}, {"id": "PV0087", "s": "35", "t": "36", "v": 3740.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 126}]}, {"id": "PV0088", "s": "35", "t": "51", "v": 5090.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 132}]}, {"id": "PV0089", "s": "35", "t": "52", "v": 3710.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 138}]}, {"id": "PV0090", "s": "35", "t": "53", "v": 5330.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 144}]}, {"id": "PV0091", "s": "35", "t": "61", "v": 5090.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 150}]}, {"id": "PV0092", "s": "35", "t": "62", "v": 2490.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 156}]}, {"id": "PV0093", "s": "35", "t": "63", "v": 3310.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 162}]}, {"id": "PV0094", "s": "35", "t": "65", "v": 550.72, "conf": "Medium", "reported": [{"map": "pembelian", "page": 174}]}, {"id": "PV0095", "s": "35", "t": "74", "v": 1670.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 198}]}, {"id": "PV0096", "s": "35", "t": "76", "v": 157.65, "conf": "Medium", "reported": [{"map": "pembelian", "page": 210}]}, {"id": "PV0097", "s": "35", "t": "81", "v": 981.77, "conf": "Medium", "reported": [{"map": "pembelian", "page": 216}]}, {"id": "PV0098", "s": "35", "t": "91", "v": 298.4, "conf": "Medium", "reported": [{"map": "pembelian", "page": 240}]}, {"id": "PV0099", "s": "35", "t": "92", "v": 187.56, "conf": "Medium", "reported": [{"map": "pembelian", "page": 228}]}, {"id": "PV0100", "s": "35", "t": "93", "v": 886.77, "conf": "Medium", "reported": [{"map": "pembelian", "page": 246}]}, {"id": "PV0101", "s": "35", "t": "94", "v": 208.26, "conf": "Medium", "reported": [{"map": "pembelian", "page": 252}]}, {"id": "PV0102", "s": "35", "t": "96", "v": 596.33, "conf": "Medium", "reported": [{"map": "pembelian", "page": 234}]}, {"id": "PV0103", "s": "36", "t": "31", "v": 46920.0, "conf": "High", "reported": [{"map": "pembelian", "page": 96}, {"map": "penjualan", "page": 128}]}, {"id": "PV0104", "s": "36", "t": "32", "v": 78650.0, "conf": "High", "reported": [{"map": "pembelian", "page": 102}, {"map": "penjualan", "page": 128}]}, {"id": "PV0105", "s": "36", "t": "33", "v": 7370.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 128}]}, {"id": "PV0106", "s": "51", "t": "31", "v": 536.55, "conf": "Medium", "reported": [{"map": "penjualan", "page": 134}]}, {"id": "PV0107", "s": "51", "t": "35", "v": 1320.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 134}]}, {"id": "PV0108", "s": "51", "t": "52", "v": 543.8, "conf": "Medium", "reported": [{"map": "penjualan", "page": 134}]}, {"id": "PV0109", "s": "51", "t": "94", "v": 41.73, "conf": "Medium", "reported": [{"map": "pembelian", "page": 252}]}, {"id": "PV0110", "s": "52", "t": "35", "v": 5390.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 140}]}, {"id": "PV0111", "s": "52", "t": "51", "v": 613.08, "conf": "Medium", "reported": [{"map": "penjualan", "page": 140}]}, {"id": "PV0112", "s": "52", "t": "64", "v": 408.41, "conf": "Medium", "reported": [{"map": "penjualan", "page": 140}]}, {"id": "PV0113", "s": "53", "t": "35", "v": 451.93, "conf": "Medium", "reported": [{"map": "penjualan", "page": 146}]}, {"id": "PV0114", "s": "53", "t": "63", "v": 111.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 146}]}, {"id": "PV0115", "s": "53", "t": "73", "v": 127.1, "conf": "Medium", "reported": [{"map": "penjualan", "page": 146}]}, {"id": "PV0116", "s": "61", "t": "21", "v": 2610.0, "conf": "High", "reported": [{"map": "pembelian", "page": 90}, {"map": "penjualan", "page": 152}]}, {"id": "PV0117", "s": "61", "t": "31", "v": 4530.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 152}]}, {"id": "PV0118", "s": "61", "t": "62", "v": 4320.0, "conf": "High", "reported": [{"map": "penjualan", "page": 152}, {"map": "pembelian", "page": 156}]}, {"id": "PV0119", "s": "62", "t": "35", "v": 11700.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 158}]}, {"id": "PV0120", "s": "62", "t": "63", "v": 4250.0, "conf": "High", "reported": [{"map": "penjualan", "page": 158}, {"map": "pembelian", "page": 162}]}, {"id": "PV0121", "s": "62", "t": "64", "v": 4660.0, "conf": "High", "reported": [{"map": "penjualan", "page": 158}, {"map": "pembelian", "page": 168}]}, {"id": "PV0122", "s": "63", "t": "31", "v": 6110.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 164}]}, {"id": "PV0123", "s": "63", "t": "35", "v": 7670.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 164}]}, {"id": "PV0124", "s": "63", "t": "52", "v": 1630.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 138}]}, {"id": "PV0125", "s": "63", "t": "62", "v": 6650.0, "conf": "High", "reported": [{"map": "pembelian", "page": 156}, {"map": "penjualan", "page": 164}]}, {"id": "PV0126", "s": "64", "t": "31", "v": 27570.0, "conf": "High", "reported": [{"map": "pembelian", "page": 96}, {"map": "penjualan", "page": 170}]}, {"id": "PV0127", "s": "64", "t": "33", "v": 44720.0, "conf": "High", "reported": [{"map": "pembelian", "page": 108}, {"map": "penjualan", "page": 170}]}, {"id": "PV0128", "s": "64", "t": "35", "v": 17350.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 170}]}, {"id": "PV0129", "s": "64", "t": "51", "v": 3360.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 132}]}, {"id": "PV0130", "s": "64", "t": "52", "v": 9000.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 138}]}, {"id": "PV0131", "s": "64", "t": "65", "v": 2090.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 174}]}, {"id": "PV0132", "s": "64", "t": "71", "v": 1770.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 180}]}, {"id": "PV0133", "s": "64", "t": "73", "v": 1700.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 192}]}, {"id": "PV0134", "s": "64", "t": "74", "v": 1630.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 198}]}, {"id": "PV0135", "s": "65", "t": "35", "v": 10280.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 176}]}, {"id": "PV0136", "s": "65", "t": "64", "v": 2220.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 176}]}, {"id": "PV0137", "s": "65", "t": "82", "v": 2800.0, "conf": "High", "reported": [{"map": "penjualan", "page": 176}, {"map": "pembelian", "page": 222}]}, {"id": "PV0138", "s": "71", "t": "31", "v": 9610.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 182}]}, {"id": "PV0139", "s": "71", "t": "35", "v": 428.39, "conf": "Medium", "reported": [{"map": "penjualan", "page": 182}]}, {"id": "PV0140", "s": "71", "t": "75", "v": 667.16, "conf": "High", "reported": [{"map": "penjualan", "page": 182}, {"map": "pembelian", "page": 204}]}, {"id": "PV0141", "s": "72", "t": "53", "v": 4660.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 144}]}, {"id": "PV0142", "s": "72", "t": "71", "v": 1540.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 180}]}, {"id": "PV0143", "s": "72", "t": "75", "v": 854.91, "conf": "Medium", "reported": [{"map": "pembelian", "page": 204}]}, {"id": "PV0144", "s": "72", "t": "76", "v": 1670.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 210}]}, {"id": "PV0145", "s": "73", "t": "31", "v": 2350.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 194}]}, {"id": "PV0146", "s": "73", "t": "72", "v": 6510.0, "conf": "High", "reported": [{"map": "pembelian", "page": 186}, {"map": "penjualan", "page": 194}]}, {"id": "PV0147", "s": "73", "t": "74", "v": 2180.0, "conf": "Medium", "reported": [{"map": "pembelian", "page": 198}]}, {"id": "PV0148", "s": "73", "t": "76", "v": 2970.0, "conf": "High", "reported": [{"map": "penjualan", "page": 194}, {"map": "pembelian", "page": 210}]}, {"id": "PV0149", "s": "73", "t": "81", "v": 74.79, "conf": "Medium", "reported": [{"map": "pembelian", "page": 216}]}, {"id": "PV0150", "s": "73", "t": "93", "v": 33.77, "conf": "Medium", "reported": [{"map": "pembelian", "page": 246}]}, {"id": "PV0151", "s": "74", "t": "35", "v": 36510.0, "conf": "High", "reported": [{"map": "pembelian", "page": 120}, {"map": "penjualan", "page": 200}]}, {"id": "PV0152", "s": "74", "t": "72", "v": 3800.0, "conf": "High", "reported": [{"map": "pembelian", "page": 186}, {"map": "penjualan", "page": 200}]}, {"id": "PV0153", "s": "74", "t": "82", "v": 1670.0, "conf": "High", "reported": [{"map": "penjualan", "page": 200}, {"map": "pembelian", "page": 222}]}, {"id": "PV0154", "s": "75", "t": "13", "v": 184.03, "conf": "Medium", "reported": [{"map": "penjualan", "page": 206}]}, {"id": "PV0155", "s": "75", "t": "71", "v": 325.8, "conf": "Medium", "reported": [{"map": "penjualan", "page": 206}]}, {"id": "PV0156", "s": "75", "t": "73", "v": 361.16, "conf": "Medium", "reported": [{"map": "penjualan", "page": 206}]}, {"id": "PV0157", "s": "76", "t": "63", "v": 162.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 212}]}, {"id": "PV0158", "s": "76", "t": "72", "v": 3280.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 212}]}, {"id": "PV0159", "s": "76", "t": "73", "v": 1700.0, "conf": "High", "reported": [{"map": "pembelian", "page": 192}, {"map": "penjualan", "page": 212}]}, {"id": "PV0160", "s": "81", "t": "31", "v": 55.51, "conf": "Medium", "reported": [{"map": "penjualan", "page": 218}]}, {"id": "PV0161", "s": "81", "t": "35", "v": 1380.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 218}]}, {"id": "PV0162", "s": "81", "t": "92", "v": 54.67, "conf": "Medium", "reported": [{"map": "penjualan", "page": 218}]}, {"id": "PV0163", "s": "82", "t": "64", "v": 1450.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 224}]}, {"id": "PV0164", "s": "82", "t": "71", "v": 641.18, "conf": "Medium", "reported": [{"map": "penjualan", "page": 224}]}, {"id": "PV0165", "s": "82", "t": "74", "v": 792.74, "conf": "Medium", "reported": [{"map": "penjualan", "page": 224}]}, {"id": "PV0166", "s": "91", "t": "31", "v": 162.99, "conf": "Medium", "reported": [{"map": "penjualan", "page": 242}]}, {"id": "PV0167", "s": "91", "t": "63", "v": 40.5, "conf": "Medium", "reported": [{"map": "penjualan", "page": 242}]}, {"id": "PV0168", "s": "91", "t": "95", "v": 28.13, "conf": "High", "reported": [{"map": "penjualan", "page": 242}, {"map": "pembelian", "page": 258}]}, {"id": "PV0169", "s": "92", "t": "35", "v": 493.59, "conf": "Medium", "reported": [{"map": "penjualan", "page": 230}]}, {"id": "PV0170", "s": "92", "t": "73", "v": 34.81, "conf": "Medium", "reported": [{"map": "penjualan", "page": 230}]}, {"id": "PV0171", "s": "92", "t": "96", "v": 227.56, "conf": "High", "reported": [{"map": "penjualan", "page": 230}, {"map": "pembelian", "page": 234}]}, {"id": "PV0172", "s": "93", "t": "16", "v": 1040.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 248}]}, {"id": "PV0173", "s": "93", "t": "35", "v": 2980.0, "conf": "Medium", "reported": [{"map": "penjualan", "page": 248}]}, {"id": "PV0174", "s": "93", "t": "63", "v": 556.76, "conf": "Medium", "reported": [{"map": "penjualan", "page": 248}]}, {"id": "PV0175", "s": "93", "t": "95", "v": 7.2, "conf": "Medium", "reported": [{"map": "pembelian", "page": 258}]}, {"id": "PV0176", "s": "94", "t": "92", "v": 0.27, "conf": "Medium", "reported": [{"map": "penjualan", "page": 254}]}, {"id": "PV0177", "s": "94", "t": "93", "v": 0.037, "conf": "Medium", "reported": [{"map": "penjualan", "page": 254}]}, {"id": "PV0178", "s": "94", "t": "95", "v": 36.81, "conf": "High", "reported": [{"map": "penjualan", "page": 254}, {"map": "pembelian", "page": 258}]}, {"id": "PV0179", "s": "95", "t": "91", "v": 0.072, "conf": "Medium", "reported": [{"map": "penjualan", "page": 260}]}, {"id": "PV0180", "s": "95", "t": "94", "v": 0.0048, "conf": "Medium", "reported": [{"map": "penjualan", "page": 260}]}, {"id": "PV0181", "s": "96", "t": "35", "v": 100.17, "conf": "Medium", "reported": [{"map": "penjualan", "page": 236}]}, {"id": "PV0182", "s": "96", "t": "91", "v": 276.48, "conf": "Medium", "reported": [{"map": "penjualan", "page": 236}]}, {"id": "PV0183", "s": "96", "t": "92", "v": 79.08, "conf": "High", "reported": [{"map": "pembelian", "page": 228}, {"map": "penjualan", "page": 236}]}], "regions": [{"name": "SUMATRA", "lon": 99.2, "lat": -2.6}, {"name": "JAVA", "lon": 109.0, "lat": -8.9}, {"name": "KALIMANTAN", "lon": 113.2, "lat": 1.2}, {"name": "SULAWESI", "lon": 121.3, "lat": -6.8}, {"name": "NUSA TENGGARA", "lon": 120.0, "lat": -10.6}, {"name": "MALUKU", "lon": 129.6, "lat": -6.2}, {"name": "PAPUA", "lon": 137.6, "lat": -6.4}], "review": 5, "knodes": [{"id": "3175", "name": "Kota Administrasi Jakarta Timur", "short": "Jakarta Timur", "lon": 106.9, "lat": -6.225, "prov": "31", "island": "Java"}, {"id": "3210", "name": "Kabupaten Majalengka", "short": "Majalengka", "lon": 108.27879, "lat": -6.80736, "prov": "32", "island": "Java"}, {"id": "3212", "name": "Kabupaten Indramayu", "short": "Indramayu", "lon": 108.17647, "lat": -6.44182, "prov": "32", "island": "Java"}, {"id": "3307", "name": "Kabupaten Wonosobo", "short": "Wonosobo", "lon": 109.92096, "lat": -7.3998, "prov": "33", "island": "Java"}, {"id": "3309", "name": "Kabupaten Boyolali", "short": "Boyolali", "lon": 110.70387, "lat": -7.38721, "prov": "33", "island": "Java"}, {"id": "3321", "name": "Kabupaten Demak", "short": "Demak", "lon": 110.62767, "lat": -6.9231, "prov": "33", "island": "Java"}, {"id": "3323", "name": "Kabupaten Temanggung", "short": "Temanggung", "lon": 110.12166, "lat": -7.23976, "prov": "33", "island": "Java"}, {"id": "3324", "name": "Kabupaten Kendal", "short": "Kendal", "lon": 110.13748, "lat": -7.0191, "prov": "33", "island": "Java"}, {"id": "3329", "name": "Kabupaten Brebes", "short": "Brebes", "lon": 108.88814, "lat": -7.05207, "prov": "33", "island": "Java"}, {"id": "3404", "name": "Kabupaten Sleman", "short": "Sleman", "lon": 110.38129, "lat": -7.68942, "prov": "34", "island": "Java"}, {"id": "3508", "name": "Kabupaten Lumajang", "short": "Lumajang", "lon": 113.14367, "lat": -8.12378, "prov": "35", "island": "Java"}, {"id": "3509", "name": "Kabupaten Jember", "short": "Jember", "lon": 113.62785, "lat": -8.26332, "prov": "35", "island": "Java"}, {"id": "3510", "name": "Kabupaten Banyuwangi", "short": "Banyuwangi", "lon": 114.14158, "lat": -8.33257, "prov": "35", "island": "Java"}, {"id": "3515", "name": "Kabupaten Sidoarjo", "short": "Sidoarjo", "lon": 112.65939, "lat": -7.45398, "prov": "35", "island": "Java"}, {"id": "3517", "name": "Kabupaten Jombang", "short": "Jombang", "lon": 112.2413, "lat": -7.56146, "prov": "35", "island": "Java"}, {"id": "3518", "name": "Kabupaten Nganjuk", "short": "Nganjuk", "lon": 111.94651, "lat": -7.61502, "prov": "35", "island": "Java"}, {"id": "3522", "name": "Kabupaten Bojonegoro", "short": "Bojonegoro", "lon": 111.81462, "lat": -7.22787, "prov": "35", "island": "Java"}, {"id": "3524", "name": "Kabupaten Lamongan", "short": "Lamongan", "lon": 112.32819, "lat": -7.12293, "prov": "35", "island": "Java"}, {"id": "3525", "name": "Kabupaten Gresik", "short": "Gresik", "lon": 112.651, "lat": -7.157, "prov": "35", "island": "Java"}, {"id": "3529", "name": "Kabupaten Sumenep", "short": "Sumenep", "lon": 113.83767, "lat": -6.99918, "prov": "35", "island": "Java"}, {"id": "3578", "name": "Kota Surabaya", "short": "Kota Surabaya", "lon": 112.73777, "lat": -7.24628, "prov": "35", "island": "Java"}, {"id": "6310", "name": "Kabupaten Tanah Bumbu", "short": "Tanah Bumbu", "lon": 115.70639, "lat": -3.44733, "prov": "63", "island": "Kalimantan"}, {"id": "7103", "name": "Kabupaten Kepulauan Sangihe", "short": "Kep. Sangihe", "lon": 125.54656, "lat": 3.55271, "prov": "71", "island": "Sulawesi"}, {"id": "7104", "name": "Kabupaten Kepulauan Talaud", "short": "Kep. Talaud", "lon": 126.81355, "lat": 4.26949, "prov": "71", "island": "Sulawesi"}, {"id": "7109", "name": "Kabupaten Kep. Siau Tagulandang Biaro", "short": "Kep. Siau Tagulandang Biaro", "lon": 125.36162, "lat": 2.74447, "prov": "71", "island": "Sulawesi"}, {"id": "7171", "name": "Kota Manado", "short": "Kota Manado", "lon": 124.84077, "lat": 1.49004, "prov": "71", "island": "Sulawesi"}, {"id": "7371", "name": "Kota Makassar", "short": "Kota Makassar", "lon": 119.41243, "lat": -5.1343, "prov": "73", "island": "Sulawesi"}], "kedges": [{"id": "K001", "s": "3210", "t": "3175", "items": [{"eid": "T0001", "c": "Bawang merah", "y": 2016, "conf": "Medium", "vol": null, "unit": ""}], "conf": "Medium"}, {"id": "K002", "s": "3212", "t": "3175", "items": [{"eid": "T0002", "c": "Bawang merah", "y": 2016, "conf": "Medium", "vol": null, "unit": ""}], "conf": "Medium"}, {"id": "K003", "s": "3307", "t": "3175", "items": [{"eid": "T0003", "c": "Cabai", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}], "conf": "Medium"}, {"id": "K004", "s": "3309", "t": "3175", "items": [{"eid": "T0004", "c": "Cabai", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}], "conf": "Medium"}, {"id": "K005", "s": "3321", "t": "3175", "items": [{"eid": "T0005", "c": "Bawang merah", "y": 2016, "conf": "Medium", "vol": null, "unit": ""}], "conf": "Medium"}, {"id": "K006", "s": "3323", "t": "3175", "items": [{"eid": "T0006", "c": "Cabai", "y": 2023, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0007", "c": "Cabai", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}], "conf": "Medium"}, {"id": "K007", "s": "3324", "t": "3175", "items": [{"eid": "T0008", "c": "Bawang merah", "y": 2016, "conf": "Medium", "vol": null, "unit": ""}], "conf": "Medium"}, {"id": "K008", "s": "3329", "t": "3175", "items": [{"eid": "T0009", "c": "Bawang merah", "y": 2016, "conf": "Medium", "vol": null, "unit": ""}], "conf": "Medium"}, {"id": "K009", "s": "3404", "t": "3175", "items": [{"eid": "T0010", "c": "Cabai", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}], "conf": "Medium"}, {"id": "K010", "s": "3508", "t": "3175", "items": [{"eid": "T0011", "c": "Bawang merah", "y": 2016, "conf": "Medium", "vol": null, "unit": ""}], "conf": "Medium"}, {"id": "K011", "s": "3508", "t": "3578", "items": [{"eid": "T0012", "c": "Daging ayam ras", "y": 2021, "conf": "High", "vol": null, "unit": ""}, {"eid": "T0013", "c": "Ikan", "y": 2021, "conf": "High", "vol": null, "unit": ""}], "conf": "High"}, {"id": "K012", "s": "3509", "t": "3578", "items": [{"eid": "T0014", "c": "Beras", "y": 2021, "conf": "High", "vol": null, "unit": ""}, {"eid": "T0015", "c": "Ikan", "y": 2021, "conf": "Medium", "vol": null, "unit": ""}], "conf": "High"}, {"id": "K013", "s": "3510", "t": "3175", "items": [{"eid": "T0016", "c": "Cabai", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}], "conf": "Medium"}, {"id": "K014", "s": "3510", "t": "3578", "items": [{"eid": "T0017", "c": "Beras", "y": 2021, "conf": "High", "vol": null, "unit": ""}, {"eid": "T0018", "c": "Ikan", "y": 2021, "conf": "High", "vol": null, "unit": ""}], "conf": "High"}, {"id": "K015", "s": "3515", "t": "3578", "items": [{"eid": "T0019", "c": "Beras", "y": 2021, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0020", "c": "Ikan", "y": 2021, "conf": "High", "vol": null, "unit": ""}], "conf": "High"}, {"id": "K016", "s": "3517", "t": "3175", "items": [{"eid": "T0021", "c": "Cabai", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}], "conf": "Medium"}, {"id": "K017", "s": "3518", "t": "3578", "items": [{"eid": "T0022", "c": "Bawang merah", "y": 2021, "conf": "High", "vol": null, "unit": ""}, {"eid": "T0023", "c": "Bawang merah", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0024", "c": "Bawang putih", "y": 2021, "conf": "High", "vol": null, "unit": ""}, {"eid": "T0025", "c": "Daging sapi", "y": 2021, "conf": "High", "vol": null, "unit": ""}], "conf": "High"}, {"id": "K018", "s": "3522", "t": "3578", "items": [{"eid": "T0026", "c": "Beras", "y": 2021, "conf": "High", "vol": null, "unit": ""}, {"eid": "T0027", "c": "Daging ayam ras", "y": 2021, "conf": "High", "vol": null, "unit": ""}], "conf": "High"}, {"id": "K019", "s": "3524", "t": "3578", "items": [{"eid": "T0028", "c": "Beras", "y": 2021, "conf": "High", "vol": null, "unit": ""}, {"eid": "T0029", "c": "Daging ayam ras", "y": 2021, "conf": "High", "vol": null, "unit": ""}], "conf": "High"}, {"id": "K020", "s": "3525", "t": "3578", "items": [{"eid": "T0030", "c": "Daging ayam ras", "y": 2021, "conf": "High", "vol": null, "unit": ""}, {"eid": "T0031", "c": "Ikan", "y": 2021, "conf": "High", "vol": null, "unit": ""}], "conf": "High"}, {"id": "K021", "s": "3529", "t": "3578", "items": [{"eid": "T0032", "c": "Ikan", "y": 2021, "conf": "High", "vol": null, "unit": ""}], "conf": "High"}, {"id": "K022", "s": "7171", "t": "7103", "items": [{"eid": "T0033", "c": "Bawang merah", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0034", "c": "Bawang putih", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0035", "c": "Beras", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0036", "c": "Gula pasir", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0037", "c": "Minyak goreng", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0038", "c": "Telur", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}], "conf": "Medium"}, {"id": "K023", "s": "7171", "t": "7104", "items": [{"eid": "T0039", "c": "Bawang merah", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0040", "c": "Bawang putih", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0041", "c": "Beras", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0042", "c": "Gula pasir", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0043", "c": "Minyak goreng", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0044", "c": "Telur", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}], "conf": "Medium"}, {"id": "K024", "s": "7171", "t": "7109", "items": [{"eid": "T0045", "c": "Bawang merah", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0046", "c": "Bawang putih", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0047", "c": "Beras", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0048", "c": "Gula pasir", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0049", "c": "Minyak goreng", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}, {"eid": "T0050", "c": "Telur", "y": 2025, "conf": "Medium", "vol": null, "unit": ""}], "conf": "Medium"}, {"id": "K025", "s": "7371", "t": "6310", "items": [{"eid": "T0051", "c": "Bawang merah", "y": 2026, "conf": "Medium", "vol": 165.0, "unit": "tonnes"}, {"eid": "T0052", "c": "Cabai", "y": 2026, "conf": "Medium", "vol": 5.0, "unit": "tonnes"}, {"eid": "T0053", "c": "Cabai merah", "y": 2026, "conf": "Medium", "vol": 6.5, "unit": "tonnes"}, {"eid": "T0054", "c": "Kubis/kol", "y": 2026, "conf": "Medium", "vol": 1.6, "unit": "tonnes"}, {"eid": "T0055", "c": "Labu siam", "y": 2026, "conf": "Medium", "vol": 1.5, "unit": "tonnes"}, {"eid": "T0056", "c": "Mangga", "y": 2026, "conf": "Medium", "vol": 5.0, "unit": "tonnes"}, {"eid": "T0057", "c": "Tomat", "y": 2026, "conf": "Medium", "vol": 2.5, "unit": "tonnes"}], "conf": "Medium"}]};
+const N = new Map(DATA.nodes.map(n => [n.id, { ...n, level: 'prov' }]));
+DATA.knodes.forEach(n => N.set(n.id, { ...n, level: 'kab' }));
+const E = DATA.edges, KE = DATA.kedges;
+const $ = id => document.getElementById(id);
+const svg = $('map'), plate = $('plate'), tip = $('tip'), panel = $('panel');
+const LON0 = 94.3, LON1 = 141.6, LAT0 = 6.6, LAT1 = -11.2;
+const state = { level: 'both', conf: 'all', minv: 0, sel: '', dir: 'both', k: 1, tx: 0, ty: 0 };
+
+function fmt(v) {
+  if (v >= 1000) return 'Rp ' + (v / 1000).toLocaleString('en-US', { maximumFractionDigits: 2, minimumFractionDigits: 2 }) + ' tn';
+  if (v >= 1) return 'Rp ' + v.toLocaleString('en-US', { maximumFractionDigits: 2, minimumFractionDigits: 2 }) + ' bn';
+  return 'Rp ' + Math.round(v * 1000).toLocaleString('en-US') + ' mn';
+}
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const showProv = () => state.level !== 'kab';
+const showKab = () => state.level !== 'prov';
+
+const vmin = Math.min(...E.map(e => e.v)), vmax = Math.max(...E.map(e => e.v));
+const L0 = Math.log10(vmin), L1 = Math.log10(vmax);
+const width = v => 0.6 + 4.8 * Math.pow((Math.log10(v) - L0) / (L1 - L0), 1.8);
+const tot = new Map(DATA.nodes.map(n => [n.id, 0]));
+E.forEach(e => { tot.set(e.s, tot.get(e.s) + e.v); tot.set(e.t, tot.get(e.t) + e.v); });
+const tmax = Math.max(...tot.values());
+const radius = id => N.get(id).level === 'kab' ? 4.5 : 3.5 + 10 * Math.sqrt(tot.get(id) / tmax);
+
+let W = 1000, H = 400, S = 1, OX = 0, OY = 0;
+function layout() {
+  W = Math.max(320, plate.clientWidth);
+  H = Math.round(Math.max(300, Math.min(W / 2.45, 620)));
+  S = Math.min(W / (LON1 - LON0), H / (LAT0 - LAT1));
+  OX = (W - S * (LON1 - LON0)) / 2; OY = (H - S * (LAT0 - LAT1)) / 2;
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.setAttribute('height', H);
+}
+const px = lon => (OX + (lon - LON0) * S) * state.k + state.tx;
+const py = lat => (OY + (LAT0 - lat) * S) * state.k + state.ty;
+
+const visible = e => (state.conf !== 'high' || e.conf === 'High') && e.v >= state.minv;
+const kvisible = e => state.conf !== 'high' || e.conf === 'High';
+const provOf = id => N.get(id).level === 'kab' ? N.get(id).prov : id;
+function incident(e) {     // works for province and kab/kota edges
+  if (!state.sel) return true;
+  const sel = state.sel, selKab = N.get(sel).level === 'kab';
+  const match = id => selKab ? id === sel : provOf(id) === sel;
+  if (state.dir === 'in') return match(e.t);
+  if (state.dir === 'out') return match(e.s);
+  return match(e.s) || match(e.t);
+}
+
+function geom(e, bend) {
+  const a = N.get(e.s), b = N.get(e.t);
+  const x1 = px(a.lon), y1 = py(a.lat), x2 = px(b.lon), y2 = py(b.lat);
+  const dx = x2 - x1, dy = y2 - y1;
+  const cx = (x1 + x2) / 2 - dy * bend, cy = (y1 + y2) / 2 + dx * bend;
+  const ra = radius(e.s) + 2, rb = radius(e.t) + 3;
+  const ux1 = cx - x1, uy1 = cy - y1, l1 = Math.hypot(ux1, uy1) || 1;
+  const ux2 = x2 - cx, uy2 = y2 - cy, l2 = Math.hypot(ux2, uy2) || 1;
+  return { sx: x1 + ux1 / l1 * ra, sy: y1 + uy1 / l1 * ra, cx, cy, ex: x2 - ux2 / l2 * rb, ey: y2 - uy2 / l2 * rb, ux: ux2 / l2, uy: uy2 / l2 };
+}
+function arrowSvg(g, w, cls, op, extra, hitAttr) {
+  const d = `M${g.sx.toFixed(1)},${g.sy.toFixed(1)} Q${g.cx.toFixed(1)},${g.cy.toFixed(1)} ${g.ex.toFixed(1)},${g.ey.toFixed(1)}`;
+  const ah = 4 + w * 0.8, hw = ah * 0.55, bx = g.ex - g.ux * ah, by = g.ey - g.uy * ah;
+  const tri = `${g.ex.toFixed(1)},${g.ey.toFixed(1)} ${(bx - g.uy * hw).toFixed(1)},${(by + g.ux * hw).toFixed(1)} ${(bx + g.uy * hw).toFixed(1)},${(by - g.ux * hw).toFixed(1)}`;
+  const arrowCls = cls.split(' ')[0];
+  return `<g class="${extra}"><path class="edge ${cls}" d="${d}" stroke-width="${w.toFixed(2)}" stroke-opacity="${op}"/>` +
+    `<polygon class="arrow ${arrowCls}" points="${tri}" fill-opacity="${Math.min(1, op + 0.15)}"/>` +
+    `<path class="hit" d="${d}" stroke-width="${Math.max(12, w + 8)}" ${hitAttr}/></g>`;
+}
+
+function render() {
+  const parts = [];
+  for (let lon = 95; lon <= 140; lon += 5) {
+    const x = px(lon);
+    parts.push(`<line class="grat" x1="${x}" y1="0" x2="${x}" y2="${H}"/><text class="grat-label" x="${x + 3}" y="14">${lon}°E</text>`);
+  }
+  for (let lat = 5; lat >= -10; lat -= 5) {
+    const y = py(lat);
+    parts.push(`<line class="grat" x1="0" y1="${y}" x2="${W}" y2="${y}"${lat === 0 ? ' stroke-dasharray="2 4"' : ''}/>` +
+      `<text class="grat-label" x="${W - 6}" y="${y - 4}" text-anchor="end">${lat === 0 ? 'Equator' : Math.abs(lat) + '°' + (lat > 0 ? 'N' : 'S')}</text>`);
+  }
+  DATA.regions.forEach(r => parts.push(`<text class="region" x="${px(r.lon)}" y="${py(r.lat)}" text-anchor="middle">${r.name}</text>`));
+
+  const shown = showProv() ? E.filter(visible).sort((a, b) => (a.conf === 'High') - (b.conf === 'High') || b.v - a.v) : [];
+  const kshown = showKab() ? KE.filter(kvisible) : [];
+
+  // membership links (both levels visible)
+  if (showProv() && showKab()) DATA.knodes.forEach(n => {
+    const p = N.get(n.prov);
+    const dim = state.sel && provOf(n.id) !== provOf(state.sel) ? ' dim' : '';
+    parts.push(`<line class="member${dim}" x1="${px(n.lon)}" y1="${py(n.lat)}" x2="${px(p.lon)}" y2="${py(p.lat)}"/>`);
+  });
+  shown.forEach(e => {
+    const cls = e.conf === 'High' ? 'high' : 'medium';
+    const both = state.level === 'both' && !state.sel;   // fade province arrows so kab/kota links read on top
+    const op = cls === 'high' ? (both ? 0.55 : 0.85) : (both ? 0.22 : 0.42);
+    parts.push(arrowSvg(geom(e, 0.18), width(e.v), cls, op, incident(e) ? '' : 'dim', `data-e="${e.id}"`));
+  });
+  kshown.forEach(e => {
+    parts.push(arrowSvg(geom(e, 0.12), 1.4 + Math.min(1.6, 0.3 * e.items.length), 'kab' + (e.conf === 'High' ? '' : ' medium-k'), 0.9,
+      incident(e) ? '' : 'dim', `data-k="${e.id}"`));
+  });
+
+  const activeIds = new Set();
+  [...shown, ...kshown].forEach(e => { if (incident(e)) { activeIds.add(e.s); activeIds.add(e.t); } });
+  const nodeDim = id => state.sel && id !== state.sel && !activeIds.has(id) ? ' dim' : '';
+  const label = (n, x, y, r, cls) => {
+    const o = r + 4, p = n.lp || 'r';
+    let lx = x + o, ly = y + 4, anc = 'start';
+    if (p === 'l') { lx = x - o; anc = 'end'; }
+    if (p === 't') { lx = x; ly = y - o - 2; anc = 'middle'; }
+    if (p === 'b') { lx = x; ly = y + o + 10; anc = 'middle'; }
+    if (p === 'bl') { lx = x - o * .6; ly = y + o + 8; anc = 'end'; }
+    if (p === 'br') { lx = x + o * .6; ly = y + o + 8; anc = 'start'; }
+    return `<text class="${cls}${nodeDim(n.id)}" x="${lx}" y="${ly}" text-anchor="${anc}">${esc(n.short)}</text>`;
+  };
+  if (showProv()) DATA.nodes.forEach(n => {
+    const x = px(n.lon), y = py(n.lat), r = radius(n.id);
+    parts.push(`<circle class="node${state.sel === n.id ? ' sel' : ''}${nodeDim(n.id)}" cx="${x}" cy="${y}" r="${r}" data-n="${n.id}" tabindex="0" role="button" aria-label="${esc(n.name)}"/>`);
+    parts.push(label(n, x, y, r, 'nlabel'));
+  });
+  if (showKab()) DATA.knodes.forEach(n => {
+    const x = px(n.lon), y = py(n.lat), h = 4.5;
+    parts.push(`<rect class="knode${state.sel === n.id ? ' sel' : ''}${nodeDim(n.id)}" x="${x - h}" y="${y - h}" width="${2 * h}" height="${2 * h}" rx="1.5" data-n="${n.id}" tabindex="0" role="button" aria-label="${esc(n.name)}"/>`);
+    if (state.k >= 2.5 || state.level === 'kab' && state.k >= 1.8 || state.sel === n.id) parts.push(label({ ...n, lp: 'r' }, x, y, h, 'klabel'));
+  });
+  svg.innerHTML = parts.join('');
+  renderPanel(shown, kshown);
+  renderTables(shown, kshown);
+}
+
+function reporterText(e) {
+  return e.reported.map(r => r.map === 'pembelian'
+    ? `${N.get(e.t).name} (purchases map, PDF p.${r.page})`
+    : `${N.get(e.s).name} (sales map, PDF p.${r.page})`).join('; ');
+}
+const itemText = it => `${esc(it.c)} · ${it.y}${it.vol != null ? ' · ' + it.vol + ' ' + esc(it.unit) : ''} · ${it.conf === 'High' ? 'official table' : 'news text'}`;
+
+function rowsHtml(list, labelOf, max) {
+  if (!list.length) return '<p class="empty">No flows match the current filters.</p>';
+  return '<ul class="rows">' + list.map(e => `<li class="row"><span class="n">${labelOf(e)}${e.conf === 'High' ? '' : '<span class="tag">one side</span>'}</span>` +
+    `<span class="val">${fmt(e.v)}</span><span class="bar"><i style="width:${Math.max(1.5, 100 * e.v / max).toFixed(1)}%"></i></span></li>`).join('') + '</ul>';
+}
+function krowsHtml(list, labelOf) {
+  if (!list.length) return '<p class="empty">No documented kab/kota links.</p>';
+  return '<ul class="rows">' + list.map(e => `<li class="row"><span class="n">${labelOf(e)}</span><span class="val">${e.items.length} item${e.items.length > 1 ? 's' : ''}</span>` +
+    `<span class="det">${e.items.map(itemText).join('<br>')}</span></li>`).join('') + '</ul>';
+}
+
+function renderPanel(shown, kshown) {
+  if (!state.sel) {
+    let h = '';
+    if (showProv()) {
+      const top = shown.slice().sort((a, b) => b.v - a.v).slice(0, 8);
+      h += `<h2>Largest province flows</h2>` + rowsHtml(top, e => `${esc(N.get(e.s).short)} → ${esc(N.get(e.t).short)}`, top.length ? top[0].v : 1);
+    }
+    if (showKab()) {
+      const hubs = new Map();
+      kshown.forEach(e => hubs.set(e.t, (hubs.get(e.t) || 0) + 1));
+      const list = [...hubs].sort((a, b) => b[1] - a[1]).slice(0, 6);
+      h += `<h2>Kab/kota receiving the most links</h2><ul class="rows">` + list.map(([id, c]) =>
+        `<li class="row"><span class="n">${esc(N.get(id).name)}</span><span class="val">${c} supplying kab/kota</span></li>`).join('') + '</ul>';
+    }
+    panel.innerHTML = h + `<p class="sub">Click a province or kab/kota on the map to see its partners.</p>`;
+    return;
+  }
+  const n = N.get(state.sel);
+  let h;
+  if (n.level === 'kab') {
+    const ins = kshown.filter(e => e.t === n.id), outs = kshown.filter(e => e.s === n.id);
+    h = `<h2>${esc(n.name)}</h2><p class="sub">Kabupaten/kota · part of ${esc(N.get(n.prov).name)}</p>`;
+    if (state.dir !== 'out') h += `<h3>Supplied by</h3>` + krowsHtml(ins, e => esc(N.get(e.s).name));
+    if (state.dir !== 'in') h += `<h3>Supplies</h3>` + krowsHtml(outs, e => esc(N.get(e.t).name));
+  } else {
+    const ins = shown.filter(e => e.t === n.id), outs = shown.filter(e => e.s === n.id);
+    const max = Math.max(1e-9, ...ins.map(e => e.v), ...outs.map(e => e.v));
+    const sum = l => l.reduce((a, e) => a + e.v, 0);
+    h = `<h2>${esc(n.name)}</h2><p class="sub">${esc(n.island)} · total purchases ${n.buy ? fmt(n.buy) : 'not available'} (BPS Lampiran 2)</p>`;
+    if (showProv()) {
+      if (state.dir !== 'out') h += `<h3>Buys from · ${fmt(sum(ins))} mapped</h3>` + rowsHtml(ins.sort((a, b) => b.v - a.v), e => esc(N.get(e.s).name), max);
+      if (state.dir !== 'in') h += `<h3>Sells to · ${fmt(sum(outs))} mapped</h3>` + rowsHtml(outs.sort((a, b) => b.v - a.v), e => esc(N.get(e.t).name), max);
+    }
+    const members = DATA.knodes.filter(k => k.prov === n.id);
+    if (showKab()) h += `<h3>Kab/kota in this network</h3>` + (members.length
+      ? '<ul class="rows">' + members.map(k => `<li class="row"><span class="n">${esc(k.name)}</span></li>`).join('') + '</ul>'
+      : '<p class="empty">None of its kab/kota have documented commodity links.</p>');
+  }
+  panel.innerHTML = h + `<button type="button" id="clearsel">Clear selection</button>`;
+  $('clearsel').onclick = () => select('');
+}
+
+function renderTables(shown, kshown) {
+  $('tablesum').textContent = `Province flows as a table (${shown.length} shown)`;
+  $('table').innerHTML = '<thead><tr><th>Seller (origin)</th><th>Buyer (destination)</th><th style="text-align:right">Value, 2024</th><th>Evidence</th><th>Reported by</th></tr></thead><tbody>' +
+    shown.slice().sort((a, b) => b.v - a.v).map(e => `<tr><td>${esc(N.get(e.s).name)}</td><td>${esc(N.get(e.t).name)}</td><td class="num">${fmt(e.v)}</td>` +
+      `<td>${e.conf === 'High' ? 'Both sides' : 'One side'}</td><td>${esc(reporterText(e))}</td></tr>`).join('') + '</tbody>';
+  const rows = kshown.flatMap(e => e.items.map(it => ({ e, it })));
+  $('ktablesum').textContent = `Kab/kota flows as a table (${rows.length} commodity edges shown)`;
+  $('ktable').innerHTML = '<thead><tr><th>Edge</th><th>Origin</th><th>Destination</th><th>Commodity</th><th>Year</th><th style="text-align:right">Volume</th><th>Evidence</th></tr></thead><tbody>' +
+    rows.map(({ e, it }) => `<tr><td>${it.eid}</td><td>${esc(N.get(e.s).name)}</td><td>${esc(N.get(e.t).name)}</td><td>${esc(it.c)}</td><td>${it.y}</td>` +
+      `<td class="num">${it.vol != null ? it.vol + ' ' + esc(it.unit) : '–'}</td><td>${it.conf === 'High' ? 'Official table' : 'News text'}</td></tr>`).join('') + '</tbody>';
+}
+
+function legend() {
+  const line = (cls, dash) => `<svg width="34" height="10"><line x1="1" y1="5" x2="27" y2="5" stroke="var(--${cls})" stroke-width="3" ${dash ? 'stroke-dasharray="5 4"' : ''} stroke-linecap="round"/><polygon points="33,5 26,1.5 26,8.5" fill="var(--${cls})"/></svg>`;
+  const ws = [1, 100, 10000, 100000].map(v => `<span class="key"><svg width="26" height="10"><line x1="1" y1="5" x2="25" y2="5" stroke="var(--ink-2)" stroke-width="${width(v).toFixed(2)}" stroke-linecap="round"/></svg>${fmt(v).replace('.00', '')}</span>`).join('');
+  $('legend').innerHTML =
+    `<span class="key"><svg width="22" height="22"><circle cx="11" cy="11" r="8" fill="var(--node)"/></svg>Province (size: mapped flows)</span>` +
+    `<span class="key">${line('high', false)}Province flow, both sides</span><span class="key">${line('medium', true)}Province flow, one side</span>` + ws +
+    `<span class="key"><svg width="14" height="14"><rect x="2" y="2" width="10" height="10" rx="1.5" fill="var(--kab)"/></svg>Kab/kota</span>` +
+    `<span class="key">${line('kab', false)}Kab/kota link, official table</span><span class="key">${line('kab', true)}Kab/kota link, news text</span>` +
+    `<span class="key"><svg width="30" height="10"><line x1="1" y1="5" x2="29" y2="5" stroke="var(--muted)" stroke-dasharray="1 3"/></svg>Part of province</span>`;
+}
+
+function facts() {
+  const high = E.filter(e => e.conf === 'High').length;
+  const kitems = KE.reduce((a, e) => a + e.items.length, 0);
+  $('facts').innerHTML = `<li><b>${DATA.nodes.length}</b>provinces</li><li><b>${E.length}</b>province flows (${high} confirmed by both sides)</li>` +
+    `<li><b>${DATA.knodes.length}</b>kab/kota</li><li><b>${kitems}</b>kab/kota commodity edges</li><li><b>${DATA.knodes.length}</b>part-of links</li>`;
+  $('reviewnote').textContent = `${DATA.review} province pairs are left out because the two provinces disagree or the box looks like a publication error.`;
+}
+
+// ---- interaction
+function select(id) { state.sel = id; $('prov').value = id; tip.hidden = true; render(); }
+function showTip(html, evt) {
+  tip.innerHTML = html; tip.hidden = false;
+  const r = plate.getBoundingClientRect();
+  let x = evt.clientX - r.left + 14, y = evt.clientY - r.top + 14;
+  const tw = tip.offsetWidth, th = tip.offsetHeight;
+  if (x + tw > r.width - 6) x = evt.clientX - r.left - tw - 14;
+  if (y + th > r.height - 6) y = evt.clientY - r.top - th - 14;
+  tip.style.left = Math.max(6, x) + 'px'; tip.style.top = Math.max(6, y) + 'px';
+}
+svg.addEventListener('pointermove', evt => {
+  if (drag) return;
+  const t = evt.target, ds = t.dataset || {};
+  if (ds.e) {
+    const e = E.find(x => x.id === ds.e);
+    showTip(`<div><b>${esc(N.get(e.s).name)} → ${esc(N.get(e.t).name)}</b></div><div class="v">${fmt(e.v)}</div>` +
+      `<div class="m">${e.conf === 'High' ? 'Confirmed by both provinces' : 'Printed by one province only'}</div>` +
+      `<div class="m">Reported by ${esc(reporterText(e))}</div>`, evt);
+  } else if (ds.k) {
+    const e = KE.find(x => x.id === ds.k);
+    showTip(`<div><b>${esc(N.get(e.s).name)} → ${esc(N.get(e.t).name)}</b></div><ul>${e.items.map(it => `<li>${itemText(it)}</li>`).join('')}</ul>`, evt);
+  } else if (ds.n) {
+    const n = N.get(ds.n);
+    if (n.level === 'kab') {
+      const ins = KE.filter(e => e.t === n.id && kvisible(e)).length, outs = KE.filter(e => e.s === n.id && kvisible(e)).length;
+      showTip(`<div><b>${esc(n.name)}</b></div><div class="m">Part of ${esc(N.get(n.prov).name)}</div><div class="m">${ins} supplying · ${outs} supplied</div>`, evt);
+    } else {
+      const ins = E.filter(e => e.t === n.id && visible(e)).length, outs = E.filter(e => e.s === n.id && visible(e)).length;
+      showTip(`<div><b>${esc(n.name)}</b></div><div class="m">${esc(n.island)}</div><div class="m">${ins} supplying provinces · ${outs} buying provinces</div>`, evt);
+    }
+  } else tip.hidden = true;
+});
+svg.addEventListener('pointerleave', () => { tip.hidden = true; });
+svg.addEventListener('click', evt => {
+  if (moved) return;
+  const ds = evt.target.dataset || {};
+  if (ds.n) select(state.sel === ds.n ? '' : ds.n);
+  else if (ds.e) select(E.find(x => x.id === ds.e).t);
+  else if (ds.k) select(KE.find(x => x.id === ds.k).t);
+});
+svg.addEventListener('keydown', evt => {
+  const ds = evt.target.dataset || {};
+  if ((evt.key === 'Enter' || evt.key === ' ') && ds.n) { evt.preventDefault(); select(state.sel === ds.n ? '' : ds.n); }
+});
+
+function zoomAt(f, cx, cy) {
+  const k = Math.min(10, Math.max(1, state.k * f)), real = k / state.k;
+  state.tx = cx - (cx - state.tx) * real; state.ty = cy - (cy - state.ty) * real; state.k = k;
+  clamp(); render();
+}
+function clamp() {
+  if (state.k === 1) { state.tx = 0; state.ty = 0; return; }
+  state.tx = Math.min(0, Math.max(W - W * state.k, state.tx));
+  state.ty = Math.min(0, Math.max(H - H * state.k, state.ty));
+}
+function toSvg(evt) { const r = svg.getBoundingClientRect(); return [(evt.clientX - r.left) * W / r.width, (evt.clientY - r.top) * H / r.height]; }
+svg.addEventListener('wheel', evt => { evt.preventDefault(); const [x, y] = toSvg(evt); zoomAt(evt.deltaY < 0 ? 1.25 : 0.8, x, y); }, { passive: false });
+let drag = null, moved = false;
+svg.addEventListener('pointerdown', evt => { drag = { p: toSvg(evt), tx: state.tx, ty: state.ty }; moved = false; });
+window.addEventListener('pointermove', evt => {
+  if (!drag) return;
+  const [x, y] = toSvg(evt);
+  if (Math.hypot(x - drag.p[0], y - drag.p[1]) > 4) { moved = true; svg.classList.add('dragging'); }
+  if (moved) { state.tx = drag.tx + x - drag.p[0]; state.ty = drag.ty + y - drag.p[1]; clamp(); render(); }
+});
+window.addEventListener('pointerup', () => { drag = null; svg.classList.remove('dragging'); setTimeout(() => { moved = false; }, 0); });
+$('zin').onclick = () => zoomAt(1.4, W / 2, H / 2);
+$('zout').onclick = () => zoomAt(1 / 1.4, W / 2, H / 2);
+$('zreset').onclick = () => { state.k = 1; clamp(); render(); };
+$('zjava').onclick = () => {
+  state.k = Math.min(10, W / ((116.5 - 104.8) * S));
+  const cx = OX + (110.6 - LON0) * S, cy = OY + (LAT0 - (-6.9)) * S;
+  state.tx = W / 2 - cx * state.k; state.ty = H / 2 - cy * state.k; clamp(); render();
+};
+
+const press = (sel, btn) => document.querySelectorAll(sel).forEach(x => x.setAttribute('aria-pressed', String(x === btn)));
+document.querySelectorAll('[data-level]').forEach(b => b.onclick = () => {
+  state.level = b.dataset.level; press('[data-level]', b);
+  if (state.sel && ((state.level === 'prov' && N.get(state.sel).level === 'kab') || (state.level === 'kab' && N.get(state.sel).level === 'prov'))) state.sel = '';
+  $('prov').value = state.sel; render();
+});
+$('conf-all').onclick = () => { state.conf = 'all'; press('#conf-all,#conf-high', $('conf-all')); render(); };
+$('conf-high').onclick = () => { state.conf = 'high'; press('#conf-all,#conf-high', $('conf-high')); render(); };
+$('minv').onchange = evt => { state.minv = +evt.target.value; render(); };
+const provSel = $('prov');
+provSel.innerHTML = '<option value="">No selection</option><optgroup label="Provinces">' +
+  [...DATA.nodes].sort((a, b) => a.name.localeCompare(b.name)).map(n => `<option value="${n.id}">${esc(n.name)}</option>`).join('') +
+  '</optgroup><optgroup label="Kabupaten/kota">' +
+  [...DATA.knodes].sort((a, b) => a.name.localeCompare(b.name)).map(n => `<option value="${n.id}">${esc(n.name)}</option>`).join('') + '</optgroup>';
+provSel.onchange = evt => {
+  const id = evt.target.value;
+  if (id && N.get(id).level === 'kab' && state.level === 'prov') press('[data-level]', document.querySelector('[data-level="both"]')), state.level = 'both';
+  if (id && N.get(id).level === 'prov' && state.level === 'kab') press('[data-level]', document.querySelector('[data-level="both"]')), state.level = 'both';
+  select(id);
+};
+document.querySelectorAll('[data-dir]').forEach(b => b.onclick = () => { state.dir = b.dataset.dir; press('[data-dir]', b); render(); });
+let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { layout(); clamp(); render(); }, 120); });
+
+legend(); facts(); layout(); render();
+</script>

@@ -1,0 +1,138 @@
+id,region_name,region_code,region_type,island_group
+1105,Kabupaten Aceh Barat,11.05,Regency,Sumatra
+1109,Kabupaten Simeulue,11.09,Regency,Sumatra
+1110,Kabupaten Aceh Singkil,11.10,Regency,Sumatra
+1114,Kabupaten Aceh Jaya,11.14,Regency,Sumatra
+1201,Kabupaten Tapanuli Tengah,12.01,Regency,Sumatra
+1202,Kabupaten Tapanuli Utara,12.02,Regency,Sumatra
+1206,Kabupaten Karo,12.06,Regency,Sumatra
+1211,Kabupaten Dairi,12.11,Regency,Sumatra
+1212,Kabupaten Toba,12.12,Regency,Sumatra
+1214,Kabupaten Nias Selatan,12.14,Regency,Sumatra
+1216,Kabupaten Humbang Hasundutan,12.16,Regency,Sumatra
+1217,Kabupaten Samosir,12.17,Regency,Sumatra
+1278,Kota Gunungsitoli,12.78,City,Sumatra
+1403,Kabupaten Bengkalis,14.03,Regency,Sumatra
+1408,Kabupaten Siak,14.08,Regency,Sumatra
+1410,Kabupaten Kepulauan Meranti,14.10,Regency,Sumatra
+1472,Kota Dumai,14.72,City,Sumatra
+1506,Kabupaten Tanjung Jabung Barat,15.06,Regency,Sumatra
+1801,Kabupaten Lampung Selatan,18.01,Regency,Sumatra
+1903,Kabupaten Bangka Selatan,19.03,Regency,Sumatra
+1906,Kabupaten Belitung Timur,19.06,Regency,Sumatra
+2101,Kabupaten Bintan,21.01,Regency,Sumatra
+2102,Kabupaten Karimun,21.02,Regency,Sumatra
+2103,Kabupaten Natuna,21.03,Regency,Sumatra
+2104,Kabupaten Lingga,21.04,Regency,Sumatra
+2105,Kabupaten Kepulauan Anambas,21.05,Regency,Sumatra
+2171,Kota Batam,21.71,City,Sumatra
+2172,Kota Tanjung Pinang,21.72,City,Sumatra
+3510,Kabupaten Banyuwangi,35.10,Regency,Java
+3512,Kabupaten Situbondo,35.12,Regency,Java
+3524,Kabupaten Lamongan,35.24,Regency,Java
+3526,Kabupaten Bangkalan,35.26,Regency,Java
+3529,Kabupaten Sumenep,35.29,Regency,Java
+3578,Kota Surabaya,35.78,City,Java
+3672,Kota Cilegon,36.72,City,Java
+5301,Kabupaten Kupang,53.01,Regency,Bali-Nusa Tenggara
+5303,Kabupaten Timor Tengah Utara,53.03,Regency,Bali-Nusa Tenggara
+5304,Kabupaten Belu,53.04,Regency,Bali-Nusa Tenggara
+5305,Kabupaten Alor,53.05,Regency,Bali-Nusa Tenggara
+5306,Kabupaten Flores Timur,53.06,Regency,Bali-Nusa Tenggara
+5307,Kabupaten Sikka,53.07,Regency,Bali-Nusa Tenggara
+5308,Kabupaten Ende,53.08,Regency,Bali-Nusa Tenggara
+5310,Kabupaten Manggarai,53.10,Regency,Bali-Nusa Tenggara
+5313,Kabupaten Lembata,53.13,Regency,Bali-Nusa Tenggara
+5314,Kabupaten Rote Ndao,53.14,Regency,Bali-Nusa Tenggara
+5315,Kabupaten Manggarai Barat,53.15,Regency,Bali-Nusa Tenggara
+5316,Kabupaten Nagekeo,53.16,Regency,Bali-Nusa Tenggara
+5318,Kabupaten Sumba Barat Daya,53.18,Regency,Bali-Nusa Tenggara
+5320,Kabupaten Sabu Raijua,53.20,Regency,Bali-Nusa Tenggara
+5371,Kota Kupang,53.71,City,Bali-Nusa Tenggara
+6101,Kabupaten Sambas,61.01,Regency,Kalimantan
+6104,Kabupaten Ketapang,61.04,Regency,Kalimantan
+6111,Kabupaten Kayong Utara,61.11,Regency,Kalimantan
+6112,Kabupaten Kubu Raya,61.12,Regency,Kalimantan
+6171,Kota Pontianak,61.71,City,Kalimantan
+6207,Kabupaten Seruyan,62.07,Regency,Kalimantan
+6302,Kabupaten Kotabaru,63.02,Regency,Kalimantan
+6310,Kabupaten Tanah Bumbu,63.10,Regency,Kalimantan
+6401,Kabupaten Paser,64.01,Regency,Kalimantan
+6471,Kota Balikpapan,64.71,City,Kalimantan
+6472,Kota Samarinda,64.72,City,Kalimantan
+6474,Kota Bontang,64.74,City,Kalimantan
+6503,Kabupaten Nunukan,65.03,Regency,Kalimantan
+6571,Kota Tarakan,65.71,City,Kalimantan
+7103,Kabupaten Kepulauan Sangihe,71.03,Regency,Sulawesi
+7105,Kabupaten Minahasa Selatan,71.05,Regency,Sulawesi
+7109,Kabupaten Kep. Siau Tagulandang Biaro,71.09,Regency,Sulawesi
+7171,Kota Manado,71.71,City,Sulawesi
+7172,Kota Bitung,71.72,City,Sulawesi
+7203,Kabupaten Donggala,72.03,Regency,Sulawesi
+7204,Kabupaten Toli-Toli,72.04,Regency,Sulawesi
+7206,Kabupaten Morowali,72.06,Regency,Sulawesi
+7208,Kabupaten Parigi Moutong,72.08,Regency,Sulawesi
+7209,Kabupaten Tojo Una Una,72.09,Regency,Sulawesi
+7211,Kabupaten Banggai Laut,72.11,Regency,Sulawesi
+7212,Kabupaten Morowali Utara,72.12,Regency,Sulawesi
+7301,Kabupaten Kepulauan Selayar,73.01,Regency,Sulawesi
+7302,Kabupaten Bulukumba,73.02,Regency,Sulawesi
+7308,Kabupaten Bone,73.08,Regency,Sulawesi
+7311,Kabupaten Barru,73.11,Regency,Sulawesi
+7313,Kabupaten Wajo,73.13,Regency,Sulawesi
+7371,Kota Makassar,73.71,City,Sulawesi
+7401,Kabupaten Kolaka,74.01,Regency,Sulawesi
+7403,Kabupaten Muna,74.03,Regency,Sulawesi
+7404,Kabupaten Buton,74.04,Regency,Sulawesi
+7406,Kabupaten Bombana,74.06,Regency,Sulawesi
+7407,Kabupaten Wakatobi,74.07,Regency,Sulawesi
+7408,Kabupaten Kolaka Utara,74.08,Regency,Sulawesi
+7412,Kabupaten Konawe Kepulauan,74.12,Regency,Sulawesi
+7414,Kabupaten Buton Tengah,74.14,Regency,Sulawesi
+7415,Kabupaten Buton Selatan,74.15,Regency,Sulawesi
+7471,Kota Kendari,74.71,City,Sulawesi
+7472,Kota Bau Bau,74.72,City,Sulawesi
+7502,Kabupaten Boalemo,75.02,Regency,Sulawesi
+7504,Kabupaten Pohuwato,75.04,Regency,Sulawesi
+7505,Kabupaten Gorontalo Utara,75.05,Regency,Sulawesi
+7571,Kota Gorontalo,75.71,City,Sulawesi
+7602,Kabupaten Mamuju,76.02,Regency,Sulawesi
+7604,Kabupaten Polewali Mandar,76.04,Regency,Sulawesi
+7605,Kabupaten Majene,76.05,Regency,Sulawesi
+7606,Kabupaten Mamuju Tengah,76.06,Regency,Sulawesi
+8101,Kabupaten Maluku Tengah,81.01,Regency,Maluku
+8102,Kabupaten Maluku Tenggara,81.02,Regency,Maluku
+8103,Kabupaten Kepulauan Tanimbar,81.03,Regency,Maluku
+8104,Kabupaten Buru,81.04,Regency,Maluku
+8105,Kabupaten Seram Bagian Timur,81.05,Regency,Maluku
+8106,Kabupaten Seram Bagian Barat,81.06,Regency,Maluku
+8107,Kabupaten Kepulauan Aru,81.07,Regency,Maluku
+8108,Kabupaten Maluku Barat Daya,81.08,Regency,Maluku
+8109,Kabupaten Buru Selatan,81.09,Regency,Maluku
+8171,Kota Ambon,81.71,City,Maluku
+8172,Kota Tual,81.72,City,Maluku
+8201,Kabupaten Halmahera Barat,82.01,Regency,Maluku
+8203,Kabupaten Halmahera Utara,82.03,Regency,Maluku
+8204,Kabupaten Halmahera Selatan,82.04,Regency,Maluku
+8205,Kabupaten Kepulauan Sula,82.05,Regency,Maluku
+8206,Kabupaten Halmahera Timur,82.06,Regency,Maluku
+8207,Kabupaten Pulau Morotai,82.07,Regency,Maluku
+8208,Kabupaten Pulau Taliabu,82.08,Regency,Maluku
+8271,Kota Ternate,82.71,City,Maluku
+8272,Kota Tidore Kepulauan,82.72,City,Maluku
+9105,Kabupaten Kepulauan Yapen,91.05,Regency,Papua
+9106,Kabupaten Biak Numfor,91.06,Regency,Papua
+9115,Kabupaten Waropen,91.15,Regency,Papua
+9119,Kabupaten Supiori,91.19,Regency,Papua
+9120,Kabupaten Mamberamo Raya,91.20,Regency,Papua
+9202,Kabupaten Manokwari,92.02,Regency,Papua
+9203,Kabupaten Fak Fak,92.03,Regency,Papua
+9207,Kabupaten Teluk Wondama,92.07,Regency,Papua
+9208,Kabupaten Kaimana,92.08,Regency,Papua
+9301,Kabupaten Merauke,93.01,Regency,Papua
+9303,Kabupaten Mappi,93.03,Regency,Papua
+9304,Kabupaten Asmat,93.04,Regency,Papua
+9401,Kabupaten Nabire,94.01,Regency,Papua
+9404,Kabupaten Mimika,94.04,Regency,Papua
+9602,Kabupaten Sorong Selatan,96.02,Regency,Papua
+9603,Kabupaten Raja Ampat,96.03,Regency,Papua

@@ -1,0 +1,12 @@
+requests>=2.32
+httpx>=0.28
+beautifulsoup4>=4.12
+lxml>=5.0
+pandas>=2.2
+openpyxl>=3.1
+pdfplumber>=0.11
+pymupdf>=1.24
+networkx>=3.3
+pydantic>=2.7
+matplotlib>=3.8
+truststore>=0.9

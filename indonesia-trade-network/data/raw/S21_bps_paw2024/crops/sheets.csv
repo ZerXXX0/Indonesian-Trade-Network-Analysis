@@ -1,0 +1,77 @@
+sheet,pdf_page,book_page,province_code,province,map
+1,36,22,11,Aceh,pembelian
+1,38,24,11,Aceh,penjualan
+1,42,28,12,Sumatera Utara,pembelian
+1,44,30,12,Sumatera Utara,penjualan
+1,48,34,13,Sumatera Barat,pembelian
+1,50,36,13,Sumatera Barat,penjualan
+2,54,40,14,Riau,pembelian
+2,56,42,14,Riau,penjualan
+2,60,46,15,Jambi,pembelian
+2,62,48,15,Jambi,penjualan
+2,66,52,16,Sumatera Selatan,pembelian
+2,68,54,16,Sumatera Selatan,penjualan
+3,72,58,17,Bengkulu,pembelian
+3,74,60,17,Bengkulu,penjualan
+3,78,64,18,Lampung,pembelian
+3,80,66,18,Lampung,penjualan
+3,84,70,19,Kepulauan Bangka Belitung,pembelian
+3,86,72,19,Kepulauan Bangka Belitung,penjualan
+4,90,76,21,Kepulauan Riau,pembelian
+4,92,78,21,Kepulauan Riau,penjualan
+4,96,82,31,DKI Jakarta,pembelian
+4,98,84,31,DKI Jakarta,penjualan
+4,102,88,32,Jawa Barat,pembelian
+4,104,90,32,Jawa Barat,penjualan
+5,108,94,33,Jawa Tengah,pembelian
+5,110,96,33,Jawa Tengah,penjualan
+5,114,100,34,DI Yogyakarta,pembelian
+5,116,102,34,DI Yogyakarta,penjualan
+5,120,106,35,Jawa Timur,pembelian
+5,122,108,35,Jawa Timur,penjualan
+6,126,112,36,Banten,pembelian
+6,128,114,36,Banten,penjualan
+6,132,118,51,Bali,pembelian
+6,134,120,51,Bali,penjualan
+6,138,124,52,Nusa Tenggara Barat,pembelian
+6,140,126,52,Nusa Tenggara Barat,penjualan
+7,144,130,53,Nusa Tenggara Timur,pembelian
+7,146,132,53,Nusa Tenggara Timur,penjualan
+7,150,136,61,Kalimantan Barat,pembelian
+7,152,138,61,Kalimantan Barat,penjualan
+7,156,142,62,Kalimantan Tengah,pembelian
+7,158,144,62,Kalimantan Tengah,penjualan
+8,162,148,63,Kalimantan Selatan,pembelian
+8,164,150,63,Kalimantan Selatan,penjualan
+8,168,154,64,Kalimantan Timur,pembelian
+8,170,156,64,Kalimantan Timur,penjualan
+8,174,160,65,Kalimantan Utara,pembelian
+8,176,162,65,Kalimantan Utara,penjualan
+9,180,166,71,Sulawesi Utara,pembelian
+9,182,168,71,Sulawesi Utara,penjualan
+9,186,172,72,Sulawesi Tengah,pembelian
+9,188,174,72,Sulawesi Tengah,penjualan
+9,192,178,73,Sulawesi Selatan,pembelian
+9,194,180,73,Sulawesi Selatan,penjualan
+10,198,184,74,Sulawesi Tenggara,pembelian
+10,200,186,74,Sulawesi Tenggara,penjualan
+10,204,190,75,Gorontalo,pembelian
+10,206,192,75,Gorontalo,penjualan
+10,210,196,76,Sulawesi Barat,pembelian
+10,212,198,76,Sulawesi Barat,penjualan
+11,216,202,81,Maluku,pembelian
+11,218,204,81,Maluku,penjualan
+11,222,208,82,Maluku Utara,pembelian
+11,224,210,82,Maluku Utara,penjualan
+11,228,214,92,Papua Barat,pembelian
+11,230,216,92,Papua Barat,penjualan
+12,234,220,96,Papua Barat Daya,pembelian
+12,236,222,96,Papua Barat Daya,penjualan
+12,240,226,91,Papua,pembelian
+12,242,228,91,Papua,penjualan
+12,246,232,93,Papua Selatan,pembelian
+12,248,234,93,Papua Selatan,penjualan
+13,252,238,94,Papua Tengah,pembelian
+13,254,240,94,Papua Tengah,penjualan
+13,258,244,95,Papua Pegunungan,pembelian
+13,260,246,95,Papua Pegunungan,penjualan

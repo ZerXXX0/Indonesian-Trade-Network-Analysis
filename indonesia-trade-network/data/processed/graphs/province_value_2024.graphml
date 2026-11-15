@@ -1,0 +1,1074 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d4" for="edge" attr.name="edge_id" attr.type="string"/>
+<key id="d3" for="edge" attr.name="confidence" attr.type="string"/>
+<key id="d2" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d1" for="node" attr.name="island_group" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="directed"><node id="11">
+  <data key="d0">Aceh</data>
+  <data key="d1">Sumatra</data>
+</node>
+<node id="12">
+  <data key="d0">Sumatera Utara</data>
+  <data key="d1">Sumatra</data>
+</node>
+<node id="13">
+  <data key="d0">Sumatera Barat</data>
+  <data key="d1">Sumatra</data>
+</node>
+<node id="14">
+  <data key="d0">Riau</data>
+  <data key="d1">Sumatra</data>
+</node>
+<node id="15">
+  <data key="d0">Jambi</data>
+  <data key="d1">Sumatra</data>
+</node>
+<node id="16">
+  <data key="d0">Sumatera Selatan</data>
+  <data key="d1">Sumatra</data>
+</node>
+<node id="17">
+  <data key="d0">Bengkulu</data>
+  <data key="d1">Sumatra</data>
+</node>
+<node id="18">
+  <data key="d0">Lampung</data>
+  <data key="d1">Sumatra</data>
+</node>
+<node id="19">
+  <data key="d0">Kepulauan Bangka Belitung</data>
+  <data key="d1">Sumatra</data>
+</node>
+<node id="21">
+  <data key="d0">Kepulauan Riau</data>
+  <data key="d1">Sumatra</data>
+</node>
+<node id="31">
+  <data key="d0">Daerah Khusus Ibukota Jakarta</data>
+  <data key="d1">Java</data>
+</node>
+<node id="32">
+  <data key="d0">Jawa Barat</data>
+  <data key="d1">Java</data>
+</node>
+<node id="33">
+  <data key="d0">Jawa Tengah</data>
+  <data key="d1">Java</data>
+</node>
+<node id="34">
+  <data key="d0">Daerah Istimewa Yogyakarta</data>
+  <data key="d1">Java</data>
+</node>
+<node id="35">
+  <data key="d0">Jawa Timur</data>
+  <data key="d1">Java</data>
+</node>
+<node id="36">
+  <data key="d0">Banten</data>
+  <data key="d1">Java</data>
+</node>
+<node id="51">
+  <data key="d0">Bali</data>
+  <data key="d1">Bali-Nusa Tenggara</data>
+</node>
+<node id="52">
+  <data key="d0">Nusa Tenggara Barat</data>
+  <data key="d1">Bali-Nusa Tenggara</data>
+</node>
+<node id="53">
+  <data key="d0">Nusa Tenggara Timur</data>
+  <data key="d1">Bali-Nusa Tenggara</data>
+</node>
+<node id="61">
+  <data key="d0">Kalimantan Barat</data>
+  <data key="d1">Kalimantan</data>
+</node>
+<node id="62">
+  <data key="d0">Kalimantan Tengah</data>
+  <data key="d1">Kalimantan</data>
+</node>
+<node id="63">
+  <data key="d0">Kalimantan Selatan</data>
+  <data key="d1">Kalimantan</data>
+</node>
+<node id="64">
+  <data key="d0">Kalimantan Timur</data>
+  <data key="d1">Kalimantan</data>
+</node>
+<node id="65">
+  <data key="d0">Kalimantan Utara</data>
+  <data key="d1">Kalimantan</data>
+</node>
+<node id="71">
+  <data key="d0">Sulawesi Utara</data>
+  <data key="d1">Sulawesi</data>
+</node>
+<node id="72">
+  <data key="d0">Sulawesi Tengah</data>
+  <data key="d1">Sulawesi</data>
+</node>
+<node id="73">
+  <data key="d0">Sulawesi Selatan</data>
+  <data key="d1">Sulawesi</data>
+</node>
+<node id="74">
+  <data key="d0">Sulawesi Tenggara</data>
+  <data key="d1">Sulawesi</data>
+</node>
+<node id="75">
+  <data key="d0">Gorontalo</data>
+  <data key="d1">Sulawesi</data>
+</node>
+<node id="76">
+  <data key="d0">Sulawesi Barat</data>
+  <data key="d1">Sulawesi</data>
+</node>
+<node id="81">
+  <data key="d0">Maluku</data>
+  <data key="d1">Maluku</data>
+</node>
+<node id="82">
+  <data key="d0">Maluku Utara</data>
+  <data key="d1">Maluku</data>
+</node>
+<node id="91">
+  <data key="d0">Papua</data>
+  <data key="d1">Papua</data>
+</node>
+<node id="92">
+  <data key="d0">Papua Barat</data>
+  <data key="d1">Papua</data>
+</node>
+<node id="93">
+  <data key="d0">Papua Selatan</data>
+  <data key="d1">Papua</data>
+</node>
+<node id="94">
+  <data key="d0">Papua Tengah</data>
+  <data key="d1">Papua</data>
+</node>
+<node id="95">
+  <data key="d0">Papua Pegunungan</data>
+  <data key="d1">Papua</data>
+</node>
+<node id="96">
+  <data key="d0">Papua Barat Daya</data>
+  <data key="d1">Papua</data>
+</node>
+<edge source="11" target="12">
+  <data key="d2">17580.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0001</data>
+</edge>
+<edge source="11" target="31">
+  <data key="d2">3.8</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0002</data>
+</edge>
+<edge source="11" target="32">
+  <data key="d2">5.4</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0003</data>
+</edge>
+<edge source="12" target="11">
+  <data key="d2">137990.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0004</data>
+</edge>
+<edge source="12" target="14">
+  <data key="d2">63620.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0005</data>
+</edge>
+<edge source="12" target="32">
+  <data key="d2">3160.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0006</data>
+</edge>
+<edge source="12" target="91">
+  <data key="d2">692.21</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0007</data>
+</edge>
+<edge source="13" target="12">
+  <data key="d2">1760.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0008</data>
+</edge>
+<edge source="13" target="14">
+  <data key="d2">4520.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0009</data>
+</edge>
+<edge source="13" target="17">
+  <data key="d2">1610.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0010</data>
+</edge>
+<edge source="13" target="31">
+  <data key="d2">2880.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0011</data>
+</edge>
+<edge source="14" target="12">
+  <data key="d2">4050.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0012</data>
+</edge>
+<edge source="14" target="21">
+  <data key="d2">9670.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0013</data>
+</edge>
+<edge source="14" target="31">
+  <data key="d2">16080.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0014</data>
+</edge>
+<edge source="14" target="33">
+  <data key="d2">11230.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0015</data>
+</edge>
+<edge source="15" target="12">
+  <data key="d2">1060.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0016</data>
+</edge>
+<edge source="15" target="13">
+  <data key="d2">4000.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0017</data>
+</edge>
+<edge source="15" target="14">
+  <data key="d2">1750.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0018</data>
+</edge>
+<edge source="16" target="15">
+  <data key="d2">6980.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0019</data>
+</edge>
+<edge source="16" target="17">
+  <data key="d2">2800.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0020</data>
+</edge>
+<edge source="16" target="18">
+  <data key="d2">21090.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0021</data>
+</edge>
+<edge source="16" target="19">
+  <data key="d2">1620.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0022</data>
+</edge>
+<edge source="16" target="32">
+  <data key="d2">6490.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0023</data>
+</edge>
+<edge source="17" target="18">
+  <data key="d2">3350.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0024</data>
+</edge>
+<edge source="17" target="31">
+  <data key="d2">7140.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0025</data>
+</edge>
+<edge source="18" target="16">
+  <data key="d2">1990.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0026</data>
+</edge>
+<edge source="18" target="19">
+  <data key="d2">542.67</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0027</data>
+</edge>
+<edge source="18" target="31">
+  <data key="d2">13040.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0028</data>
+</edge>
+<edge source="18" target="32">
+  <data key="d2">2190.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0029</data>
+</edge>
+<edge source="19" target="31">
+  <data key="d2">1550.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0030</data>
+</edge>
+<edge source="19" target="36">
+  <data key="d2">983.84</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0031</data>
+</edge>
+<edge source="19" target="61">
+  <data key="d2">6910.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0032</data>
+</edge>
+<edge source="21" target="31">
+  <data key="d2">4870.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0033</data>
+</edge>
+<edge source="21" target="36">
+  <data key="d2">1450.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0034</data>
+</edge>
+<edge source="21" target="63">
+  <data key="d2">826.57</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0035</data>
+</edge>
+<edge source="31" target="11">
+  <data key="d2">781.63</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0036</data>
+</edge>
+<edge source="31" target="12">
+  <data key="d2">6410.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0037</data>
+</edge>
+<edge source="31" target="13">
+  <data key="d2">3310.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0038</data>
+</edge>
+<edge source="31" target="14">
+  <data key="d2">11760.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0039</data>
+</edge>
+<edge source="31" target="15">
+  <data key="d2">2377.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0040</data>
+</edge>
+<edge source="31" target="16">
+  <data key="d2">21820.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0041</data>
+</edge>
+<edge source="31" target="17">
+  <data key="d2">915.51</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0042</data>
+</edge>
+<edge source="31" target="18">
+  <data key="d2">17720.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0043</data>
+</edge>
+<edge source="31" target="19">
+  <data key="d2">2900.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0044</data>
+</edge>
+<edge source="31" target="21">
+  <data key="d2">5900.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0045</data>
+</edge>
+<edge source="31" target="32">
+  <data key="d2">124250.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0046</data>
+</edge>
+<edge source="31" target="33">
+  <data key="d2">60800.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0047</data>
+</edge>
+<edge source="31" target="34">
+  <data key="d2">3160.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0048</data>
+</edge>
+<edge source="31" target="35">
+  <data key="d2">75050.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0049</data>
+</edge>
+<edge source="31" target="36">
+  <data key="d2">20290.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0050</data>
+</edge>
+<edge source="31" target="51">
+  <data key="d2">6820.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0051</data>
+</edge>
+<edge source="31" target="53">
+  <data key="d2">2050.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0052</data>
+</edge>
+<edge source="31" target="61">
+  <data key="d2">9650.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0053</data>
+</edge>
+<edge source="31" target="64">
+  <data key="d2">24010.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0054</data>
+</edge>
+<edge source="31" target="65">
+  <data key="d2">319.95</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0055</data>
+</edge>
+<edge source="31" target="71">
+  <data key="d2">1320.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0056</data>
+</edge>
+<edge source="31" target="72">
+  <data key="d2">3810.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0057</data>
+</edge>
+<edge source="31" target="73">
+  <data key="d2">12890.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0058</data>
+</edge>
+<edge source="31" target="75">
+  <data key="d2">170.77</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0059</data>
+</edge>
+<edge source="31" target="81">
+  <data key="d2">1050.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0060</data>
+</edge>
+<edge source="31" target="82">
+  <data key="d2">1290.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0061</data>
+</edge>
+<edge source="31" target="91">
+  <data key="d2">730.43</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0062</data>
+</edge>
+<edge source="31" target="92">
+  <data key="d2">518.88</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0063</data>
+</edge>
+<edge source="31" target="93">
+  <data key="d2">155.85</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0064</data>
+</edge>
+<edge source="31" target="94">
+  <data key="d2">64.61</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0065</data>
+</edge>
+<edge source="31" target="96">
+  <data key="d2">180.39</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0066</data>
+</edge>
+<edge source="32" target="16">
+  <data key="d2">2120.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0067</data>
+</edge>
+<edge source="32" target="31">
+  <data key="d2">63540.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0068</data>
+</edge>
+<edge source="32" target="33">
+  <data key="d2">18880.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0069</data>
+</edge>
+<edge source="32" target="35">
+  <data key="d2">13970.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0070</data>
+</edge>
+<edge source="32" target="36">
+  <data key="d2">12760.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0071</data>
+</edge>
+<edge source="33" target="18">
+  <data key="d2">4900.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0072</data>
+</edge>
+<edge source="33" target="31">
+  <data key="d2">14310.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0073</data>
+</edge>
+<edge source="33" target="32">
+  <data key="d2">14390.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0074</data>
+</edge>
+<edge source="33" target="34">
+  <data key="d2">5920.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0075</data>
+</edge>
+<edge source="33" target="35">
+  <data key="d2">26210.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0076</data>
+</edge>
+<edge source="33" target="64">
+  <data key="d2">3020.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0077</data>
+</edge>
+<edge source="34" target="31">
+  <data key="d2">440.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0078</data>
+</edge>
+<edge source="34" target="32">
+  <data key="d2">390.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0079</data>
+</edge>
+<edge source="34" target="33">
+  <data key="d2">9310.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0080</data>
+</edge>
+<edge source="35" target="11">
+  <data key="d2">506.27</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0081</data>
+</edge>
+<edge source="35" target="15">
+  <data key="d2">1790.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0082</data>
+</edge>
+<edge source="35" target="31">
+  <data key="d2">14160.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0083</data>
+</edge>
+<edge source="35" target="32">
+  <data key="d2">18510.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0084</data>
+</edge>
+<edge source="35" target="33">
+  <data key="d2">21830.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0085</data>
+</edge>
+<edge source="35" target="34">
+  <data key="d2">1710.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0086</data>
+</edge>
+<edge source="35" target="36">
+  <data key="d2">3740.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0087</data>
+</edge>
+<edge source="35" target="51">
+  <data key="d2">5090.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0088</data>
+</edge>
+<edge source="35" target="52">
+  <data key="d2">3710.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0089</data>
+</edge>
+<edge source="35" target="53">
+  <data key="d2">5330.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0090</data>
+</edge>
+<edge source="35" target="61">
+  <data key="d2">5090.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0091</data>
+</edge>
+<edge source="35" target="62">
+  <data key="d2">2490.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0092</data>
+</edge>
+<edge source="35" target="63">
+  <data key="d2">3310.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0093</data>
+</edge>
+<edge source="35" target="65">
+  <data key="d2">550.72</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0094</data>
+</edge>
+<edge source="35" target="74">
+  <data key="d2">1670.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0095</data>
+</edge>
+<edge source="35" target="76">
+  <data key="d2">157.65</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0096</data>
+</edge>
+<edge source="35" target="81">
+  <data key="d2">981.77</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0097</data>
+</edge>
+<edge source="35" target="91">
+  <data key="d2">298.4</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0098</data>
+</edge>
+<edge source="35" target="92">
+  <data key="d2">187.56</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0099</data>
+</edge>
+<edge source="35" target="93">
+  <data key="d2">886.77</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0100</data>
+</edge>
+<edge source="35" target="94">
+  <data key="d2">208.26</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0101</data>
+</edge>
+<edge source="35" target="96">
+  <data key="d2">596.33</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0102</data>
+</edge>
+<edge source="36" target="31">
+  <data key="d2">46920.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0103</data>
+</edge>
+<edge source="36" target="32">
+  <data key="d2">78650.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0104</data>
+</edge>
+<edge source="36" target="33">
+  <data key="d2">7370.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0105</data>
+</edge>
+<edge source="51" target="31">
+  <data key="d2">536.55</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0106</data>
+</edge>
+<edge source="51" target="35">
+  <data key="d2">1320.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0107</data>
+</edge>
+<edge source="51" target="52">
+  <data key="d2">543.8</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0108</data>
+</edge>
+<edge source="51" target="94">
+  <data key="d2">41.73</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0109</data>
+</edge>
+<edge source="52" target="35">
+  <data key="d2">5390.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0110</data>
+</edge>
+<edge source="52" target="51">
+  <data key="d2">613.08</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0111</data>
+</edge>
+<edge source="52" target="64">
+  <data key="d2">408.41</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0112</data>
+</edge>
+<edge source="53" target="35">
+  <data key="d2">451.93</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0113</data>
+</edge>
+<edge source="53" target="63">
+  <data key="d2">111.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0114</data>
+</edge>
+<edge source="53" target="73">
+  <data key="d2">127.1</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0115</data>
+</edge>
+<edge source="61" target="21">
+  <data key="d2">2610.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0116</data>
+</edge>
+<edge source="61" target="31">
+  <data key="d2">4530.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0117</data>
+</edge>
+<edge source="61" target="62">
+  <data key="d2">4320.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0118</data>
+</edge>
+<edge source="62" target="35">
+  <data key="d2">11700.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0119</data>
+</edge>
+<edge source="62" target="63">
+  <data key="d2">4250.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0120</data>
+</edge>
+<edge source="62" target="64">
+  <data key="d2">4660.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0121</data>
+</edge>
+<edge source="63" target="31">
+  <data key="d2">6110.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0122</data>
+</edge>
+<edge source="63" target="35">
+  <data key="d2">7670.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0123</data>
+</edge>
+<edge source="63" target="52">
+  <data key="d2">1630.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0124</data>
+</edge>
+<edge source="63" target="62">
+  <data key="d2">6650.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0125</data>
+</edge>
+<edge source="64" target="31">
+  <data key="d2">27570.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0126</data>
+</edge>
+<edge source="64" target="33">
+  <data key="d2">44720.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0127</data>
+</edge>
+<edge source="64" target="35">
+  <data key="d2">17350.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0128</data>
+</edge>
+<edge source="64" target="51">
+  <data key="d2">3360.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0129</data>
+</edge>
+<edge source="64" target="52">
+  <data key="d2">9000.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0130</data>
+</edge>
+<edge source="64" target="65">
+  <data key="d2">2090.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0131</data>
+</edge>
+<edge source="64" target="71">
+  <data key="d2">1770.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0132</data>
+</edge>
+<edge source="64" target="73">
+  <data key="d2">1700.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0133</data>
+</edge>
+<edge source="64" target="74">
+  <data key="d2">1630.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0134</data>
+</edge>
+<edge source="65" target="35">
+  <data key="d2">10280.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0135</data>
+</edge>
+<edge source="65" target="64">
+  <data key="d2">2220.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0136</data>
+</edge>
+<edge source="65" target="82">
+  <data key="d2">2800.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0137</data>
+</edge>
+<edge source="71" target="31">
+  <data key="d2">9610.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0138</data>
+</edge>
+<edge source="71" target="35">
+  <data key="d2">428.39</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0139</data>
+</edge>
+<edge source="71" target="75">
+  <data key="d2">667.16</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0140</data>
+</edge>
+<edge source="72" target="53">
+  <data key="d2">4660.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0141</data>
+</edge>
+<edge source="72" target="71">
+  <data key="d2">1540.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0142</data>
+</edge>
+<edge source="72" target="75">
+  <data key="d2">854.91</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0143</data>
+</edge>
+<edge source="72" target="76">
+  <data key="d2">1670.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0144</data>
+</edge>
+<edge source="73" target="31">
+  <data key="d2">2350.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0145</data>
+</edge>
+<edge source="73" target="72">
+  <data key="d2">6510.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0146</data>
+</edge>
+<edge source="73" target="74">
+  <data key="d2">2180.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0147</data>
+</edge>
+<edge source="73" target="76">
+  <data key="d2">2970.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0148</data>
+</edge>
+<edge source="73" target="81">
+  <data key="d2">74.79</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0149</data>
+</edge>
+<edge source="73" target="93">
+  <data key="d2">33.77</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0150</data>
+</edge>
+<edge source="74" target="35">
+  <data key="d2">36510.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0151</data>
+</edge>
+<edge source="74" target="72">
+  <data key="d2">3800.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0152</data>
+</edge>
+<edge source="74" target="82">
+  <data key="d2">1670.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0153</data>
+</edge>
+<edge source="75" target="13">
+  <data key="d2">184.03</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0154</data>
+</edge>
+<edge source="75" target="71">
+  <data key="d2">325.8</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0155</data>
+</edge>
+<edge source="75" target="73">
+  <data key="d2">361.16</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0156</data>
+</edge>
+<edge source="76" target="63">
+  <data key="d2">162.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0157</data>
+</edge>
+<edge source="76" target="72">
+  <data key="d2">3280.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0158</data>
+</edge>
+<edge source="76" target="73">
+  <data key="d2">1700.0</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0159</data>
+</edge>
+<edge source="81" target="31">
+  <data key="d2">55.51</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0160</data>
+</edge>
+<edge source="81" target="35">
+  <data key="d2">1380.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0161</data>
+</edge>
+<edge source="81" target="92">
+  <data key="d2">54.67</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0162</data>
+</edge>
+<edge source="82" target="64">
+  <data key="d2">1450.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0163</data>
+</edge>
+<edge source="82" target="71">
+  <data key="d2">641.18</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0164</data>
+</edge>
+<edge source="82" target="74">
+  <data key="d2">792.74</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0165</data>
+</edge>
+<edge source="91" target="31">
+  <data key="d2">162.99</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0166</data>
+</edge>
+<edge source="91" target="63">
+  <data key="d2">40.5</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0167</data>
+</edge>
+<edge source="91" target="95">
+  <data key="d2">28.13</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0168</data>
+</edge>
+<edge source="92" target="35">
+  <data key="d2">493.59</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0169</data>
+</edge>
+<edge source="92" target="73">
+  <data key="d2">34.81</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0170</data>
+</edge>
+<edge source="92" target="96">
+  <data key="d2">227.56</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0171</data>
+</edge>
+<edge source="93" target="16">
+  <data key="d2">1040.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0172</data>
+</edge>
+<edge source="93" target="35">
+  <data key="d2">2980.0</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0173</data>
+</edge>
+<edge source="93" target="63">
+  <data key="d2">556.76</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0174</data>
+</edge>
+<edge source="93" target="95">
+  <data key="d2">7.2</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0175</data>
+</edge>
+<edge source="94" target="92">
+  <data key="d2">0.27</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0176</data>
+</edge>
+<edge source="94" target="93">
+  <data key="d2">0.037</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0177</data>
+</edge>
+<edge source="94" target="95">
+  <data key="d2">36.81</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0178</data>
+</edge>
+<edge source="95" target="91">
+  <data key="d2">0.072</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0179</data>
+</edge>
+<edge source="95" target="94">
+  <data key="d2">0.0048</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0180</data>
+</edge>
+<edge source="96" target="35">
+  <data key="d2">100.17</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0181</data>
+</edge>
+<edge source="96" target="91">
+  <data key="d2">276.48</data>
+  <data key="d3">Medium</data>
+  <data key="d4">PV0182</data>
+</edge>
+<edge source="96" target="92">
+  <data key="d2">79.08</data>
+  <data key="d3">High</data>
+  <data key="d4">PV0183</data>
+</edge>
+</graph></graphml>
