@@ -72,3 +72,30 @@ python -m venv .venv; .venv\Scripts\pip install -r requirements.txt
 2. **Request Karantina domestic certificate data** (IQFAST/Best Trust/PTK: origin UPT → destination, commodity, volume).
 3. **Download BPS provincial *Pola Distribusi Perdagangan* PDFs manually** (the sites block automated access) and check for kab-level tables. The national *Perdagangan Antarwilayah 2024* has already been checked: it is province-level only and is used as the province layer.
 4. **Alternative scope:** analyse the *logistics connectivity network* as the main SNA object (it is official and national), using the trade edges as a validated overlay. Alternatively, restrict the trade study to the *Jakarta and Surabaya food-supply sheds*, where evidence is densest.
+
+## Dataset notes
+
+**Where the files are.** Everything is under `data/`: final tables in `data/processed/`, Gephi/NetworkX graph files in `data/processed/graphs/` (`.gexf` and `.graphml`), raw downloads in `data/raw/`, and `data/metadata.json`.
+
+**Year of observation differs per layer.** Do not treat the layers as one snapshot.
+
+| Layer | File | Year(s) |
+|---|---|---|
+| A: commodity trade, kab/kota | `edges.csv` | Mixed: 2016 (6 edges), 2021 (18), 2023 (1), 2025 (25), 2026 (7) |
+| B: logistics | `logistics_edges.csv` | 2023 (all 233) |
+| C: provinces | `province_edges.csv` | 2024 (all 183) |
+
+Layer A is a pool of every documented link, not a single-year picture. Filter on `year` if you need a consistent period.
+
+**Commodity is an edge attribute, not a node.** In Layer A one edge = origin → destination + one commodity + one year, so it is a **multigraph**: 57 edges but only 25 distinct origin-destination pairs (14 commodity codes). For example, Makassar → Tanah Bumbu has 7 parallel edges, and Manado → Talaud/Sangihe/Sitaro has 6 each. Layer B has no commodity column. Layer C uses `commodity_code = ALL` (total trade).
+* Loading into a plain `nx.DiGraph` silently overwrites parallel edges (you get 25, not 57). Use `nx.MultiDiGraph`, or collapse first.
+* Degree on the multigraph is inflated by commodity count. For structural metrics (degree, centrality, communities), collapse to one edge per pair (weight = number of commodities, or summed volume where present) and state this in the report.
+* Alternatively, filter by `commodity_code` to analyse one commodity network at a time.
+
+**Weights are not comparable across layers.** A = volume in tonnes (only 7 edges have one), B = trips or voyages per year, C = IDR billion. Compute metrics per layer or per `level` in the two-level graph, and never sum across units.
+
+**Size vs. brief.** The core layer (A) has 27 nodes / 57 edges, below the 200 / 500 minimum, and needs lecturer approval. The 155 distinct kab/kota nodes come from A and B combined.
+
+**Submission file names.** The course brief requires `nodes.csv`, `edges.csv`, `metadata.json`, `datasheet.pdf`, `notebook.ipynb`, `README.md`. Only Layer A already uses the standard names. Decide which layer, or which combination, is submitted as the main `edges.csv`.
+
+**Known limitations.** Coverage is concentrated on the Jakarta and Surabaya supply sheds and the North Sulawesi islands, with no Layer A nodes in Sumatra, Bali–Nusa Tenggara, Maluku or Papua. Layer C holds only each province's top-3 partners. Those values come from visual transcription of BPS map PDFs, and 37 edges are confirmed by both provinces. Some BPS errors are flagged in `province_review.csv`.
