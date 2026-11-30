@@ -23,6 +23,8 @@ OFFLINE = [
     ["extract_paw_province.py"],   # province layer from the VLM transcription of BPS PAW 2024 (S21)
     ["build_multilevel.py"],            # two-level graph: kab/kota + province + part_of
     ["visualize_province_network.py"],  # reports/province_network.html (both levels)
+    ["analyze_sna_stage2.py"],          # Stage 2 SNA metrics, adjacency matrices & community detection
+    ["visualize_sna_stage2.py"],        # Stage 2 NetworkX figures (Lecture 12 layouts & encoding)
     ["validate.py"],
     ["build_datasheet.py"],
 ]

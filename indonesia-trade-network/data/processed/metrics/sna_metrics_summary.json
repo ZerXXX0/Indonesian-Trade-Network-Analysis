@@ -1,0 +1,2067 @@
+{
+  "structural": [
+    {
+      "layer": "Layer C: Perdagangan Antarprovinsi (BPS 2024)",
+      "directed": true,
+      "nodes": 38,
+      "edges_raw_rows": 183,
+      "edges_distinct_pairs": 183,
+      "edges_undirected_pairs": 132,
+      "density": 0.130156,
+      "density_undirected": 0.187767,
+      "wcc_or_cc_count": 1,
+      "giant_component_nodes": 38,
+      "giant_component_pct": 100.0,
+      "scc_count": 1,
+      "largest_scc_nodes": 38,
+      "diameter_lcc_undirected": 3,
+      "avg_path_length_lcc_undirected": 1.8947,
+      "diameter_lscc_directed": 4,
+      "avg_path_length_lscc_directed": 2.1615,
+      "avg_clustering_undirected": 0.5207,
+      "avg_clustering_directed": 0.4339,
+      "reciprocity": 0.5574,
+      "avg_degree_undirected": 6.9474,
+      "avg_in_out_degree": 4.8158,
+      "max_degree_undirected": 32,
+      "degree_std": 5.3457,
+      "degree_cv": 0.7695,
+      "powerlaw_gamma_ols": 0.7332,
+      "powerlaw_loglog_r2": 0.2778
+    },
+    {
+      "layer": "Layer B: Konektivitas Logistik (Berarah)",
+      "directed": true,
+      "nodes": 137,
+      "edges_raw_rows": 233,
+      "edges_distinct_pairs": 269,
+      "edges_undirected_pairs": 143,
+      "density": 0.014438,
+      "density_undirected": 0.01535,
+      "wcc_or_cc_count": 16,
+      "giant_component_nodes": 64,
+      "giant_component_pct": 46.72,
+      "scc_count": 20,
+      "largest_scc_nodes": 62,
+      "diameter_lcc_undirected": 18,
+      "avg_path_length_lcc_undirected": 6.8824,
+      "diameter_lscc_directed": 18,
+      "avg_path_length_lscc_directed": 7.0481,
+      "avg_clustering_undirected": 0.1294,
+      "avg_clustering_directed": 0.1024,
+      "reciprocity": 0.9368,
+      "avg_degree_undirected": 2.0876,
+      "avg_in_out_degree": 1.9635,
+      "max_degree_undirected": 6,
+      "degree_std": 1.1868,
+      "degree_cv": 0.5685,
+      "powerlaw_gamma_ols": 1.7674,
+      "powerlaw_loglog_r2": 0.818
+    },
+    {
+      "layer": "Layer B: Konektivitas Logistik (Tak Berarah)",
+      "directed": false,
+      "nodes": 137,
+      "edges_raw_rows": 233,
+      "edges_distinct_pairs": 143,
+      "edges_undirected_pairs": 143,
+      "density": 0.01535,
+      "density_undirected": 0.01535,
+      "wcc_or_cc_count": 16,
+      "giant_component_nodes": 64,
+      "giant_component_pct": 46.72,
+      "scc_count": null,
+      "largest_scc_nodes": null,
+      "diameter_lcc_undirected": 18,
+      "avg_path_length_lcc_undirected": 6.8824,
+      "diameter_lscc_directed": null,
+      "avg_path_length_lscc_directed": null,
+      "avg_clustering_undirected": 0.1294,
+      "avg_clustering_directed": null,
+      "reciprocity": null,
+      "avg_degree_undirected": 2.0876,
+      "avg_in_out_degree": null,
+      "max_degree_undirected": 6,
+      "degree_std": 1.1868,
+      "degree_cv": 0.5685,
+      "powerlaw_gamma_ols": 1.7674,
+      "powerlaw_loglog_r2": 0.818
+    },
+    {
+      "layer": "Layer A: Perdagangan Komoditas Kab/Kota",
+      "directed": true,
+      "nodes": 27,
+      "edges_raw_rows": 57,
+      "edges_distinct_pairs": 25,
+      "edges_undirected_pairs": 25,
+      "density": 0.035613,
+      "density_undirected": 0.071225,
+      "wcc_or_cc_count": 3,
+      "giant_component_nodes": 21,
+      "giant_component_pct": 77.78,
+      "scc_count": 27,
+      "largest_scc_nodes": 1,
+      "diameter_lcc_undirected": 4,
+      "avg_path_length_lcc_undirected": 2.6476,
+      "diameter_lscc_directed": null,
+      "avg_path_length_lscc_directed": null,
+      "avg_clustering_undirected": 0.0,
+      "avg_clustering_directed": 0.0,
+      "reciprocity": 0.0,
+      "avg_degree_undirected": 1.8519,
+      "avg_in_out_degree": 0.9259,
+      "max_degree_undirected": 12,
+      "degree_std": 2.5196,
+      "degree_cv": 1.3606,
+      "powerlaw_gamma_ols": 1.0259,
+      "powerlaw_loglog_r2": 0.6322
+    },
+    {
+      "layer": "Layer D: Graf Dua Tingkat (Kab/Kota + Provinsi)",
+      "directed": true,
+      "nodes": 65,
+      "edges_raw_rows": 267,
+      "edges_distinct_pairs": 235,
+      "edges_undirected_pairs": 184,
+      "density": 0.05649,
+      "density_undirected": 0.088462,
+      "wcc_or_cc_count": 1,
+      "giant_component_nodes": 65,
+      "giant_component_pct": 100.0,
+      "scc_count": 28,
+      "largest_scc_nodes": 38,
+      "diameter_lcc_undirected": 4,
+      "avg_path_length_lcc_undirected": 2.3659,
+      "diameter_lscc_directed": 4,
+      "avg_path_length_lscc_directed": 2.1615,
+      "avg_clustering_undirected": 0.4578,
+      "avg_clustering_directed": 0.325,
+      "reciprocity": 0.434,
+      "avg_degree_undirected": 5.6615,
+      "avg_in_out_degree": 3.6154,
+      "max_degree_undirected": 35,
+      "degree_std": 5.8527,
+      "degree_cv": 1.0338,
+      "powerlaw_gamma_ols": 1.0216,
+      "powerlaw_loglog_r2": 0.7336
+    }
+  ],
+  "communities": {
+    "province": {
+      "louvain_weighted_modularity": 0.3279,
+      "louvain_weighted_n": 4,
+      "louvain_weighted_groups": {
+        "Community_0": {
+          "size": 18,
+          "islands": {
+            "Papua": 5,
+            "Kalimantan": 4,
+            "Java": 3,
+            "Bali-Nusa Tenggara": 3,
+            "Maluku": 2,
+            "Sulawesi": 1
+          },
+          "members": [
+            "Jawa Timur",
+            "Jawa Tengah",
+            "Kalimantan Timur",
+            "Sulawesi Tenggara",
+            "Kalimantan Tengah",
+            "Kalimantan Selatan",
+            "Nusa Tenggara Barat",
+            "DI Yogyakarta",
+            "Bali",
+            "Kalimantan Utara",
+            "Nusa Tenggara Timur",
+            "Maluku Utara",
+            "Papua Selatan",
+            "Maluku",
+            "Papua Barat",
+            "Papua Barat Daya",
+            "Papua Tengah",
+            "Papua Pegunungan"
+          ]
+        },
+        "Community_1": {
+          "size": 13,
+          "islands": {
+            "Sumatra": 5,
+            "Sulawesi": 5,
+            "Java": 3
+          },
+          "members": [
+            "DKI Jakarta",
+            "Jawa Barat",
+            "Banten",
+            "Sumatera Selatan",
+            "Lampung",
+            "Sulawesi Selatan",
+            "Sulawesi Tengah",
+            "Sumatera Barat",
+            "Jambi",
+            "Sulawesi Utara",
+            "Bengkulu",
+            "Sulawesi Barat",
+            "Gorontalo"
+          ]
+        },
+        "Community_2": {
+          "size": 5,
+          "islands": {
+            "Sumatra": 4,
+            "Papua": 1
+          },
+          "members": [
+            "Sumatera Utara",
+            "Aceh",
+            "Riau",
+            "Kepulauan Riau",
+            "Papua"
+          ]
+        },
+        "Community_3": {
+          "size": 2,
+          "islands": {
+            "Kalimantan": 1,
+            "Sumatra": 1
+          },
+          "members": [
+            "Kalimantan Barat",
+            "Kepulauan Bangka Belitung"
+          ]
+        }
+      },
+      "louvain_unweighted_modularity": 0.2846,
+      "louvain_unweighted_n": 4,
+      "louvain_unweighted_groups": {
+        "Community_0": {
+          "size": 14,
+          "islands": {
+            "Sumatra": 9,
+            "Java": 5
+          },
+          "members": [
+            "DKI Jakarta",
+            "Jawa Barat",
+            "Jawa Tengah",
+            "Sumatera Utara",
+            "Sumatera Selatan",
+            "Banten",
+            "Lampung",
+            "Riau",
+            "Sumatera Barat",
+            "Aceh",
+            "DI Yogyakarta",
+            "Jambi",
+            "Kepulauan Bangka Belitung",
+            "Bengkulu"
+          ]
+        },
+        "Community_1": {
+          "size": 9,
+          "islands": {
+            "Kalimantan": 3,
+            "Bali-Nusa Tenggara": 3,
+            "Java": 1,
+            "Sumatra": 1,
+            "Sulawesi": 1
+          },
+          "members": [
+            "Jawa Timur",
+            "Kalimantan Selatan",
+            "Bali",
+            "Nusa Tenggara Barat",
+            "Kalimantan Tengah",
+            "Kepulauan Riau",
+            "Kalimantan Barat",
+            "Nusa Tenggara Timur",
+            "Sulawesi Barat"
+          ]
+        },
+        "Community_2": {
+          "size": 8,
+          "islands": {
+            "Papua": 6,
+            "Sulawesi": 1,
+            "Maluku": 1
+          },
+          "members": [
+            "Sulawesi Selatan",
+            "Papua Selatan",
+            "Papua",
+            "Papua Barat",
+            "Papua Tengah",
+            "Maluku",
+            "Papua Barat Daya",
+            "Papua Pegunungan"
+          ]
+        },
+        "Community_3": {
+          "size": 7,
+          "islands": {
+            "Sulawesi": 4,
+            "Kalimantan": 2,
+            "Maluku": 1
+          },
+          "members": [
+            "Kalimantan Timur",
+            "Sulawesi Tengah",
+            "Sulawesi Utara",
+            "Sulawesi Tenggara",
+            "Kalimantan Utara",
+            "Maluku Utara",
+            "Gorontalo"
+          ]
+        }
+      },
+      "girvan_newman_modularity": 0.1918,
+      "girvan_newman_n": 6,
+      "girvan_newman_groups": {
+        "Community_0": {
+          "size": 20,
+          "members": [
+            "DKI Jakarta",
+            "Jawa Timur",
+            "Kalimantan Timur",
+            "Jawa Tengah",
+            "Sulawesi Selatan",
+            "Kalimantan Selatan",
+            "Bali",
+            "Papua Selatan",
+            "Papua",
+            "Papua Barat",
+            "Papua Tengah",
+            "Nusa Tenggara Barat",
+            "Kalimantan Utara",
+            "DI Yogyakarta",
+            "Kalimantan Barat",
+            "Kalimantan Tengah",
+            "Maluku",
+            "Nusa Tenggara Timur",
+            "Papua Barat Daya",
+            "Papua Pegunungan"
+          ]
+        },
+        "Community_1": {
+          "size": 6,
+          "members": [
+            "Sulawesi Tengah",
+            "Sulawesi Utara",
+            "Sulawesi Tenggara",
+            "Sulawesi Barat",
+            "Maluku Utara",
+            "Gorontalo"
+          ]
+        },
+        "Community_2": {
+          "size": 4,
+          "members": [
+            "Sumatera Utara",
+            "Riau",
+            "Sumatera Barat",
+            "Jambi"
+          ]
+        },
+        "Community_3": {
+          "size": 4,
+          "members": [
+            "Sumatera Selatan",
+            "Lampung",
+            "Kepulauan Bangka Belitung",
+            "Bengkulu"
+          ]
+        },
+        "Community_4": {
+          "size": 2,
+          "members": [
+            "Jawa Barat",
+            "Aceh"
+          ]
+        },
+        "Community_5": {
+          "size": 2,
+          "members": [
+            "Banten",
+            "Kepulauan Riau"
+          ]
+        }
+      }
+    },
+    "logistics": {
+      "louvain_weighted_modularity": 0.7392,
+      "louvain_weighted_n": 23,
+      "louvain_unweighted_modularity": 0.8699,
+      "louvain_unweighted_n": 21,
+      "girvan_newman_modularity": 0.8692,
+      "girvan_newman_n": 22
+    },
+    "kab_trade": {
+      "louvain_weighted_modularity": 0.681,
+      "louvain_weighted_n": 4,
+      "louvain_unweighted_modularity": 0.5504,
+      "louvain_unweighted_n": 4
+    }
+  },
+  "province_top10": {
+    "degree_centrality": [
+      {
+        "rank": 1,
+        "id": "31",
+        "label": "DKI Jakarta",
+        "island_group": "Java",
+        "value": 1.3784
+      },
+      {
+        "rank": 2,
+        "id": "35",
+        "label": "Jawa Timur",
+        "island_group": "Java",
+        "value": 1.027
+      },
+      {
+        "rank": 3,
+        "id": "64",
+        "label": "Kalimantan Timur",
+        "island_group": "Kalimantan",
+        "value": 0.4054
+      },
+      {
+        "rank": 4,
+        "id": "32",
+        "label": "Jawa Barat",
+        "island_group": "Java",
+        "value": 0.3784
+      },
+      {
+        "rank": 5,
+        "id": "33",
+        "label": "Jawa Tengah",
+        "island_group": "Java",
+        "value": 0.3514
+      },
+      {
+        "rank": 6,
+        "id": "73",
+        "label": "Sulawesi Selatan",
+        "island_group": "Sulawesi",
+        "value": 0.3243
+      },
+      {
+        "rank": 7,
+        "id": "63",
+        "label": "Kalimantan Selatan",
+        "island_group": "Kalimantan",
+        "value": 0.2973
+      },
+      {
+        "rank": 8,
+        "id": "12",
+        "label": "Sumatera Utara",
+        "island_group": "Sumatra",
+        "value": 0.2432
+      },
+      {
+        "rank": 9,
+        "id": "16",
+        "label": "Sumatera Selatan",
+        "island_group": "Sumatra",
+        "value": 0.2432
+      },
+      {
+        "rank": 10,
+        "id": "36",
+        "label": "Banten",
+        "island_group": "Java",
+        "value": 0.2162
+      }
+    ],
+    "in_degree": [
+      {
+        "rank": 1,
+        "id": "31",
+        "label": "DKI Jakarta",
+        "island_group": "Java",
+        "value": 20
+      },
+      {
+        "rank": 2,
+        "id": "35",
+        "label": "Jawa Timur",
+        "island_group": "Java",
+        "value": 16
+      },
+      {
+        "rank": 3,
+        "id": "32",
+        "label": "Jawa Barat",
+        "island_group": "Java",
+        "value": 9
+      },
+      {
+        "rank": 4,
+        "id": "33",
+        "label": "Jawa Tengah",
+        "island_group": "Java",
+        "value": 7
+      },
+      {
+        "rank": 5,
+        "id": "63",
+        "label": "Kalimantan Selatan",
+        "island_group": "Kalimantan",
+        "value": 7
+      },
+      {
+        "rank": 6,
+        "id": "64",
+        "label": "Kalimantan Timur",
+        "island_group": "Kalimantan",
+        "value": 6
+      },
+      {
+        "rank": 7,
+        "id": "73",
+        "label": "Sulawesi Selatan",
+        "island_group": "Sulawesi",
+        "value": 6
+      },
+      {
+        "rank": 8,
+        "id": "12",
+        "label": "Sumatera Utara",
+        "island_group": "Sumatra",
+        "value": 5
+      },
+      {
+        "rank": 9,
+        "id": "36",
+        "label": "Banten",
+        "island_group": "Java",
+        "value": 5
+      },
+      {
+        "rank": 10,
+        "id": "71",
+        "label": "Sulawesi Utara",
+        "island_group": "Sulawesi",
+        "value": 5
+      }
+    ],
+    "out_degree": [
+      {
+        "rank": 1,
+        "id": "31",
+        "label": "DKI Jakarta",
+        "island_group": "Java",
+        "value": 31
+      },
+      {
+        "rank": 2,
+        "id": "35",
+        "label": "Jawa Timur",
+        "island_group": "Java",
+        "value": 22
+      },
+      {
+        "rank": 3,
+        "id": "64",
+        "label": "Kalimantan Timur",
+        "island_group": "Kalimantan",
+        "value": 9
+      },
+      {
+        "rank": 4,
+        "id": "33",
+        "label": "Jawa Tengah",
+        "island_group": "Java",
+        "value": 6
+      },
+      {
+        "rank": 5,
+        "id": "73",
+        "label": "Sulawesi Selatan",
+        "island_group": "Sulawesi",
+        "value": 6
+      },
+      {
+        "rank": 6,
+        "id": "32",
+        "label": "Jawa Barat",
+        "island_group": "Java",
+        "value": 5
+      },
+      {
+        "rank": 7,
+        "id": "16",
+        "label": "Sumatera Selatan",
+        "island_group": "Sumatra",
+        "value": 5
+      },
+      {
+        "rank": 8,
+        "id": "63",
+        "label": "Kalimantan Selatan",
+        "island_group": "Kalimantan",
+        "value": 4
+      },
+      {
+        "rank": 9,
+        "id": "12",
+        "label": "Sumatera Utara",
+        "island_group": "Sumatra",
+        "value": 4
+      },
+      {
+        "rank": 10,
+        "id": "14",
+        "label": "Riau",
+        "island_group": "Sumatra",
+        "value": 4
+      }
+    ],
+    "total_strength_idr_bn": [
+      {
+        "rank": 1,
+        "id": "31",
+        "label": "DKI Jakarta",
+        "island_group": "Java",
+        "value": 658333.87
+      },
+      {
+        "rank": 2,
+        "id": "32",
+        "label": "Jawa Barat",
+        "island_group": "Java",
+        "value": 359305.4
+      },
+      {
+        "rank": 3,
+        "id": "35",
+        "label": "Jawa Timur",
+        "island_group": "Java",
+        "value": 304087.81
+      },
+      {
+        "rank": 4,
+        "id": "33",
+        "label": "Jawa Tengah",
+        "island_group": "Java",
+        "value": 242890.0
+      },
+      {
+        "rank": 5,
+        "id": "12",
+        "label": "Sumatera Utara",
+        "island_group": "Sumatra",
+        "value": 236322.21
+      },
+      {
+        "rank": 6,
+        "id": "36",
+        "label": "Banten",
+        "island_group": "Java",
+        "value": 172163.84
+      },
+      {
+        "rank": 7,
+        "id": "11",
+        "label": "Aceh",
+        "island_group": "Sumatra",
+        "value": 156867.1
+      },
+      {
+        "rank": 8,
+        "id": "64",
+        "label": "Kalimantan Timur",
+        "island_group": "Kalimantan",
+        "value": 144958.41
+      },
+      {
+        "rank": 9,
+        "id": "14",
+        "label": "Riau",
+        "island_group": "Sumatra",
+        "value": 122680.0
+      },
+      {
+        "rank": 10,
+        "id": "16",
+        "label": "Sumatera Selatan",
+        "island_group": "Sumatra",
+        "value": 65950.0
+      }
+    ],
+    "out_strength_idr_bn": [
+      {
+        "rank": 1,
+        "id": "31",
+        "label": "DKI Jakarta",
+        "island_group": "Java",
+        "value": 422475.02
+      },
+      {
+        "rank": 2,
+        "id": "12",
+        "label": "Sumatera Utara",
+        "island_group": "Sumatra",
+        "value": 205462.21
+      },
+      {
+        "rank": 3,
+        "id": "36",
+        "label": "Banten",
+        "island_group": "Java",
+        "value": 132940.0
+      },
+      {
+        "rank": 4,
+        "id": "32",
+        "label": "Jawa Barat",
+        "island_group": "Java",
+        "value": 111270.0
+      },
+      {
+        "rank": 5,
+        "id": "64",
+        "label": "Kalimantan Timur",
+        "island_group": "Kalimantan",
+        "value": 109190.0
+      },
+      {
+        "rank": 6,
+        "id": "35",
+        "label": "Jawa Timur",
+        "island_group": "Java",
+        "value": 92803.73
+      },
+      {
+        "rank": 7,
+        "id": "33",
+        "label": "Jawa Tengah",
+        "island_group": "Java",
+        "value": 68750.0
+      },
+      {
+        "rank": 8,
+        "id": "74",
+        "label": "Sulawesi Tenggara",
+        "island_group": "Sulawesi",
+        "value": 41980.0
+      },
+      {
+        "rank": 9,
+        "id": "14",
+        "label": "Riau",
+        "island_group": "Sumatra",
+        "value": 41030.0
+      },
+      {
+        "rank": 10,
+        "id": "16",
+        "label": "Sumatera Selatan",
+        "island_group": "Sumatra",
+        "value": 38980.0
+      }
+    ],
+    "in_strength_idr_bn": [
+      {
+        "rank": 1,
+        "id": "32",
+        "label": "Jawa Barat",
+        "island_group": "Java",
+        "value": 248035.4
+      },
+      {
+        "rank": 2,
+        "id": "31",
+        "label": "DKI Jakarta",
+        "island_group": "Java",
+        "value": 235858.85
+      },
+      {
+        "rank": 3,
+        "id": "35",
+        "label": "Jawa Timur",
+        "island_group": "Java",
+        "value": 211284.08
+      },
+      {
+        "rank": 4,
+        "id": "33",
+        "label": "Jawa Tengah",
+        "island_group": "Java",
+        "value": 174140.0
+      },
+      {
+        "rank": 5,
+        "id": "11",
+        "label": "Aceh",
+        "island_group": "Sumatra",
+        "value": 139277.9
+      },
+      {
+        "rank": 6,
+        "id": "14",
+        "label": "Riau",
+        "island_group": "Sumatra",
+        "value": 81650.0
+      },
+      {
+        "rank": 7,
+        "id": "18",
+        "label": "Lampung",
+        "island_group": "Sumatra",
+        "value": 47060.0
+      },
+      {
+        "rank": 8,
+        "id": "36",
+        "label": "Banten",
+        "island_group": "Java",
+        "value": 39223.84
+      },
+      {
+        "rank": 9,
+        "id": "64",
+        "label": "Kalimantan Timur",
+        "island_group": "Kalimantan",
+        "value": 35768.41
+      },
+      {
+        "rank": 10,
+        "id": "12",
+        "label": "Sumatera Utara",
+        "island_group": "Sumatra",
+        "value": 30860.0
+      }
+    ],
+    "betweenness_centrality": [
+      {
+        "rank": 1,
+        "id": "31",
+        "label": "DKI Jakarta",
+        "island_group": "Java",
+        "value": 0.5162
+      },
+      {
+        "rank": 2,
+        "id": "35",
+        "label": "Jawa Timur",
+        "island_group": "Java",
+        "value": 0.2688
+      },
+      {
+        "rank": 3,
+        "id": "91",
+        "label": "Papua",
+        "island_group": "Papua",
+        "value": 0.0436
+      },
+      {
+        "rank": 4,
+        "id": "73",
+        "label": "Sulawesi Selatan",
+        "island_group": "Sulawesi",
+        "value": 0.0431
+      },
+      {
+        "rank": 5,
+        "id": "64",
+        "label": "Kalimantan Timur",
+        "island_group": "Kalimantan",
+        "value": 0.0377
+      },
+      {
+        "rank": 6,
+        "id": "71",
+        "label": "Sulawesi Utara",
+        "island_group": "Sulawesi",
+        "value": 0.0335
+      },
+      {
+        "rank": 7,
+        "id": "63",
+        "label": "Kalimantan Selatan",
+        "island_group": "Kalimantan",
+        "value": 0.0324
+      },
+      {
+        "rank": 8,
+        "id": "32",
+        "label": "Jawa Barat",
+        "island_group": "Java",
+        "value": 0.0312
+      },
+      {
+        "rank": 9,
+        "id": "93",
+        "label": "Papua Selatan",
+        "island_group": "Papua",
+        "value": 0.0274
+      },
+      {
+        "rank": 10,
+        "id": "14",
+        "label": "Riau",
+        "island_group": "Sumatra",
+        "value": 0.018
+      }
+    ],
+    "betweenness_weighted": [
+      {
+        "rank": 1,
+        "id": "31",
+        "label": "DKI Jakarta",
+        "island_group": "Java",
+        "value": 0.5938
+      },
+      {
+        "rank": 2,
+        "id": "35",
+        "label": "Jawa Timur",
+        "island_group": "Java",
+        "value": 0.3318
+      },
+      {
+        "rank": 3,
+        "id": "14",
+        "label": "Riau",
+        "island_group": "Sumatra",
+        "value": 0.0571
+      },
+      {
+        "rank": 4,
+        "id": "91",
+        "label": "Papua",
+        "island_group": "Papua",
+        "value": 0.0458
+      },
+      {
+        "rank": 5,
+        "id": "73",
+        "label": "Sulawesi Selatan",
+        "island_group": "Sulawesi",
+        "value": 0.0405
+      },
+      {
+        "rank": 6,
+        "id": "64",
+        "label": "Kalimantan Timur",
+        "island_group": "Kalimantan",
+        "value": 0.0383
+      },
+      {
+        "rank": 7,
+        "id": "71",
+        "label": "Sulawesi Utara",
+        "island_group": "Sulawesi",
+        "value": 0.0375
+      },
+      {
+        "rank": 8,
+        "id": "32",
+        "label": "Jawa Barat",
+        "island_group": "Java",
+        "value": 0.0338
+      },
+      {
+        "rank": 9,
+        "id": "12",
+        "label": "Sumatera Utara",
+        "island_group": "Sumatra",
+        "value": 0.033
+      },
+      {
+        "rank": 10,
+        "id": "92",
+        "label": "Papua Barat",
+        "island_group": "Papua",
+        "value": 0.0263
+      }
+    ],
+    "closeness_undirected": [
+      {
+        "rank": 1,
+        "id": "31",
+        "label": "DKI Jakarta",
+        "island_group": "Java",
+        "value": 0.881
+      },
+      {
+        "rank": 2,
+        "id": "35",
+        "label": "Jawa Timur",
+        "island_group": "Java",
+        "value": 0.74
+      },
+      {
+        "rank": 3,
+        "id": "64",
+        "label": "Kalimantan Timur",
+        "island_group": "Kalimantan",
+        "value": 0.5781
+      },
+      {
+        "rank": 4,
+        "id": "73",
+        "label": "Sulawesi Selatan",
+        "island_group": "Sulawesi",
+        "value": 0.5781
+      },
+      {
+        "rank": 5,
+        "id": "63",
+        "label": "Kalimantan Selatan",
+        "island_group": "Kalimantan",
+        "value": 0.5692
+      },
+      {
+        "rank": 6,
+        "id": "32",
+        "label": "Jawa Barat",
+        "island_group": "Java",
+        "value": 0.5606
+      },
+      {
+        "rank": 7,
+        "id": "33",
+        "label": "Jawa Tengah",
+        "island_group": "Java",
+        "value": 0.5522
+      },
+      {
+        "rank": 8,
+        "id": "93",
+        "label": "Papua Selatan",
+        "island_group": "Papua",
+        "value": 0.5522
+      },
+      {
+        "rank": 9,
+        "id": "91",
+        "label": "Papua",
+        "island_group": "Papua",
+        "value": 0.5441
+      },
+      {
+        "rank": 10,
+        "id": "92",
+        "label": "Papua Barat",
+        "island_group": "Papua",
+        "value": 0.5441
+      }
+    ],
+    "closeness_out": [
+      {
+        "rank": 1,
+        "id": "31",
+        "label": "DKI Jakarta",
+        "island_group": "Java",
+        "value": 0.8605
+      },
+      {
+        "rank": 2,
+        "id": "35",
+        "label": "Jawa Timur",
+        "island_group": "Java",
+        "value": 0.7115
+      },
+      {
+        "rank": 3,
+        "id": "64",
+        "label": "Kalimantan Timur",
+        "island_group": "Kalimantan",
+        "value": 0.5606
+      },
+      {
+        "rank": 4,
+        "id": "33",
+        "label": "Jawa Tengah",
+        "island_group": "Java",
+        "value": 0.5362
+      },
+      {
+        "rank": 5,
+        "id": "32",
+        "label": "Jawa Barat",
+        "island_group": "Java",
+        "value": 0.5286
+      },
+      {
+        "rank": 6,
+        "id": "73",
+        "label": "Sulawesi Selatan",
+        "island_group": "Sulawesi",
+        "value": 0.5286
+      },
+      {
+        "rank": 7,
+        "id": "51",
+        "label": "Bali",
+        "island_group": "Bali-Nusa Tenggara",
+        "value": 0.5286
+      },
+      {
+        "rank": 8,
+        "id": "63",
+        "label": "Kalimantan Selatan",
+        "island_group": "Kalimantan",
+        "value": 0.5211
+      },
+      {
+        "rank": 9,
+        "id": "71",
+        "label": "Sulawesi Utara",
+        "island_group": "Sulawesi",
+        "value": 0.5139
+      },
+      {
+        "rank": 10,
+        "id": "81",
+        "label": "Maluku",
+        "island_group": "Maluku",
+        "value": 0.5139
+      }
+    ],
+    "eigenvector_undirected": [
+      {
+        "rank": 1,
+        "id": "31",
+        "label": "DKI Jakarta",
+        "island_group": "Java",
+        "value": 0.4763
+      },
+      {
+        "rank": 2,
+        "id": "35",
+        "label": "Jawa Timur",
+        "island_group": "Java",
+        "value": 0.3764
+      },
+      {
+        "rank": 3,
+        "id": "64",
+        "label": "Kalimantan Timur",
+        "island_group": "Kalimantan",
+        "value": 0.2087
+      },
+      {
+        "rank": 4,
+        "id": "32",
+        "label": "Jawa Barat",
+        "island_group": "Java",
+        "value": 0.1894
+      },
+      {
+        "rank": 5,
+        "id": "33",
+        "label": "Jawa Tengah",
+        "island_group": "Java",
+        "value": 0.1837
+      },
+      {
+        "rank": 6,
+        "id": "73",
+        "label": "Sulawesi Selatan",
+        "island_group": "Sulawesi",
+        "value": 0.174
+      },
+      {
+        "rank": 7,
+        "id": "63",
+        "label": "Kalimantan Selatan",
+        "island_group": "Kalimantan",
+        "value": 0.1729
+      },
+      {
+        "rank": 8,
+        "id": "93",
+        "label": "Papua Selatan",
+        "island_group": "Papua",
+        "value": 0.1574
+      },
+      {
+        "rank": 9,
+        "id": "36",
+        "label": "Banten",
+        "island_group": "Java",
+        "value": 0.1493
+      },
+      {
+        "rank": 10,
+        "id": "71",
+        "label": "Sulawesi Utara",
+        "island_group": "Sulawesi",
+        "value": 0.1461
+      }
+    ],
+    "eigenvector_weighted": [
+      {
+        "rank": 1,
+        "id": "31",
+        "label": "DKI Jakarta",
+        "island_group": "Java",
+        "value": 0.6158
+      },
+      {
+        "rank": 2,
+        "id": "32",
+        "label": "Jawa Barat",
+        "island_group": "Java",
+        "value": 0.5373
+      },
+      {
+        "rank": 3,
+        "id": "36",
+        "label": "Banten",
+        "island_group": "Java",
+        "value": 0.3068
+      },
+      {
+        "rank": 4,
+        "id": "35",
+        "label": "Jawa Timur",
+        "island_group": "Java",
+        "value": 0.3057
+      },
+      {
+        "rank": 5,
+        "id": "33",
+        "label": "Jawa Tengah",
+        "island_group": "Java",
+        "value": 0.2967
+      },
+      {
+        "rank": 6,
+        "id": "64",
+        "label": "Kalimantan Timur",
+        "island_group": "Kalimantan",
+        "value": 0.1692
+      },
+      {
+        "rank": 7,
+        "id": "14",
+        "label": "Riau",
+        "island_group": "Sumatra",
+        "value": 0.0791
+      },
+      {
+        "rank": 8,
+        "id": "18",
+        "label": "Lampung",
+        "island_group": "Sumatra",
+        "value": 0.0756
+      },
+      {
+        "rank": 9,
+        "id": "16",
+        "label": "Sumatera Selatan",
+        "island_group": "Sumatra",
+        "value": 0.0652
+      },
+      {
+        "rank": 10,
+        "id": "12",
+        "label": "Sumatera Utara",
+        "island_group": "Sumatra",
+        "value": 0.0501
+      }
+    ],
+    "pagerank_weighted": [
+      {
+        "rank": 1,
+        "id": "31",
+        "label": "DKI Jakarta",
+        "island_group": "Java",
+        "value": 0.1799
+      },
+      {
+        "rank": 2,
+        "id": "35",
+        "label": "Jawa Timur",
+        "island_group": "Java",
+        "value": 0.1418
+      },
+      {
+        "rank": 3,
+        "id": "32",
+        "label": "Jawa Barat",
+        "island_group": "Java",
+        "value": 0.1111
+      },
+      {
+        "rank": 4,
+        "id": "33",
+        "label": "Jawa Tengah",
+        "island_group": "Java",
+        "value": 0.0962
+      },
+      {
+        "rank": 5,
+        "id": "36",
+        "label": "Banten",
+        "island_group": "Java",
+        "value": 0.0299
+      },
+      {
+        "rank": 6,
+        "id": "12",
+        "label": "Sumatera Utara",
+        "island_group": "Sumatra",
+        "value": 0.0293
+      },
+      {
+        "rank": 7,
+        "id": "18",
+        "label": "Lampung",
+        "island_group": "Sumatra",
+        "value": 0.0259
+      },
+      {
+        "rank": 8,
+        "id": "64",
+        "label": "Kalimantan Timur",
+        "island_group": "Kalimantan",
+        "value": 0.0234
+      },
+      {
+        "rank": 9,
+        "id": "14",
+        "label": "Riau",
+        "island_group": "Sumatra",
+        "value": 0.022
+      },
+      {
+        "rank": 10,
+        "id": "11",
+        "label": "Aceh",
+        "island_group": "Sumatra",
+        "value": 0.0216
+      }
+    ],
+    "pagerank_unweighted": [
+      {
+        "rank": 1,
+        "id": "31",
+        "label": "DKI Jakarta",
+        "island_group": "Java",
+        "value": 0.1091
+      },
+      {
+        "rank": 2,
+        "id": "35",
+        "label": "Jawa Timur",
+        "island_group": "Java",
+        "value": 0.0907
+      },
+      {
+        "rank": 3,
+        "id": "32",
+        "label": "Jawa Barat",
+        "island_group": "Java",
+        "value": 0.0461
+      },
+      {
+        "rank": 4,
+        "id": "63",
+        "label": "Kalimantan Selatan",
+        "island_group": "Kalimantan",
+        "value": 0.0399
+      },
+      {
+        "rank": 5,
+        "id": "33",
+        "label": "Jawa Tengah",
+        "island_group": "Java",
+        "value": 0.0377
+      },
+      {
+        "rank": 6,
+        "id": "64",
+        "label": "Kalimantan Timur",
+        "island_group": "Kalimantan",
+        "value": 0.0331
+      },
+      {
+        "rank": 7,
+        "id": "73",
+        "label": "Sulawesi Selatan",
+        "island_group": "Sulawesi",
+        "value": 0.0319
+      },
+      {
+        "rank": 8,
+        "id": "91",
+        "label": "Papua",
+        "island_group": "Papua",
+        "value": 0.0309
+      },
+      {
+        "rank": 9,
+        "id": "36",
+        "label": "Banten",
+        "island_group": "Java",
+        "value": 0.0271
+      },
+      {
+        "rank": 10,
+        "id": "92",
+        "label": "Papua Barat",
+        "island_group": "Papua",
+        "value": 0.0269
+      }
+    ]
+  },
+  "logistics_top10": {
+    "degree_centrality": [
+      {
+        "rank": 1,
+        "id": "7301",
+        "label": "Kabupaten Kepulauan Selayar",
+        "island_group": "Sulawesi",
+        "value": 0.0882
+      },
+      {
+        "rank": 2,
+        "id": "2101",
+        "label": "Kabupaten Bintan",
+        "island_group": "Sumatra",
+        "value": 0.0735
+      },
+      {
+        "rank": 3,
+        "id": "8171",
+        "label": "Kota Ambon",
+        "island_group": "Maluku",
+        "value": 0.0735
+      },
+      {
+        "rank": 4,
+        "id": "5301",
+        "label": "Kabupaten Kupang",
+        "island_group": "Bali-Nusa Tenggara",
+        "value": 0.0735
+      },
+      {
+        "rank": 5,
+        "id": "9106",
+        "label": "Kabupaten Biak Numfor",
+        "island_group": "Papua",
+        "value": 0.0735
+      },
+      {
+        "rank": 6,
+        "id": "7211",
+        "label": "Kabupaten Banggai Laut",
+        "island_group": "Sulawesi",
+        "value": 0.0735
+      },
+      {
+        "rank": 7,
+        "id": "7472",
+        "label": "Kota Bau Bau",
+        "island_group": "Sulawesi",
+        "value": 0.0662
+      },
+      {
+        "rank": 8,
+        "id": "6302",
+        "label": "Kabupaten Kotabaru",
+        "island_group": "Kalimantan",
+        "value": 0.0588
+      },
+      {
+        "rank": 9,
+        "id": "5306",
+        "label": "Kabupaten Flores Timur",
+        "island_group": "Bali-Nusa Tenggara",
+        "value": 0.0588
+      },
+      {
+        "rank": 10,
+        "id": "7406",
+        "label": "Kabupaten Bombana",
+        "island_group": "Sulawesi",
+        "value": 0.0588
+      }
+    ],
+    "betweenness_centrality": [
+      {
+        "rank": 1,
+        "id": "7211",
+        "label": "Kabupaten Banggai Laut",
+        "island_group": "Sulawesi",
+        "value": 0.1332
+      },
+      {
+        "rank": 2,
+        "id": "7301",
+        "label": "Kabupaten Kepulauan Selayar",
+        "island_group": "Sulawesi",
+        "value": 0.101
+      },
+      {
+        "rank": 3,
+        "id": "7403",
+        "label": "Kabupaten Muna",
+        "island_group": "Sulawesi",
+        "value": 0.1007
+      },
+      {
+        "rank": 4,
+        "id": "8205",
+        "label": "Kabupaten Kepulauan Sula",
+        "island_group": "Maluku",
+        "value": 0.0945
+      },
+      {
+        "rank": 5,
+        "id": "8104",
+        "label": "Kabupaten Buru",
+        "island_group": "Maluku",
+        "value": 0.0724
+      },
+      {
+        "rank": 6,
+        "id": "7371",
+        "label": "Kota Makassar",
+        "island_group": "Sulawesi",
+        "value": 0.068
+      },
+      {
+        "rank": 7,
+        "id": "7571",
+        "label": "Kota Gorontalo",
+        "island_group": "Sulawesi",
+        "value": 0.0631
+      },
+      {
+        "rank": 8,
+        "id": "8171",
+        "label": "Kota Ambon",
+        "island_group": "Maluku",
+        "value": 0.058
+      },
+      {
+        "rank": 9,
+        "id": "7472",
+        "label": "Kota Bau Bau",
+        "island_group": "Sulawesi",
+        "value": 0.0545
+      },
+      {
+        "rank": 10,
+        "id": "5307",
+        "label": "Kabupaten Sikka",
+        "island_group": "Bali-Nusa Tenggara",
+        "value": 0.0532
+      }
+    ],
+    "closeness_undirected": [
+      {
+        "rank": 1,
+        "id": "7211",
+        "label": "Kabupaten Banggai Laut",
+        "island_group": "Sulawesi",
+        "value": 0.1077
+      },
+      {
+        "rank": 2,
+        "id": "7403",
+        "label": "Kabupaten Muna",
+        "island_group": "Sulawesi",
+        "value": 0.1039
+      },
+      {
+        "rank": 3,
+        "id": "8205",
+        "label": "Kabupaten Kepulauan Sula",
+        "island_group": "Maluku",
+        "value": 0.0999
+      },
+      {
+        "rank": 4,
+        "id": "7472",
+        "label": "Kota Bau Bau",
+        "island_group": "Sulawesi",
+        "value": 0.0989
+      },
+      {
+        "rank": 5,
+        "id": "7371",
+        "label": "Kota Makassar",
+        "island_group": "Sulawesi",
+        "value": 0.0951
+      },
+      {
+        "rank": 6,
+        "id": "8208",
+        "label": "Kabupaten Pulau Taliabu",
+        "island_group": "Maluku",
+        "value": 0.0944
+      },
+      {
+        "rank": 7,
+        "id": "7571",
+        "label": "Kota Gorontalo",
+        "island_group": "Sulawesi",
+        "value": 0.0938
+      },
+      {
+        "rank": 8,
+        "id": "7301",
+        "label": "Kabupaten Kepulauan Selayar",
+        "island_group": "Sulawesi",
+        "value": 0.0909
+      },
+      {
+        "rank": 9,
+        "id": "8104",
+        "label": "Kabupaten Buru",
+        "island_group": "Maluku",
+        "value": 0.0895
+      },
+      {
+        "rank": 10,
+        "id": "7212",
+        "label": "Kabupaten Morowali Utara",
+        "island_group": "Sulawesi",
+        "value": 0.0876
+      }
+    ],
+    "eigenvector_undirected": [
+      {
+        "rank": 1,
+        "id": "2101",
+        "label": "Kabupaten Bintan",
+        "island_group": "Sumatra",
+        "value": 0.5006
+      },
+      {
+        "rank": 2,
+        "id": "2172",
+        "label": "Kota Tanjung Pinang",
+        "island_group": "Sumatra",
+        "value": 0.4288
+      },
+      {
+        "rank": 3,
+        "id": "2103",
+        "label": "Kabupaten Natuna",
+        "island_group": "Sumatra",
+        "value": 0.3446
+      },
+      {
+        "rank": 4,
+        "id": "2105",
+        "label": "Kabupaten Kepulauan Anambas",
+        "island_group": "Sumatra",
+        "value": 0.337
+      },
+      {
+        "rank": 5,
+        "id": "2171",
+        "label": "Kota Batam",
+        "island_group": "Sumatra",
+        "value": 0.3168
+      },
+      {
+        "rank": 6,
+        "id": "2104",
+        "label": "Kabupaten Lingga",
+        "island_group": "Sumatra",
+        "value": 0.2684
+      },
+      {
+        "rank": 7,
+        "id": "6171",
+        "label": "Kota Pontianak",
+        "island_group": "Kalimantan",
+        "value": 0.2419
+      },
+      {
+        "rank": 8,
+        "id": "6101",
+        "label": "Kabupaten Sambas",
+        "island_group": "Kalimantan",
+        "value": 0.2236
+      },
+      {
+        "rank": 9,
+        "id": "2102",
+        "label": "Kabupaten Karimun",
+        "island_group": "Sumatra",
+        "value": 0.1983
+      },
+      {
+        "rank": 10,
+        "id": "1506",
+        "label": "Kabupaten Tanjung Jabung Barat",
+        "island_group": "Sumatra",
+        "value": 0.071
+      }
+    ],
+    "pagerank_weighted": [
+      {
+        "rank": 1,
+        "id": "6302",
+        "label": "Kabupaten Kotabaru",
+        "island_group": "Kalimantan",
+        "value": 0.0249
+      },
+      {
+        "rank": 2,
+        "id": "6310",
+        "label": "Kabupaten Tanah Bumbu",
+        "island_group": "Kalimantan",
+        "value": 0.0222
+      },
+      {
+        "rank": 3,
+        "id": "2101",
+        "label": "Kabupaten Bintan",
+        "island_group": "Sumatra",
+        "value": 0.0217
+      },
+      {
+        "rank": 4,
+        "id": "8101",
+        "label": "Kabupaten Maluku Tengah",
+        "island_group": "Maluku",
+        "value": 0.0211
+      },
+      {
+        "rank": 5,
+        "id": "5371",
+        "label": "Kota Kupang",
+        "island_group": "Bali-Nusa Tenggara",
+        "value": 0.0193
+      },
+      {
+        "rank": 6,
+        "id": "2171",
+        "label": "Kota Batam",
+        "island_group": "Sumatra",
+        "value": 0.0192
+      },
+      {
+        "rank": 7,
+        "id": "5301",
+        "label": "Kabupaten Kupang",
+        "island_group": "Bali-Nusa Tenggara",
+        "value": 0.019
+      },
+      {
+        "rank": 8,
+        "id": "8106",
+        "label": "Kabupaten Seram Bagian Barat",
+        "island_group": "Maluku",
+        "value": 0.018
+      },
+      {
+        "rank": 9,
+        "id": "9106",
+        "label": "Kabupaten Biak Numfor",
+        "island_group": "Papua",
+        "value": 0.0176
+      },
+      {
+        "rank": 10,
+        "id": "1201",
+        "label": "Kabupaten Tapanuli Tengah",
+        "island_group": "Sumatra",
+        "value": 0.0167
+      }
+    ]
+  },
+  "kab_trade_top10": {
+    "degree_centrality": [
+      {
+        "rank": 1,
+        "id": "3175",
+        "label": "Kota Administrasi Jakarta Timur",
+        "island_group": "Java",
+        "value": 0.4615
+      },
+      {
+        "rank": 2,
+        "id": "3578",
+        "label": "Kota Surabaya",
+        "island_group": "Java",
+        "value": 0.3462
+      },
+      {
+        "rank": 3,
+        "id": "7171",
+        "label": "Kota Manado",
+        "island_group": "Sulawesi",
+        "value": 0.1154
+      },
+      {
+        "rank": 4,
+        "id": "3508",
+        "label": "Kabupaten Lumajang",
+        "island_group": "Java",
+        "value": 0.0769
+      },
+      {
+        "rank": 5,
+        "id": "3510",
+        "label": "Kabupaten Banyuwangi",
+        "island_group": "Java",
+        "value": 0.0769
+      },
+      {
+        "rank": 6,
+        "id": "6310",
+        "label": "Kabupaten Tanah Bumbu",
+        "island_group": "Kalimantan",
+        "value": 0.0385
+      },
+      {
+        "rank": 7,
+        "id": "7371",
+        "label": "Kota Makassar",
+        "island_group": "Sulawesi",
+        "value": 0.0385
+      },
+      {
+        "rank": 8,
+        "id": "7103",
+        "label": "Kabupaten Kepulauan Sangihe",
+        "island_group": "Sulawesi",
+        "value": 0.0385
+      },
+      {
+        "rank": 9,
+        "id": "7104",
+        "label": "Kabupaten Kepulauan Talaud",
+        "island_group": "Sulawesi",
+        "value": 0.0385
+      },
+      {
+        "rank": 10,
+        "id": "7109",
+        "label": "Kabupaten Kep. Siau Tagulandang Biaro",
+        "island_group": "Sulawesi",
+        "value": 0.0385
+      }
+    ],
+    "in_degree": [
+      {
+        "rank": 1,
+        "id": "3175",
+        "label": "Kota Administrasi Jakarta Timur",
+        "island_group": "Java",
+        "value": 12
+      },
+      {
+        "rank": 2,
+        "id": "3578",
+        "label": "Kota Surabaya",
+        "island_group": "Java",
+        "value": 9
+      },
+      {
+        "rank": 3,
+        "id": "6310",
+        "label": "Kabupaten Tanah Bumbu",
+        "island_group": "Kalimantan",
+        "value": 1
+      },
+      {
+        "rank": 4,
+        "id": "7103",
+        "label": "Kabupaten Kepulauan Sangihe",
+        "island_group": "Sulawesi",
+        "value": 1
+      },
+      {
+        "rank": 5,
+        "id": "7104",
+        "label": "Kabupaten Kepulauan Talaud",
+        "island_group": "Sulawesi",
+        "value": 1
+      },
+      {
+        "rank": 6,
+        "id": "7109",
+        "label": "Kabupaten Kep. Siau Tagulandang Biaro",
+        "island_group": "Sulawesi",
+        "value": 1
+      },
+      {
+        "rank": 7,
+        "id": "7171",
+        "label": "Kota Manado",
+        "island_group": "Sulawesi",
+        "value": 0
+      },
+      {
+        "rank": 8,
+        "id": "3508",
+        "label": "Kabupaten Lumajang",
+        "island_group": "Java",
+        "value": 0
+      },
+      {
+        "rank": 9,
+        "id": "3510",
+        "label": "Kabupaten Banyuwangi",
+        "island_group": "Java",
+        "value": 0
+      },
+      {
+        "rank": 10,
+        "id": "7371",
+        "label": "Kota Makassar",
+        "island_group": "Sulawesi",
+        "value": 0
+      }
+    ],
+    "out_degree": [
+      {
+        "rank": 1,
+        "id": "7171",
+        "label": "Kota Manado",
+        "island_group": "Sulawesi",
+        "value": 3
+      },
+      {
+        "rank": 2,
+        "id": "3508",
+        "label": "Kabupaten Lumajang",
+        "island_group": "Java",
+        "value": 2
+      },
+      {
+        "rank": 3,
+        "id": "3510",
+        "label": "Kabupaten Banyuwangi",
+        "island_group": "Java",
+        "value": 2
+      },
+      {
+        "rank": 4,
+        "id": "7371",
+        "label": "Kota Makassar",
+        "island_group": "Sulawesi",
+        "value": 1
+      },
+      {
+        "rank": 5,
+        "id": "3518",
+        "label": "Kabupaten Nganjuk",
+        "island_group": "Java",
+        "value": 1
+      },
+      {
+        "rank": 6,
+        "id": "3509",
+        "label": "Kabupaten Jember",
+        "island_group": "Java",
+        "value": 1
+      },
+      {
+        "rank": 7,
+        "id": "3515",
+        "label": "Kabupaten Sidoarjo",
+        "island_group": "Java",
+        "value": 1
+      },
+      {
+        "rank": 8,
+        "id": "3522",
+        "label": "Kabupaten Bojonegoro",
+        "island_group": "Java",
+        "value": 1
+      },
+      {
+        "rank": 9,
+        "id": "3524",
+        "label": "Kabupaten Lamongan",
+        "island_group": "Java",
+        "value": 1
+      },
+      {
+        "rank": 10,
+        "id": "3525",
+        "label": "Kabupaten Gresik",
+        "island_group": "Java",
+        "value": 1
+      }
+    ],
+    "pagerank_weighted": [
+      {
+        "rank": 1,
+        "id": "3175",
+        "label": "Kota Administrasi Jakarta Timur",
+        "island_group": "Java",
+        "value": 0.2245
+      },
+      {
+        "rank": 2,
+        "id": "3578",
+        "label": "Kota Surabaya",
+        "island_group": "Java",
+        "value": 0.1802
+      },
+      {
+        "rank": 3,
+        "id": "6310",
+        "label": "Kabupaten Tanah Bumbu",
+        "island_group": "Kalimantan",
+        "value": 0.0412
+      },
+      {
+        "rank": 4,
+        "id": "7103",
+        "label": "Kabupaten Kepulauan Sangihe",
+        "island_group": "Sulawesi",
+        "value": 0.0286
+      },
+      {
+        "rank": 5,
+        "id": "7104",
+        "label": "Kabupaten Kepulauan Talaud",
+        "island_group": "Sulawesi",
+        "value": 0.0286
+      },
+      {
+        "rank": 6,
+        "id": "7109",
+        "label": "Kabupaten Kep. Siau Tagulandang Biaro",
+        "island_group": "Sulawesi",
+        "value": 0.0286
+      },
+      {
+        "rank": 7,
+        "id": "7171",
+        "label": "Kota Manado",
+        "island_group": "Sulawesi",
+        "value": 0.0223
+      },
+      {
+        "rank": 8,
+        "id": "3508",
+        "label": "Kabupaten Lumajang",
+        "island_group": "Java",
+        "value": 0.0223
+      },
+      {
+        "rank": 9,
+        "id": "3510",
+        "label": "Kabupaten Banyuwangi",
+        "island_group": "Java",
+        "value": 0.0223
+      },
+      {
+        "rank": 10,
+        "id": "7371",
+        "label": "Kota Makassar",
+        "island_group": "Sulawesi",
+        "value": 0.0223
+      }
+    ]
+  }
+}

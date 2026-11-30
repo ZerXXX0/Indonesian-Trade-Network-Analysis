@@ -1,1 +1,4 @@
 /.venv
+indonesia-trade-network/.venv
+__pycache__/
+*.pyc

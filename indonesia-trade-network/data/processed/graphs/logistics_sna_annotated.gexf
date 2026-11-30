@@ -1,0 +1,4658 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-11-30">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="16" title="vehicles" type="double" />
+      <attribute id="17" title="n_links" type="long" />
+      <attribute id="18" title="layer" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="region_name" type="string" />
+      <attribute id="1" title="region_type" type="string" />
+      <attribute id="2" title="island_group" type="string" />
+      <attribute id="3" title="in_degree" type="long" />
+      <attribute id="4" title="out_degree" type="long" />
+      <attribute id="5" title="total_degree" type="long" />
+      <attribute id="6" title="in_strength" type="double" />
+      <attribute id="7" title="out_strength" type="double" />
+      <attribute id="8" title="total_strength" type="double" />
+      <attribute id="9" title="betweenness_centrality" type="double" />
+      <attribute id="10" title="closeness_undirected" type="double" />
+      <attribute id="11" title="eigenvector_undirected" type="double" />
+      <attribute id="12" title="pagerank_weighted" type="double" />
+      <attribute id="13" title="community_louvain_weighted" type="long" />
+      <attribute id="14" title="community_louvain_unweighted" type="long" />
+      <attribute id="15" title="community_girvan_newman" type="long" />
+    </attributes>
+    <nodes>
+      <node id="1105" label="Kabupaten Aceh Barat">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Aceh Barat" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="45.0" />
+          <attvalue for="7" value="45.0" />
+          <attvalue for="8" value="90.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0176" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0031" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="8" />
+        </attvalues>
+      </node>
+      <node id="1109" label="Kabupaten Simeulue">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Simeulue" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="5" />
+          <attvalue for="6" value="80.0" />
+          <attvalue for="7" value="115.0" />
+          <attvalue for="8" value="195.0" />
+          <attvalue for="9" value="0.0005" />
+          <attvalue for="10" value="0.0265" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0061" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="8" />
+        </attvalues>
+      </node>
+      <node id="1110" label="Kabupaten Aceh Singkil">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Aceh Singkil" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="197.0" />
+          <attvalue for="7" value="162.0" />
+          <attvalue for="8" value="359.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0189" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.003" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="8" />
+        </attvalues>
+      </node>
+      <node id="1114" label="Kabupaten Aceh Jaya">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Aceh Jaya" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="35.0" />
+          <attvalue for="7" value="35.0" />
+          <attvalue for="8" value="70.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0176" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0027" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="8" />
+        </attvalues>
+      </node>
+      <node id="1201" label="Kabupaten Tapanuli Tengah">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Tapanuli Tengah" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="1564.0" />
+          <attvalue for="7" value="1564.0" />
+          <attvalue for="8" value="3128.0" />
+          <attvalue for="9" value="0.0004" />
+          <attvalue for="10" value="0.0221" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0167" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="8" />
+        </attvalues>
+      </node>
+      <node id="1202" label="Kabupaten Tapanuli Utara">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Tapanuli Utara" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="568.0" />
+          <attvalue for="7" value="568.0" />
+          <attvalue for="8" value="1136.0" />
+          <attvalue for="9" value="0.0002" />
+          <attvalue for="10" value="0.0165" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0041" />
+          <attvalue for="13" value="11" />
+          <attvalue for="14" value="10" />
+          <attvalue for="15" value="11" />
+        </attvalues>
+      </node>
+      <node id="1206" label="Kabupaten Karo">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Karo" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="300.0" />
+          <attvalue for="7" value="300.0" />
+          <attvalue for="8" value="600.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0074" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0074" />
+          <attvalue for="13" value="16" />
+          <attvalue for="14" value="15" />
+          <attvalue for="15" value="16" />
+        </attvalues>
+      </node>
+      <node id="1211" label="Kabupaten Dairi">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Dairi" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="300.0" />
+          <attvalue for="7" value="300.0" />
+          <attvalue for="8" value="600.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0074" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0074" />
+          <attvalue for="13" value="16" />
+          <attvalue for="14" value="15" />
+          <attvalue for="15" value="16" />
+        </attvalues>
+      </node>
+      <node id="1212" label="Kabupaten Toba">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Toba" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="5790.0" />
+          <attvalue for="7" value="5790.0" />
+          <attvalue for="8" value="11580.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.011" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0108" />
+          <attvalue for="13" value="11" />
+          <attvalue for="14" value="10" />
+          <attvalue for="15" value="11" />
+        </attvalues>
+      </node>
+      <node id="1214" label="Kabupaten Nias Selatan">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Nias Selatan" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="340.0" />
+          <attvalue for="7" value="340.0" />
+          <attvalue for="8" value="680.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0156" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0042" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="8" />
+        </attvalues>
+      </node>
+      <node id="1216" label="Kabupaten Humbang Hasundutan">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Humbang Hasundutan" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="300.0" />
+          <attvalue for="7" value="300.0" />
+          <attvalue for="8" value="600.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.011" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0029" />
+          <attvalue for="13" value="11" />
+          <attvalue for="14" value="10" />
+          <attvalue for="15" value="11" />
+        </attvalues>
+      </node>
+      <node id="1217" label="Kabupaten Samosir">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Samosir" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="6058.0" />
+          <attvalue for="7" value="6058.0" />
+          <attvalue for="8" value="12116.0" />
+          <attvalue for="9" value="0.0002" />
+          <attvalue for="10" value="0.0165" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.012" />
+          <attvalue for="13" value="11" />
+          <attvalue for="14" value="10" />
+          <attvalue for="15" value="11" />
+        </attvalues>
+      </node>
+      <node id="1278" label="Kota Gunungsitoli">
+        <attvalues>
+          <attvalue for="0" value="Kota Gunungsitoli" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="5" />
+          <attvalue for="6" value="1421.0" />
+          <attvalue for="7" value="1421.0" />
+          <attvalue for="8" value="2842.0" />
+          <attvalue for="9" value="0.0007" />
+          <attvalue for="10" value="0.0294" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0163" />
+          <attvalue for="13" value="6" />
+          <attvalue for="14" value="8" />
+          <attvalue for="15" value="8" />
+        </attvalues>
+      </node>
+      <node id="1403" label="Kabupaten Bengkalis">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Bengkalis" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="8346.0" />
+          <attvalue for="7" value="8346.0" />
+          <attvalue for="8" value="16692.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0147" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0103" />
+          <attvalue for="13" value="12" />
+          <attvalue for="14" value="11" />
+          <attvalue for="15" value="12" />
+        </attvalues>
+      </node>
+      <node id="1408" label="Kabupaten Siak">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Siak" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="124.0" />
+          <attvalue for="7" value="124.0" />
+          <attvalue for="8" value="248.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0259" />
+          <attvalue for="11" value="0.0524" />
+          <attvalue for="12" value="0.0045" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="4" />
+        </attvalues>
+      </node>
+      <node id="1410" label="Kabupaten Kepulauan Meranti">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kepulauan Meranti" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="101.0" />
+          <attvalue for="7" value="101.0" />
+          <attvalue for="8" value="202.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0147" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0012" />
+          <attvalue for="13" value="12" />
+          <attvalue for="14" value="11" />
+          <attvalue for="15" value="12" />
+        </attvalues>
+      </node>
+      <node id="1472" label="Kota Dumai">
+        <attvalues>
+          <attvalue for="0" value="Kota Dumai" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="8413.0" />
+          <attvalue for="7" value="8413.0" />
+          <attvalue for="8" value="16826.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0147" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0108" />
+          <attvalue for="13" value="12" />
+          <attvalue for="14" value="11" />
+          <attvalue for="15" value="12" />
+        </attvalues>
+      </node>
+      <node id="1506" label="Kabupaten Tanjung Jabung Barat">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Tanjung Jabung Barat" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="1.0" />
+          <attvalue for="8" value="2.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0263" />
+          <attvalue for="11" value="0.071" />
+          <attvalue for="12" value="0.0012" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="4" />
+        </attvalues>
+      </node>
+      <node id="1801" label="Kabupaten Lampung Selatan">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Lampung Selatan" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="74752.0" />
+          <attvalue for="7" value="74752.0" />
+          <attvalue for="8" value="149504.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0074" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0074" />
+          <attvalue for="13" value="17" />
+          <attvalue for="14" value="16" />
+          <attvalue for="15" value="17" />
+        </attvalues>
+      </node>
+      <node id="1903" label="Kabupaten Bangka Selatan">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Bangka Selatan" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="24.0" />
+          <attvalue for="7" value="24.0" />
+          <attvalue for="8" value="48.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0186" />
+          <attvalue for="11" value="0.0004" />
+          <attvalue for="12" value="0.0037" />
+          <attvalue for="13" value="10" />
+          <attvalue for="14" value="9" />
+          <attvalue for="15" value="10" />
+        </attvalues>
+      </node>
+      <node id="1906" label="Kabupaten Belitung Timur">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Belitung Timur" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="48.0" />
+          <attvalue for="7" value="48.0" />
+          <attvalue for="8" value="96.0" />
+          <attvalue for="9" value="0.0015" />
+          <attvalue for="10" value="0.0221" />
+          <attvalue for="11" value="0.0016" />
+          <attvalue for="12" value="0.0061" />
+          <attvalue for="13" value="10" />
+          <attvalue for="14" value="9" />
+          <attvalue for="15" value="10" />
+        </attvalues>
+      </node>
+      <node id="2101" label="Kabupaten Bintan">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Bintan" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="5" />
+          <attvalue for="4" value="5" />
+          <attvalue for="5" value="10" />
+          <attvalue for="6" value="8380.0" />
+          <attvalue for="7" value="8380.0" />
+          <attvalue for="8" value="16760.0" />
+          <attvalue for="9" value="0.0063" />
+          <attvalue for="10" value="0.046" />
+          <attvalue for="11" value="0.5006" />
+          <attvalue for="12" value="0.0217" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="4" />
+        </attvalues>
+      </node>
+      <node id="2102" label="Kabupaten Karimun">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Karimun" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="5" />
+          <attvalue for="6" value="280.0" />
+          <attvalue for="7" value="280.0" />
+          <attvalue for="8" value="560.0" />
+          <attvalue for="9" value="0.0015" />
+          <attvalue for="10" value="0.0331" />
+          <attvalue for="11" value="0.1983" />
+          <attvalue for="12" value="0.009" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="4" />
+        </attvalues>
+      </node>
+      <node id="2103" label="Kabupaten Natuna">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Natuna" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="4" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="150.0" />
+          <attvalue for="7" value="150.0" />
+          <attvalue for="8" value="300.0" />
+          <attvalue for="9" value="0.0008" />
+          <attvalue for="10" value="0.0394" />
+          <attvalue for="11" value="0.3446" />
+          <attvalue for="12" value="0.0033" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="4" />
+        </attvalues>
+      </node>
+      <node id="2104" label="Kabupaten Lingga">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Lingga" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="4" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="7" />
+          <attvalue for="6" value="157.0" />
+          <attvalue for="7" value="157.0" />
+          <attvalue for="8" value="314.0" />
+          <attvalue for="9" value="0.0017" />
+          <attvalue for="10" value="0.0338" />
+          <attvalue for="11" value="0.2684" />
+          <attvalue for="12" value="0.0061" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="4" />
+        </attvalues>
+      </node>
+      <node id="2105" label="Kabupaten Kepulauan Anambas">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kepulauan Anambas" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="5" />
+          <attvalue for="6" value="128.0" />
+          <attvalue for="7" value="128.0" />
+          <attvalue for="8" value="256.0" />
+          <attvalue for="9" value="0.0013" />
+          <attvalue for="10" value="0.0376" />
+          <attvalue for="11" value="0.337" />
+          <attvalue for="12" value="0.0029" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="4" />
+        </attvalues>
+      </node>
+      <node id="2171" label="Kota Batam">
+        <attvalues>
+          <attvalue for="0" value="Kota Batam" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="5" />
+          <attvalue for="6" value="8189.0" />
+          <attvalue for="7" value="8189.0" />
+          <attvalue for="8" value="16378.0" />
+          <attvalue for="9" value="0.0019" />
+          <attvalue for="10" value="0.0385" />
+          <attvalue for="11" value="0.3168" />
+          <attvalue for="12" value="0.0192" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="4" />
+        </attvalues>
+      </node>
+      <node id="2172" label="Kota Tanjung Pinang">
+        <attvalues>
+          <attvalue for="0" value="Kota Tanjung Pinang" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Sumatra" />
+          <attvalue for="3" value="4" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="7" />
+          <attvalue for="6" value="343.0" />
+          <attvalue for="7" value="343.0" />
+          <attvalue for="8" value="686.0" />
+          <attvalue for="9" value="0.0033" />
+          <attvalue for="10" value="0.0414" />
+          <attvalue for="11" value="0.4288" />
+          <attvalue for="12" value="0.0104" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="4" />
+        </attvalues>
+      </node>
+      <node id="3510" label="Kabupaten Banyuwangi">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Banyuwangi" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Java" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="48.0" />
+          <attvalue for="7" value="48.0" />
+          <attvalue for="8" value="96.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0098" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0033" />
+          <attvalue for="13" value="13" />
+          <attvalue for="14" value="12" />
+          <attvalue for="15" value="13" />
+        </attvalues>
+      </node>
+      <node id="3512" label="Kabupaten Situbondo">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Situbondo" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Java" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="153.0" />
+          <attvalue for="7" value="153.0" />
+          <attvalue for="8" value="306.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0098" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0081" />
+          <attvalue for="13" value="13" />
+          <attvalue for="14" value="12" />
+          <attvalue for="15" value="13" />
+        </attvalues>
+      </node>
+      <node id="3524" label="Kabupaten Lamongan">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Lamongan" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Java" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="69.0" />
+          <attvalue for="7" value="69.0" />
+          <attvalue for="8" value="138.0" />
+          <attvalue for="9" value="0.0001" />
+          <attvalue for="10" value="0.0147" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0109" />
+          <attvalue for="13" value="14" />
+          <attvalue for="14" value="13" />
+          <attvalue for="15" value="14" />
+        </attvalues>
+      </node>
+      <node id="3526" label="Kabupaten Bangkalan">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Bangkalan" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Java" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="868.0" />
+          <attvalue for="7" value="868.0" />
+          <attvalue for="8" value="1736.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0074" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0074" />
+          <attvalue for="13" value="18" />
+          <attvalue for="14" value="17" />
+          <attvalue for="15" value="18" />
+        </attvalues>
+      </node>
+      <node id="3529" label="Kabupaten Sumenep">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Sumenep" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Java" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="201.0" />
+          <attvalue for="7" value="201.0" />
+          <attvalue for="8" value="402.0" />
+          <attvalue for="9" value="0.0001" />
+          <attvalue for="10" value="0.0147" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0109" />
+          <attvalue for="13" value="13" />
+          <attvalue for="14" value="12" />
+          <attvalue for="15" value="13" />
+        </attvalues>
+      </node>
+      <node id="3578" label="Kota Surabaya">
+        <attvalues>
+          <attvalue for="0" value="Kota Surabaya" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Java" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="868.0" />
+          <attvalue for="7" value="868.0" />
+          <attvalue for="8" value="1736.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0074" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0074" />
+          <attvalue for="13" value="18" />
+          <attvalue for="14" value="17" />
+          <attvalue for="15" value="18" />
+        </attvalues>
+      </node>
+      <node id="3672" label="Kota Cilegon">
+        <attvalues>
+          <attvalue for="0" value="Kota Cilegon" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Java" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="74752.0" />
+          <attvalue for="7" value="74752.0" />
+          <attvalue for="8" value="149504.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0074" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0074" />
+          <attvalue for="13" value="17" />
+          <attvalue for="14" value="16" />
+          <attvalue for="15" value="17" />
+        </attvalues>
+      </node>
+      <node id="5301" label="Kabupaten Kupang">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kupang" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Bali-Nusa Tenggara" />
+          <attvalue for="3" value="5" />
+          <attvalue for="4" value="5" />
+          <attvalue for="5" value="10" />
+          <attvalue for="6" value="1153.0" />
+          <attvalue for="7" value="1153.0" />
+          <attvalue for="8" value="2306.0" />
+          <attvalue for="9" value="0.0221" />
+          <attvalue for="10" value="0.0647" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.019" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="2" />
+        </attvalues>
+      </node>
+      <node id="5303" label="Kabupaten Timor Tengah Utara">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Timor Tengah Utara" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Bali-Nusa Tenggara" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="24.0" />
+          <attvalue for="7" value="24.0" />
+          <attvalue for="8" value="48.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0569" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0015" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="2" />
+        </attvalues>
+      </node>
+      <node id="5304" label="Kabupaten Belu">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Belu" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Bali-Nusa Tenggara" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="1.0" />
+          <attvalue for="8" value="2.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0569" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0011" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="2" />
+        </attvalues>
+      </node>
+      <node id="5305" label="Kabupaten Alor">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Alor" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Bali-Nusa Tenggara" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="128.0" />
+          <attvalue for="7" value="128.0" />
+          <attvalue for="8" value="256.0" />
+          <attvalue for="9" value="0.013" />
+          <attvalue for="10" value="0.0637" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0032" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="2" />
+        </attvalues>
+      </node>
+      <node id="5306" label="Kabupaten Flores Timur">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Flores Timur" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Bali-Nusa Tenggara" />
+          <attvalue for="3" value="4" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="8" />
+          <attvalue for="6" value="659.0" />
+          <attvalue for="7" value="633.0" />
+          <attvalue for="8" value="1292.0" />
+          <attvalue for="9" value="0.0506" />
+          <attvalue for="10" value="0.0726" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0128" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="2" />
+        </attvalues>
+      </node>
+      <node id="5307" label="Kabupaten Sikka">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Sikka" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Bali-Nusa Tenggara" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="265.0" />
+          <attvalue for="7" value="265.0" />
+          <attvalue for="8" value="530.0" />
+          <attvalue for="9" value="0.0532" />
+          <attvalue for="10" value="0.0808" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0081" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0" />
+        </attvalues>
+      </node>
+      <node id="5308" label="Kabupaten Ende">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Ende" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Bali-Nusa Tenggara" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="78.0" />
+          <attvalue for="7" value="78.0" />
+          <attvalue for="8" value="156.0" />
+          <attvalue for="9" value="0.0061" />
+          <attvalue for="10" value="0.062" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0051" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="2" />
+        </attvalues>
+      </node>
+      <node id="5310" label="Kabupaten Manggarai">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Manggarai" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Bali-Nusa Tenggara" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="26.0" />
+          <attvalue for="7" value="26.0" />
+          <attvalue for="8" value="52.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0762" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0022" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0" />
+        </attvalues>
+      </node>
+      <node id="5313" label="Kabupaten Lembata">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Lembata" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Bali-Nusa Tenggara" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="565.0" />
+          <attvalue for="7" value="591.0" />
+          <attvalue for="8" value="1156.0" />
+          <attvalue for="9" value="0.0035" />
+          <attvalue for="10" value="0.064" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0104" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="2" />
+        </attvalues>
+      </node>
+      <node id="5314" label="Kabupaten Rote Ndao">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Rote Ndao" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Bali-Nusa Tenggara" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="150.0" />
+          <attvalue for="7" value="150.0" />
+          <attvalue for="8" value="300.0" />
+          <attvalue for="9" value="0.0027" />
+          <attvalue for="10" value="0.0579" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0048" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="2" />
+        </attvalues>
+      </node>
+      <node id="5315" label="Kabupaten Manggarai Barat">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Manggarai Barat" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Bali-Nusa Tenggara" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="66.0" />
+          <attvalue for="7" value="66.0" />
+          <attvalue for="8" value="132.0" />
+          <attvalue for="9" value="0.0162" />
+          <attvalue for="10" value="0.0776" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0047" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="0" />
+        </attvalues>
+      </node>
+      <node id="5316" label="Kabupaten Nagekeo">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Nagekeo" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Bali-Nusa Tenggara" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="129.0" />
+          <attvalue for="7" value="129.0" />
+          <attvalue for="8" value="258.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0785" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0049" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0" />
+        </attvalues>
+      </node>
+      <node id="5318" label="Kabupaten Sumba Barat Daya">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Sumba Barat Daya" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Bali-Nusa Tenggara" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="59.0" />
+          <attvalue for="7" value="59.0" />
+          <attvalue for="8" value="118.0" />
+          <attvalue for="9" value="0.0108" />
+          <attvalue for="10" value="0.0683" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0045" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="2" />
+        </attvalues>
+      </node>
+      <node id="5320" label="Kabupaten Sabu Raijua">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Sabu Raijua" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Bali-Nusa Tenggara" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="104.0" />
+          <attvalue for="7" value="104.0" />
+          <attvalue for="8" value="208.0" />
+          <attvalue for="9" value="0.0018" />
+          <attvalue for="10" value="0.057" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0054" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="2" />
+        </attvalues>
+      </node>
+      <node id="5371" label="Kota Kupang">
+        <attvalues>
+          <attvalue for="0" value="Kota Kupang" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Bali-Nusa Tenggara" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="1241.0" />
+          <attvalue for="7" value="1241.0" />
+          <attvalue for="8" value="2482.0" />
+          <attvalue for="9" value="0.001" />
+          <attvalue for="10" value="0.0579" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0193" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="2" />
+        </attvalues>
+      </node>
+      <node id="6101" label="Kabupaten Sambas">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Sambas" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Kalimantan" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="134.0" />
+          <attvalue for="7" value="134.0" />
+          <attvalue for="8" value="268.0" />
+          <attvalue for="9" value="0.0002" />
+          <attvalue for="10" value="0.0338" />
+          <attvalue for="11" value="0.2236" />
+          <attvalue for="12" value="0.0024" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="4" />
+        </attvalues>
+      </node>
+      <node id="6104" label="Kabupaten Ketapang">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Ketapang" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Kalimantan" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="48.0" />
+          <attvalue for="7" value="48.0" />
+          <attvalue for="8" value="96.0" />
+          <attvalue for="9" value="0.0028" />
+          <attvalue for="10" value="0.0263" />
+          <attvalue for="11" value="0.0057" />
+          <attvalue for="12" value="0.0043" />
+          <attvalue for="13" value="10" />
+          <attvalue for="14" value="9" />
+          <attvalue for="15" value="10" />
+        </attvalues>
+      </node>
+      <node id="6111" label="Kabupaten Kayong Utara">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kayong Utara" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Kalimantan" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="420.0" />
+          <attvalue for="7" value="420.0" />
+          <attvalue for="8" value="840.0" />
+          <attvalue for="9" value="0.0039" />
+          <attvalue for="10" value="0.0312" />
+          <attvalue for="11" value="0.0198" />
+          <attvalue for="12" value="0.0118" />
+          <attvalue for="13" value="10" />
+          <attvalue for="14" value="9" />
+          <attvalue for="15" value="10" />
+        </attvalues>
+      </node>
+      <node id="6112" label="Kabupaten Kubu Raya">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kubu Raya" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Kalimantan" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="420.0" />
+          <attvalue for="7" value="420.0" />
+          <attvalue for="8" value="840.0" />
+          <attvalue for="9" value="0.0048" />
+          <attvalue for="10" value="0.0368" />
+          <attvalue for="11" value="0.0692" />
+          <attvalue for="12" value="0.011" />
+          <attvalue for="13" value="10" />
+          <attvalue for="14" value="9" />
+          <attvalue for="15" value="10" />
+        </attvalues>
+      </node>
+      <node id="6171" label="Kota Pontianak">
+        <attvalues>
+          <attvalue for="0" value="Kota Pontianak" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Kalimantan" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="5" />
+          <attvalue for="6" value="76.0" />
+          <attvalue for="7" value="76.0" />
+          <attvalue for="8" value="152.0" />
+          <attvalue for="9" value="0.0054" />
+          <attvalue for="10" value="0.0424" />
+          <attvalue for="11" value="0.2419" />
+          <attvalue for="12" value="0.0018" />
+          <attvalue for="13" value="2" />
+          <attvalue for="14" value="5" />
+          <attvalue for="15" value="4" />
+        </attvalues>
+      </node>
+      <node id="6207" label="Kabupaten Seruyan">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Seruyan" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Kalimantan" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="49.0" />
+          <attvalue for="7" value="49.0" />
+          <attvalue for="8" value="98.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0098" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0077" />
+          <attvalue for="13" value="14" />
+          <attvalue for="14" value="13" />
+          <attvalue for="15" value="14" />
+        </attvalues>
+      </node>
+      <node id="6302" label="Kabupaten Kotabaru">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kotabaru" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Kalimantan" />
+          <attvalue for="3" value="4" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="8" />
+          <attvalue for="6" value="32468.0" />
+          <attvalue for="7" value="32468.0" />
+          <attvalue for="8" value="64936.0" />
+          <attvalue for="9" value="0.0058" />
+          <attvalue for="10" value="0.0377" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0249" />
+          <attvalue for="13" value="7" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="1" />
+        </attvalues>
+      </node>
+      <node id="6310" label="Kabupaten Tanah Bumbu">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Tanah Bumbu" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Kalimantan" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="32340.0" />
+          <attvalue for="7" value="32340.0" />
+          <attvalue for="8" value="64680.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0276" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0222" />
+          <attvalue for="13" value="7" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="1" />
+        </attvalues>
+      </node>
+      <node id="6401" label="Kabupaten Paser">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Paser" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Kalimantan" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="80.0" />
+          <attvalue for="7" value="80.0" />
+          <attvalue for="8" value="160.0" />
+          <attvalue for="9" value="0.0046" />
+          <attvalue for="10" value="0.0377" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0036" />
+          <attvalue for="13" value="8" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="1" />
+        </attvalues>
+      </node>
+      <node id="6471" label="Kota Balikpapan">
+        <attvalues>
+          <attvalue for="0" value="Kota Balikpapan" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Kalimantan" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="68.0" />
+          <attvalue for="7" value="68.0" />
+          <attvalue for="8" value="136.0" />
+          <attvalue for="9" value="0.0046" />
+          <attvalue for="10" value="0.0355" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.005" />
+          <attvalue for="13" value="8" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="1" />
+        </attvalues>
+      </node>
+      <node id="6472" label="Kota Samarinda">
+        <attvalues>
+          <attvalue for="0" value="Kota Samarinda" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Kalimantan" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="28.0" />
+          <attvalue for="7" value="28.0" />
+          <attvalue for="8" value="56.0" />
+          <attvalue for="9" value="0.002" />
+          <attvalue for="10" value="0.0289" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0029" />
+          <attvalue for="13" value="8" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="1" />
+        </attvalues>
+      </node>
+      <node id="6474" label="Kota Bontang">
+        <attvalues>
+          <attvalue for="0" value="Kota Bontang" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Kalimantan" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="33.0" />
+          <attvalue for="7" value="33.0" />
+          <attvalue for="8" value="66.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0197" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0034" />
+          <attvalue for="13" value="7" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="1" />
+        </attvalues>
+      </node>
+      <node id="6503" label="Kabupaten Nunukan">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Nunukan" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Kalimantan" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="27.0" />
+          <attvalue for="7" value="27.0" />
+          <attvalue for="8" value="54.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0178" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.003" />
+          <attvalue for="13" value="8" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="1" />
+        </attvalues>
+      </node>
+      <node id="6571" label="Kota Tarakan">
+        <attvalues>
+          <attvalue for="0" value="Kota Tarakan" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Kalimantan" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="132.0" />
+          <attvalue for="7" value="132.0" />
+          <attvalue for="8" value="264.0" />
+          <attvalue for="9" value="0.0013" />
+          <attvalue for="10" value="0.0214" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.011" />
+          <attvalue for="13" value="8" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="1" />
+        </attvalues>
+      </node>
+      <node id="7103" label="Kabupaten Kepulauan Sangihe">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kepulauan Sangihe" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="201.0" />
+          <attvalue for="7" value="145.0" />
+          <attvalue for="8" value="346.0" />
+          <attvalue for="9" value="0.0066" />
+          <attvalue for="10" value="0.0612" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0077" />
+          <attvalue for="13" value="1" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="3" />
+        </attvalues>
+      </node>
+      <node id="7105" label="Kabupaten Minahasa Selatan">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Minahasa Selatan" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="53.0" />
+          <attvalue for="7" value="53.0" />
+          <attvalue for="8" value="106.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0541" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0035" />
+          <attvalue for="13" value="1" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="3" />
+        </attvalues>
+      </node>
+      <node id="7109" label="Kabupaten Kep. Siau Tagulandang Biaro">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kep. Siau Tagulandang Biaro" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="148.0" />
+          <attvalue for="7" value="232.0" />
+          <attvalue for="8" value="380.0" />
+          <attvalue for="9" value="0.013" />
+          <attvalue for="10" value="0.07" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0067" />
+          <attvalue for="13" value="1" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="3" />
+        </attvalues>
+      </node>
+      <node id="7171" label="Kota Manado">
+        <attvalues>
+          <attvalue for="0" value="Kota Manado" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="94.0" />
+          <attvalue for="7" value="94.0" />
+          <attvalue for="8" value="188.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0693" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0035" />
+          <attvalue for="13" value="1" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="3" />
+        </attvalues>
+      </node>
+      <node id="7172" label="Kota Bitung">
+        <attvalues>
+          <attvalue for="0" value="Kota Bitung" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="4" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="8" />
+          <attvalue for="6" value="326.0" />
+          <attvalue for="7" value="298.0" />
+          <attvalue for="8" value="624.0" />
+          <attvalue for="9" value="0.0432" />
+          <attvalue for="10" value="0.0813" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0088" />
+          <attvalue for="13" value="1" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="3" />
+        </attvalues>
+      </node>
+      <node id="7203" label="Kabupaten Donggala">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Donggala" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="56.0" />
+          <attvalue for="7" value="56.0" />
+          <attvalue for="8" value="112.0" />
+          <attvalue for="9" value="0.0038" />
+          <attvalue for="10" value="0.0311" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0055" />
+          <attvalue for="13" value="8" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="1" />
+        </attvalues>
+      </node>
+      <node id="7204" label="Kabupaten Toli-Toli">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Toli-Toli" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="133.0" />
+          <attvalue for="7" value="133.0" />
+          <attvalue for="8" value="266.0" />
+          <attvalue for="9" value="0.0024" />
+          <attvalue for="10" value="0.0259" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0109" />
+          <attvalue for="13" value="8" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="1" />
+        </attvalues>
+      </node>
+      <node id="7206" label="Kabupaten Morowali">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Morowali" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="30.0" />
+          <attvalue for="7" value="30.0" />
+          <attvalue for="8" value="60.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0098" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0017" />
+          <attvalue for="13" value="15" />
+          <attvalue for="14" value="14" />
+          <attvalue for="15" value="15" />
+        </attvalues>
+      </node>
+      <node id="7208" label="Kabupaten Parigi Moutong">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Parigi Moutong" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="141.0" />
+          <attvalue for="7" value="141.0" />
+          <attvalue for="8" value="282.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0677" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0061" />
+          <attvalue for="13" value="1" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="3" />
+        </attvalues>
+      </node>
+      <node id="7209" label="Kabupaten Tojo Una Una">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Tojo Una Una" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="306.0" />
+          <attvalue for="7" value="306.0" />
+          <attvalue for="8" value="612.0" />
+          <attvalue for="9" value="0.0131" />
+          <attvalue for="10" value="0.0791" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0127" />
+          <attvalue for="13" value="1" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="3" />
+        </attvalues>
+      </node>
+      <node id="7211" label="Kabupaten Banggai Laut">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Banggai Laut" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="5" />
+          <attvalue for="4" value="5" />
+          <attvalue for="5" value="10" />
+          <attvalue for="6" value="188.0" />
+          <attvalue for="7" value="188.0" />
+          <attvalue for="8" value="376.0" />
+          <attvalue for="9" value="0.1332" />
+          <attvalue for="10" value="0.1077" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0095" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="5" />
+        </attvalues>
+      </node>
+      <node id="7212" label="Kabupaten Morowali Utara">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Morowali Utara" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="30.0" />
+          <attvalue for="7" value="30.0" />
+          <attvalue for="8" value="60.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0876" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0024" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="5" />
+        </attvalues>
+      </node>
+      <node id="7301" label="Kabupaten Kepulauan Selayar">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kepulauan Selayar" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="6" />
+          <attvalue for="4" value="6" />
+          <attvalue for="5" value="12" />
+          <attvalue for="6" value="192.0" />
+          <attvalue for="7" value="192.0" />
+          <attvalue for="8" value="384.0" />
+          <attvalue for="9" value="0.101" />
+          <attvalue for="10" value="0.0909" />
+          <attvalue for="11" value="0.0001" />
+          <attvalue for="12" value="0.0094" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0" />
+        </attvalues>
+      </node>
+      <node id="7302" label="Kabupaten Bulukumba">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Bulukumba" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="26.0" />
+          <attvalue for="7" value="26.0" />
+          <attvalue for="8" value="52.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0708" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0015" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0" />
+        </attvalues>
+      </node>
+      <node id="7308" label="Kabupaten Bone">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Bone" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="2126.0" />
+          <attvalue for="7" value="2126.0" />
+          <attvalue for="8" value="4252.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0618" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0084" />
+          <attvalue for="13" value="19" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0" />
+        </attvalues>
+      </node>
+      <node id="7311" label="Kabupaten Barru">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Barru" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="20.0" />
+          <attvalue for="7" value="20.0" />
+          <attvalue for="8" value="40.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0098" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0038" />
+          <attvalue for="13" value="14" />
+          <attvalue for="14" value="13" />
+          <attvalue for="15" value="14" />
+        </attvalues>
+      </node>
+      <node id="7313" label="Kabupaten Wajo">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Wajo" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="1956.0" />
+          <attvalue for="7" value="1956.0" />
+          <attvalue for="8" value="3912.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0074" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0074" />
+          <attvalue for="13" value="20" />
+          <attvalue for="14" value="18" />
+          <attvalue for="15" value="19" />
+        </attvalues>
+      </node>
+      <node id="7371" label="Kota Makassar">
+        <attvalues>
+          <attvalue for="0" value="Kota Makassar" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="60.0" />
+          <attvalue for="7" value="60.0" />
+          <attvalue for="8" value="120.0" />
+          <attvalue for="9" value="0.068" />
+          <attvalue for="10" value="0.0951" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0043" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0" />
+        </attvalues>
+      </node>
+      <node id="7401" label="Kabupaten Kolaka">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kolaka" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="2152.0" />
+          <attvalue for="7" value="2152.0" />
+          <attvalue for="8" value="4304.0" />
+          <attvalue for="9" value="0.0066" />
+          <attvalue for="10" value="0.0712" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0087" />
+          <attvalue for="13" value="19" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0" />
+        </attvalues>
+      </node>
+      <node id="7403" label="Kabupaten Muna">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Muna" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="5" />
+          <attvalue for="6" value="79.0" />
+          <attvalue for="7" value="53.0" />
+          <attvalue for="8" value="132.0" />
+          <attvalue for="9" value="0.1007" />
+          <attvalue for="10" value="0.1039" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0043" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0" />
+        </attvalues>
+      </node>
+      <node id="7404" label="Kabupaten Buton">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Buton" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="416.0" />
+          <attvalue for="7" value="416.0" />
+          <attvalue for="8" value="832.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0503" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0077" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="2" />
+        </attvalues>
+      </node>
+      <node id="7406" label="Kabupaten Bombana">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Bombana" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="4" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="8" />
+          <attvalue for="6" value="351.0" />
+          <attvalue for="7" value="351.0" />
+          <attvalue for="8" value="702.0" />
+          <attvalue for="9" value="0.0193" />
+          <attvalue for="10" value="0.0834" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0068" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0" />
+        </attvalues>
+      </node>
+      <node id="7407" label="Kabupaten Wakatobi">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Wakatobi" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="444.0" />
+          <attvalue for="7" value="444.0" />
+          <attvalue for="8" value="888.0" />
+          <attvalue for="9" value="0.0066" />
+          <attvalue for="10" value="0.0563" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0082" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="1" />
+          <attvalue for="15" value="2" />
+        </attvalues>
+      </node>
+      <node id="7408" label="Kabupaten Kolaka Utara">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kolaka Utara" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="1956.0" />
+          <attvalue for="7" value="1956.0" />
+          <attvalue for="8" value="3912.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0074" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0074" />
+          <attvalue for="13" value="20" />
+          <attvalue for="14" value="18" />
+          <attvalue for="15" value="19" />
+        </attvalues>
+      </node>
+      <node id="7412" label="Kabupaten Konawe Kepulauan">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Konawe Kepulauan" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="464.0" />
+          <attvalue for="7" value="464.0" />
+          <attvalue for="8" value="928.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0098" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0098" />
+          <attvalue for="13" value="15" />
+          <attvalue for="14" value="14" />
+          <attvalue for="15" value="15" />
+        </attvalues>
+      </node>
+      <node id="7414" label="Kabupaten Buton Tengah">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Buton Tengah" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="504.0" />
+          <attvalue for="7" value="504.0" />
+          <attvalue for="8" value="1008.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0827" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0086" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0" />
+        </attvalues>
+      </node>
+      <node id="7415" label="Kabupaten Buton Selatan">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Buton Selatan" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="356.0" />
+          <attvalue for="7" value="382.0" />
+          <attvalue for="8" value="738.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0817" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0061" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0" />
+        </attvalues>
+      </node>
+      <node id="7471" label="Kota Kendari">
+        <attvalues>
+          <attvalue for="0" value="Kota Kendari" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="494.0" />
+          <attvalue for="7" value="494.0" />
+          <attvalue for="8" value="988.0" />
+          <attvalue for="9" value="0.0001" />
+          <attvalue for="10" value="0.0147" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0109" />
+          <attvalue for="13" value="15" />
+          <attvalue for="14" value="14" />
+          <attvalue for="15" value="15" />
+        </attvalues>
+      </node>
+      <node id="7472" label="Kota Bau Bau">
+        <attvalues>
+          <attvalue for="0" value="Kota Bau Bau" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="4" />
+          <attvalue for="4" value="5" />
+          <attvalue for="5" value="9" />
+          <attvalue for="6" value="934.0" />
+          <attvalue for="7" value="934.0" />
+          <attvalue for="8" value="1868.0" />
+          <attvalue for="9" value="0.0545" />
+          <attvalue for="10" value="0.0989" />
+          <attvalue for="11" value="0.0001" />
+          <attvalue for="12" value="0.0155" />
+          <attvalue for="13" value="0" />
+          <attvalue for="14" value="3" />
+          <attvalue for="15" value="0" />
+        </attvalues>
+      </node>
+      <node id="7502" label="Kabupaten Boalemo">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Boalemo" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="27.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="27.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0677" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0015" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="5" />
+        </attvalues>
+      </node>
+      <node id="7504" label="Kabupaten Pohuwato">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Pohuwato" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="36.0" />
+          <attvalue for="7" value="36.0" />
+          <attvalue for="8" value="72.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0677" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0024" />
+          <attvalue for="13" value="1" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="3" />
+        </attvalues>
+      </node>
+      <node id="7505" label="Kabupaten Gorontalo Utara">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Gorontalo Utara" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="67.0" />
+          <attvalue for="8" value="67.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0791" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0011" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="5" />
+        </attvalues>
+      </node>
+      <node id="7571" label="Kota Gorontalo">
+        <attvalues>
+          <attvalue for="0" value="Kota Gorontalo" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="195.0" />
+          <attvalue for="7" value="195.0" />
+          <attvalue for="8" value="390.0" />
+          <attvalue for="9" value="0.0631" />
+          <attvalue for="10" value="0.0938" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0078" />
+          <attvalue for="13" value="1" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="3" />
+        </attvalues>
+      </node>
+      <node id="7602" label="Kabupaten Mamuju">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Mamuju" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="73.0" />
+          <attvalue for="7" value="73.0" />
+          <attvalue for="8" value="146.0" />
+          <attvalue for="9" value="0.0024" />
+          <attvalue for="10" value="0.0303" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0034" />
+          <attvalue for="13" value="7" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="1" />
+        </attvalues>
+      </node>
+      <node id="7604" label="Kabupaten Polewali Mandar">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Polewali Mandar" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="48.0" />
+          <attvalue for="7" value="48.0" />
+          <attvalue for="8" value="96.0" />
+          <attvalue for="9" value="0.0007" />
+          <attvalue for="10" value="0.0282" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0021" />
+          <attvalue for="13" value="7" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="1" />
+        </attvalues>
+      </node>
+      <node id="7605" label="Kabupaten Majene">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Majene" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="48.0" />
+          <attvalue for="7" value="48.0" />
+          <attvalue for="8" value="96.0" />
+          <attvalue for="9" value="0.0007" />
+          <attvalue for="10" value="0.0282" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0011" />
+          <attvalue for="13" value="7" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="1" />
+        </attvalues>
+      </node>
+      <node id="7606" label="Kabupaten Mamuju Tengah">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Mamuju Tengah" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Sulawesi" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="66.0" />
+          <attvalue for="7" value="66.0" />
+          <attvalue for="8" value="132.0" />
+          <attvalue for="9" value="0.0013" />
+          <attvalue for="10" value="0.0244" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0053" />
+          <attvalue for="13" value="7" />
+          <attvalue for="14" value="2" />
+          <attvalue for="15" value="1" />
+        </attvalues>
+      </node>
+      <node id="8101" label="Kabupaten Maluku Tengah">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Maluku Tengah" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="9297.0" />
+          <attvalue for="7" value="9297.0" />
+          <attvalue for="8" value="18594.0" />
+          <attvalue for="9" value="0.0191" />
+          <attvalue for="10" value="0.0698" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0211" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="0" />
+          <attvalue for="15" value="6" />
+        </attvalues>
+      </node>
+      <node id="8102" label="Kabupaten Maluku Tenggara">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Maluku Tenggara" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="30.0" />
+          <attvalue for="7" value="30.0" />
+          <attvalue for="8" value="60.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0488" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0028" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="0" />
+          <attvalue for="15" value="6" />
+        </attvalues>
+      </node>
+      <node id="8103" label="Kabupaten Kepulauan Tanimbar">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kepulauan Tanimbar" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="49.0" />
+          <attvalue for="7" value="49.0" />
+          <attvalue for="8" value="98.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0074" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0074" />
+          <attvalue for="13" value="21" />
+          <attvalue for="14" value="19" />
+          <attvalue for="15" value="20" />
+        </attvalues>
+      </node>
+      <node id="8104" label="Kabupaten Buru">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Buru" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="869.0" />
+          <attvalue for="7" value="838.0" />
+          <attvalue for="8" value="1707.0" />
+          <attvalue for="9" value="0.0724" />
+          <attvalue for="10" value="0.0895" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0074" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="0" />
+          <attvalue for="15" value="6" />
+        </attvalues>
+      </node>
+      <node id="8105" label="Kabupaten Seram Bagian Timur">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Seram Bagian Timur" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="41.0" />
+          <attvalue for="7" value="13.0" />
+          <attvalue for="8" value="54.0" />
+          <attvalue for="9" value="0.0363" />
+          <attvalue for="10" value="0.0707" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0055" />
+          <attvalue for="13" value="9" />
+          <attvalue for="14" value="0" />
+          <attvalue for="15" value="9" />
+        </attvalues>
+      </node>
+      <node id="8106" label="Kabupaten Seram Bagian Barat">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Seram Bagian Barat" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="8731.0" />
+          <attvalue for="7" value="8731.0" />
+          <attvalue for="8" value="17462.0" />
+          <attvalue for="9" value="0.0106" />
+          <attvalue for="10" value="0.0787" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.018" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="0" />
+          <attvalue for="15" value="6" />
+        </attvalues>
+      </node>
+      <node id="8107" label="Kabupaten Kepulauan Aru">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kepulauan Aru" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="44.0" />
+          <attvalue for="7" value="44.0" />
+          <attvalue for="8" value="88.0" />
+          <attvalue for="9" value="0.0251" />
+          <attvalue for="10" value="0.0562" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.006" />
+          <attvalue for="13" value="9" />
+          <attvalue for="14" value="0" />
+          <attvalue for="15" value="9" />
+        </attvalues>
+      </node>
+      <node id="8108" label="Kabupaten Maluku Barat Daya">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Maluku Barat Daya" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="49.0" />
+          <attvalue for="7" value="49.0" />
+          <attvalue for="8" value="98.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0074" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0074" />
+          <attvalue for="13" value="21" />
+          <attvalue for="14" value="19" />
+          <attvalue for="15" value="20" />
+        </attvalues>
+      </node>
+      <node id="8109" label="Kabupaten Buru Selatan">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Buru Selatan" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="1.0" />
+          <attvalue for="8" value="2.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0687" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0011" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="0" />
+          <attvalue for="15" value="6" />
+        </attvalues>
+      </node>
+      <node id="8171" label="Kota Ambon">
+        <attvalues>
+          <attvalue for="0" value="Kota Ambon" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="5" />
+          <attvalue for="4" value="5" />
+          <attvalue for="5" value="10" />
+          <attvalue for="6" value="1339.0" />
+          <attvalue for="7" value="1339.0" />
+          <attvalue for="8" value="2678.0" />
+          <attvalue for="9" value="0.058" />
+          <attvalue for="10" value="0.0804" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0095" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="0" />
+          <attvalue for="15" value="6" />
+        </attvalues>
+      </node>
+      <node id="8172" label="Kota Tual">
+        <attvalues>
+          <attvalue for="0" value="Kota Tual" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="34.0" />
+          <attvalue for="7" value="62.0" />
+          <attvalue for="8" value="96.0" />
+          <attvalue for="9" value="0.0308" />
+          <attvalue for="10" value="0.0628" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.008" />
+          <attvalue for="13" value="9" />
+          <attvalue for="14" value="0" />
+          <attvalue for="15" value="9" />
+        </attvalues>
+      </node>
+      <node id="8201" label="Kabupaten Halmahera Barat">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Halmahera Barat" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="1920.0" />
+          <attvalue for="7" value="1920.0" />
+          <attvalue for="8" value="3840.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0624" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.006" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="5" />
+        </attvalues>
+      </node>
+      <node id="8203" label="Kabupaten Halmahera Utara">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Halmahera Utara" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="1170.0" />
+          <attvalue for="7" value="1170.0" />
+          <attvalue for="8" value="2340.0" />
+          <attvalue for="9" value="0.0131" />
+          <attvalue for="10" value="0.07" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0166" />
+          <attvalue for="13" value="1" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="3" />
+        </attvalues>
+      </node>
+      <node id="8204" label="Kabupaten Halmahera Selatan">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Halmahera Selatan" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="176.0" />
+          <attvalue for="7" value="200.0" />
+          <attvalue for="8" value="376.0" />
+          <attvalue for="9" value="0.0191" />
+          <attvalue for="10" value="0.0839" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0026" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="5" />
+        </attvalues>
+      </node>
+      <node id="8205" label="Kabupaten Kepulauan Sula">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kepulauan Sula" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="4" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="8" />
+          <attvalue for="6" value="219.0" />
+          <attvalue for="7" value="250.0" />
+          <attvalue for="8" value="469.0" />
+          <attvalue for="9" value="0.0945" />
+          <attvalue for="10" value="0.0999" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0067" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="5" />
+        </attvalues>
+      </node>
+      <node id="8206" label="Kabupaten Halmahera Timur">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Halmahera Timur" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="258.0" />
+          <attvalue for="7" value="258.0" />
+          <attvalue for="8" value="516.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0609" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0042" />
+          <attvalue for="13" value="1" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="3" />
+        </attvalues>
+      </node>
+      <node id="8207" label="Kabupaten Pulau Morotai">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Pulau Morotai" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="804.0" />
+          <attvalue for="7" value="804.0" />
+          <attvalue for="8" value="1608.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0609" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0108" />
+          <attvalue for="13" value="1" />
+          <attvalue for="14" value="4" />
+          <attvalue for="15" value="3" />
+        </attvalues>
+      </node>
+      <node id="8208" label="Kabupaten Pulau Taliabu">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Pulau Taliabu" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="5" />
+          <attvalue for="6" value="234.0" />
+          <attvalue for="7" value="170.0" />
+          <attvalue for="8" value="404.0" />
+          <attvalue for="9" value="0.0033" />
+          <attvalue for="10" value="0.0944" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0077" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="5" />
+        </attvalues>
+      </node>
+      <node id="8271" label="Kota Ternate">
+        <attvalues>
+          <attvalue for="0" value="Kota Ternate" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="4962.0" />
+          <attvalue for="7" value="4962.0" />
+          <attvalue for="8" value="9924.0" />
+          <attvalue for="9" value="0.0131" />
+          <attvalue for="10" value="0.0719" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0149" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="5" />
+        </attvalues>
+      </node>
+      <node id="8272" label="Kota Tidore Kepulauan">
+        <attvalues>
+          <attvalue for="0" value="Kota Tidore Kepulauan" />
+          <attvalue for="1" value="City" />
+          <attvalue for="2" value="Maluku" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="2916.0" />
+          <attvalue for="7" value="2916.0" />
+          <attvalue for="8" value="5832.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0624" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0085" />
+          <attvalue for="13" value="3" />
+          <attvalue for="14" value="6" />
+          <attvalue for="15" value="5" />
+        </attvalues>
+      </node>
+      <node id="9105" label="Kabupaten Kepulauan Yapen">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kepulauan Yapen" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Papua" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="88.0" />
+          <attvalue for="7" value="88.0" />
+          <attvalue for="8" value="176.0" />
+          <attvalue for="9" value="0.0002" />
+          <attvalue for="10" value="0.0277" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0049" />
+          <attvalue for="13" value="5" />
+          <attvalue for="14" value="7" />
+          <attvalue for="15" value="7" />
+        </attvalues>
+      </node>
+      <node id="9106" label="Kabupaten Biak Numfor">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Biak Numfor" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Papua" />
+          <attvalue for="3" value="5" />
+          <attvalue for="4" value="5" />
+          <attvalue for="5" value="10" />
+          <attvalue for="6" value="422.0" />
+          <attvalue for="7" value="398.0" />
+          <attvalue for="8" value="820.0" />
+          <attvalue for="9" value="0.0016" />
+          <attvalue for="10" value="0.04" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0176" />
+          <attvalue for="13" value="5" />
+          <attvalue for="14" value="7" />
+          <attvalue for="15" value="7" />
+        </attvalues>
+      </node>
+      <node id="9115" label="Kabupaten Waropen">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Waropen" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Papua" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="88.0" />
+          <attvalue for="7" value="88.0" />
+          <attvalue for="8" value="176.0" />
+          <attvalue for="9" value="0.0001" />
+          <attvalue for="10" value="0.024" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0051" />
+          <attvalue for="13" value="5" />
+          <attvalue for="14" value="7" />
+          <attvalue for="15" value="7" />
+        </attvalues>
+      </node>
+      <node id="9119" label="Kabupaten Supiori">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Supiori" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Papua" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="30.0" />
+          <attvalue for="7" value="58.0" />
+          <attvalue for="8" value="88.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.024" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0022" />
+          <attvalue for="13" value="5" />
+          <attvalue for="14" value="7" />
+          <attvalue for="15" value="7" />
+        </attvalues>
+      </node>
+      <node id="9120" label="Kabupaten Mamberamo Raya">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Mamberamo Raya" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Papua" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="40.0" />
+          <attvalue for="7" value="40.0" />
+          <attvalue for="8" value="80.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.024" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0026" />
+          <attvalue for="13" value="5" />
+          <attvalue for="14" value="7" />
+          <attvalue for="15" value="7" />
+        </attvalues>
+      </node>
+      <node id="9202" label="Kabupaten Manokwari">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Manokwari" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Papua" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="335.0" />
+          <attvalue for="7" value="331.0" />
+          <attvalue for="8" value="666.0" />
+          <attvalue for="9" value="0.0002" />
+          <attvalue for="10" value="0.0277" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0138" />
+          <attvalue for="13" value="5" />
+          <attvalue for="14" value="7" />
+          <attvalue for="15" value="7" />
+        </attvalues>
+      </node>
+      <node id="9203" label="Kabupaten Fak Fak">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Fak Fak" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Papua" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="94.0" />
+          <attvalue for="7" value="94.0" />
+          <attvalue for="8" value="188.0" />
+          <attvalue for="9" value="0.013" />
+          <attvalue for="10" value="0.0613" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0042" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="0" />
+          <attvalue for="15" value="6" />
+        </attvalues>
+      </node>
+      <node id="9207" label="Kabupaten Teluk Wondama">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Teluk Wondama" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Papua" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="142.0" />
+          <attvalue for="7" value="142.0" />
+          <attvalue for="8" value="284.0" />
+          <attvalue for="9" value="0.0001" />
+          <attvalue for="10" value="0.024" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0065" />
+          <attvalue for="13" value="5" />
+          <attvalue for="14" value="7" />
+          <attvalue for="15" value="7" />
+        </attvalues>
+      </node>
+      <node id="9208" label="Kabupaten Kaimana">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kaimana" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Papua" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="84.0" />
+          <attvalue for="7" value="84.0" />
+          <attvalue for="8" value="168.0" />
+          <attvalue for="9" value="0.0066" />
+          <attvalue for="10" value="0.0544" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0056" />
+          <attvalue for="13" value="4" />
+          <attvalue for="14" value="0" />
+          <attvalue for="15" value="6" />
+        </attvalues>
+      </node>
+      <node id="9301" label="Kabupaten Merauke">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Merauke" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Papua" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="52.0" />
+          <attvalue for="7" value="52.0" />
+          <attvalue for="8" value="104.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0387" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0059" />
+          <attvalue for="13" value="9" />
+          <attvalue for="14" value="0" />
+          <attvalue for="15" value="9" />
+        </attvalues>
+      </node>
+      <node id="9303" label="Kabupaten Mappi">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Mappi" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Papua" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="98.0" />
+          <attvalue for="7" value="98.0" />
+          <attvalue for="8" value="196.0" />
+          <attvalue for="9" value="0.0066" />
+          <attvalue for="10" value="0.0421" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0107" />
+          <attvalue for="13" value="9" />
+          <attvalue for="14" value="0" />
+          <attvalue for="15" value="9" />
+        </attvalues>
+      </node>
+      <node id="9304" label="Kabupaten Asmat">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Asmat" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Papua" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="68.0" />
+          <attvalue for="7" value="68.0" />
+          <attvalue for="8" value="136.0" />
+          <attvalue for="9" value="0.013" />
+          <attvalue for="10" value="0.0461" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0079" />
+          <attvalue for="13" value="9" />
+          <attvalue for="14" value="0" />
+          <attvalue for="15" value="9" />
+        </attvalues>
+      </node>
+      <node id="9401" label="Kabupaten Nabire">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Nabire" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Papua" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="135.0" />
+          <attvalue for="7" value="135.0" />
+          <attvalue for="8" value="270.0" />
+          <attvalue for="9" value="0.0006" />
+          <attvalue for="10" value="0.0328" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0068" />
+          <attvalue for="13" value="5" />
+          <attvalue for="14" value="7" />
+          <attvalue for="15" value="7" />
+        </attvalues>
+      </node>
+      <node id="9404" label="Kabupaten Mimika">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Mimika" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Papua" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="44.0" />
+          <attvalue for="7" value="44.0" />
+          <attvalue for="8" value="88.0" />
+          <attvalue for="9" value="0.0191" />
+          <attvalue for="10" value="0.0508" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0058" />
+          <attvalue for="13" value="9" />
+          <attvalue for="14" value="0" />
+          <attvalue for="15" value="9" />
+        </attvalues>
+      </node>
+      <node id="9602" label="Kabupaten Sorong Selatan">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Sorong Selatan" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Papua" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="30.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="30.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0074" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0021" />
+          <attvalue for="13" value="22" />
+          <attvalue for="14" value="20" />
+          <attvalue for="15" value="21" />
+        </attvalues>
+      </node>
+      <node id="9603" label="Kabupaten Raja Ampat">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Raja Ampat" />
+          <attvalue for="1" value="Regency" />
+          <attvalue for="2" value="Papua" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="30.0" />
+          <attvalue for="8" value="30.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0074" />
+          <attvalue for="11" value="0.0" />
+          <attvalue for="12" value="0.0011" />
+          <attvalue for="13" value="22" />
+          <attvalue for="14" value="20" />
+          <attvalue for="15" value="21" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="1105" target="1109" id="0" weight="45.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="1109" target="1105" id="1" weight="45.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="1109" target="1114" id="2" weight="35.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="1109" target="1278" id="3" weight="35.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="1110" target="1278" id="4" weight="162.0">
+        <attvalues>
+          <attvalue for="16" value="1208.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1114" target="1109" id="5" weight="35.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="1201" target="1214" id="6" weight="340.0">
+        <attvalues>
+          <attvalue for="16" value="4881.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1201" target="1278" id="7" weight="1224.0">
+        <attvalues>
+          <attvalue for="16" value="50649.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1202" target="1216" id="8" weight="300.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1202" target="1217" id="9" weight="268.0">
+        <attvalues>
+          <attvalue for="16" value="298.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1206" target="1211" id="10" weight="300.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1211" target="1206" id="11" weight="300.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1212" target="1217" id="12" weight="5790.0">
+        <attvalues>
+          <attvalue for="16" value="598151.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1214" target="1201" id="13" weight="340.0">
+        <attvalues>
+          <attvalue for="16" value="4881.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1216" target="1202" id="14" weight="300.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1217" target="1202" id="15" weight="268.0">
+        <attvalues>
+          <attvalue for="16" value="298.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1217" target="1212" id="16" weight="5790.0">
+        <attvalues>
+          <attvalue for="16" value="598151.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1278" target="1110" id="17" weight="197.0">
+        <attvalues>
+          <attvalue for="16" value="1208.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1278" target="1201" id="18" weight="1224.0">
+        <attvalues>
+          <attvalue for="16" value="50649.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1403" target="1410" id="19" weight="17.0">
+        <attvalues>
+          <attvalue for="16" value="101.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1403" target="1472" id="20" weight="8329.0">
+        <attvalues>
+          <attvalue for="16" value="936120.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1408" target="2102" id="21" weight="124.0">
+        <attvalues>
+          <attvalue for="16" value="19501.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1410" target="1403" id="22" weight="17.0">
+        <attvalues>
+          <attvalue for="16" value="101.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1410" target="1472" id="23" weight="84.0">
+        <attvalues>
+          <attvalue for="16" value="133.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1472" target="1403" id="24" weight="8329.0">
+        <attvalues>
+          <attvalue for="16" value="936120.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1472" target="1410" id="25" weight="84.0">
+        <attvalues>
+          <attvalue for="16" value="133.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1506" target="2104" id="26" weight="1.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1801" target="3672" id="27" weight="74752.0">
+        <attvalues>
+          <attvalue for="16" value="4550449.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="1903" target="1906" id="28" weight="24.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="1906" target="1903" id="29" weight="24.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="1906" target="6104" id="30" weight="24.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="2101" target="2105" id="31" weight="36.0">
+        <attvalues>
+          <attvalue for="16" value="322.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="2101" target="2171" id="32" weight="8188.0">
+        <attvalues>
+          <attvalue for="16" value="1128058.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="2101" target="6101" id="33" weight="76.0">
+        <attvalues>
+          <attvalue for="16" value="59.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="2101" target="2103" id="34" weight="28.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="2101" target="6171" id="35" weight="52.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="2102" target="1408" id="36" weight="124.0">
+        <attvalues>
+          <attvalue for="16" value="19501.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="2102" target="2172" id="37" weight="128.0">
+        <attvalues>
+          <attvalue for="16" value="784.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="2102" target="2104" id="38" weight="28.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="2103" target="2105" id="39" weight="92.0">
+        <attvalues>
+          <attvalue for="16" value="193.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="2103" target="6101" id="40" weight="58.0">
+        <attvalues>
+          <attvalue for="16" value="38.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="2104" target="1506" id="41" weight="1.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="2104" target="2171" id="42" weight="1.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="2104" target="2172" id="43" weight="155.0">
+        <attvalues>
+          <attvalue for="16" value="780.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="2105" target="2101" id="44" weight="64.0">
+        <attvalues>
+          <attvalue for="16" value="322.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="2105" target="2103" id="45" weight="32.0">
+        <attvalues>
+          <attvalue for="16" value="193.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="2105" target="2172" id="46" weight="32.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="2171" target="2101" id="47" weight="8160.0">
+        <attvalues>
+          <attvalue for="16" value="1128058.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="2171" target="2104" id="48" weight="1.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="2171" target="2172" id="49" weight="28.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="2172" target="2102" id="50" weight="156.0">
+        <attvalues>
+          <attvalue for="16" value="784.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="2172" target="2104" id="51" weight="127.0">
+        <attvalues>
+          <attvalue for="16" value="780.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="2172" target="2101" id="52" weight="60.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="3510" target="3529" id="53" weight="48.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="3512" target="3529" id="54" weight="153.0">
+        <attvalues>
+          <attvalue for="16" value="1095.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="3524" target="6207" id="55" weight="49.0">
+        <attvalues>
+          <attvalue for="16" value="834.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="3524" target="7311" id="56" weight="20.0">
+        <attvalues>
+          <attvalue for="16" value="212.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="3526" target="3578" id="57" weight="868.0">
+        <attvalues>
+          <attvalue for="16" value="323875.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="3529" target="3512" id="58" weight="153.0">
+        <attvalues>
+          <attvalue for="16" value="1095.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="3529" target="3510" id="59" weight="48.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="3578" target="3526" id="60" weight="868.0">
+        <attvalues>
+          <attvalue for="16" value="323875.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="3672" target="1801" id="61" weight="74752.0">
+        <attvalues>
+          <attvalue for="16" value="4550449.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5301" target="5304" id="62" weight="1.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5301" target="5314" id="63" weight="46.0">
+        <attvalues>
+          <attvalue for="16" value="5947.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5301" target="5371" id="64" weight="1045.0">
+        <attvalues>
+          <attvalue for="16" value="128621.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5301" target="5303" id="65" weight="24.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5301" target="5306" id="66" weight="37.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5303" target="5301" id="67" weight="24.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5304" target="5301" id="68" weight="1.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5305" target="5306" id="69" weight="72.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5305" target="5313" id="70" weight="28.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5305" target="7407" id="71" weight="28.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5306" target="5305" id="72" weight="72.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5306" target="5307" id="73" weight="131.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5306" target="5313" id="74" weight="393.0">
+        <attvalues>
+          <attvalue for="16" value="3503.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5306" target="5301" id="75" weight="37.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5307" target="5306" id="76" weight="131.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5307" target="5316" id="77" weight="98.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5307" target="7301" id="78" weight="36.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5308" target="5320" id="79" weight="52.0">
+        <attvalues>
+          <attvalue for="16" value="18.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5308" target="5318" id="80" weight="26.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5310" target="7301" id="81" weight="26.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5313" target="5306" id="82" weight="419.0">
+        <attvalues>
+          <attvalue for="16" value="3503.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5313" target="5371" id="83" weight="144.0">
+        <attvalues>
+          <attvalue for="16" value="12286.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5313" target="5305" id="84" weight="28.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5314" target="5301" id="85" weight="46.0">
+        <attvalues>
+          <attvalue for="16" value="5947.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5314" target="5320" id="86" weight="52.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5314" target="5371" id="87" weight="52.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5315" target="5318" id="88" weight="33.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5315" target="7301" id="89" weight="33.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5316" target="5307" id="90" weight="98.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5316" target="7301" id="91" weight="31.0">
+        <attvalues>
+          <attvalue for="16" value="153.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5318" target="5308" id="92" weight="26.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5318" target="5315" id="93" weight="33.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5320" target="5308" id="94" weight="52.0">
+        <attvalues>
+          <attvalue for="16" value="18.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5320" target="5314" id="95" weight="52.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="5371" target="5301" id="96" weight="1045.0">
+        <attvalues>
+          <attvalue for="16" value="128621.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5371" target="5313" id="97" weight="144.0">
+        <attvalues>
+          <attvalue for="16" value="12286.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="5371" target="5314" id="98" weight="52.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6101" target="2101" id="99" weight="72.0">
+        <attvalues>
+          <attvalue for="16" value="59.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="6101" target="2103" id="100" weight="62.0">
+        <attvalues>
+          <attvalue for="16" value="38.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="6104" target="1906" id="101" weight="24.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6104" target="6111" id="102" weight="24.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6111" target="6112" id="103" weight="396.0">
+        <attvalues>
+          <attvalue for="16" value="78784.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="6111" target="6104" id="104" weight="24.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6112" target="6111" id="105" weight="396.0">
+        <attvalues>
+          <attvalue for="16" value="78784.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="6112" target="6171" id="106" weight="24.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6171" target="2101" id="107" weight="24.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6171" target="2103" id="108" weight="28.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6171" target="6112" id="109" weight="24.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6207" target="3524" id="110" weight="49.0">
+        <attvalues>
+          <attvalue for="16" value="834.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="6302" target="6310" id="111" weight="32340.0">
+        <attvalues>
+          <attvalue for="16" value="2050147.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="6302" target="6401" id="112" weight="40.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6302" target="7602" id="113" weight="40.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6302" target="7605" id="114" weight="48.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6310" target="6302" id="115" weight="32340.0">
+        <attvalues>
+          <attvalue for="16" value="2050147.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="6401" target="6302" id="116" weight="40.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6401" target="6471" id="117" weight="40.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6471" target="6401" id="118" weight="40.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6471" target="6472" id="119" weight="28.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6472" target="7203" id="120" weight="28.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6474" target="7606" id="121" weight="33.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6503" target="6571" id="122" weight="27.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="6571" target="7204" id="123" weight="105.0">
+        <attvalues>
+          <attvalue for="16" value="45.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="6571" target="6503" id="124" weight="27.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7103" target="7105" id="125" weight="53.0">
+        <attvalues>
+          <attvalue for="16" value="554.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7103" target="7109" id="126" weight="92.0">
+        <attvalues>
+          <attvalue for="16" value="2.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7105" target="7103" id="127" weight="53.0">
+        <attvalues>
+          <attvalue for="16" value="554.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7109" target="7103" id="128" weight="148.0">
+        <attvalues>
+          <attvalue for="16" value="2.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7109" target="7172" id="129" weight="84.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7172" id="130" weight="94.0">
+        <attvalues>
+          <attvalue for="16" value="9487.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7172" target="7171" id="131" weight="94.0">
+        <attvalues>
+          <attvalue for="16" value="9487.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7172" target="8203" id="132" weight="108.0">
+        <attvalues>
+          <attvalue for="16" value="3364.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7172" target="7109" id="133" weight="56.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7172" target="7571" id="134" weight="40.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7203" target="6471" id="135" weight="28.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7203" target="7204" id="136" weight="28.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7204" target="6571" id="137" weight="105.0">
+        <attvalues>
+          <attvalue for="16" value="45.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7204" target="7203" id="138" weight="28.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7206" target="7471" id="139" weight="30.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7208" target="7209" id="140" weight="141.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7209" target="7208" id="141" weight="141.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7209" target="7504" id="142" weight="36.0">
+        <attvalues>
+          <attvalue for="16" value="1.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7209" target="7571" id="143" weight="129.0">
+        <attvalues>
+          <attvalue for="16" value="39.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7211" target="7212" id="144" weight="30.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7211" target="7403" id="145" weight="26.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7211" target="7571" id="146" weight="26.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7211" target="8205" id="147" weight="26.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7211" target="8208" id="148" weight="80.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7212" target="7211" id="149" weight="30.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7301" target="5316" id="150" weight="31.0">
+        <attvalues>
+          <attvalue for="16" value="153.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7301" target="5307" id="151" weight="36.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7301" target="5310" id="152" weight="26.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7301" target="5315" id="153" weight="33.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7301" target="7371" id="154" weight="33.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7301" target="7472" id="155" weight="33.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7302" target="7406" id="156" weight="26.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7308" target="7401" id="157" weight="2126.0">
+        <attvalues>
+          <attvalue for="16" value="78804.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7311" target="3524" id="158" weight="20.0">
+        <attvalues>
+          <attvalue for="16" value="212.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7313" target="7408" id="159" weight="1956.0">
+        <attvalues>
+          <attvalue for="16" value="135454.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="7301" id="160" weight="33.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="7403" id="161" weight="27.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7401" target="7308" id="162" weight="2126.0">
+        <attvalues>
+          <attvalue for="16" value="78804.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7401" target="7406" id="163" weight="26.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7403" target="7211" id="164" weight="26.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7403" target="7371" id="165" weight="27.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7404" target="7407" id="166" weight="416.0">
+        <attvalues>
+          <attvalue for="16" value="2293.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7406" target="7414" id="167" weight="142.0">
+        <attvalues>
+          <attvalue for="16" value="289.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7406" target="7472" id="168" weight="157.0">
+        <attvalues>
+          <attvalue for="16" value="362.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7406" target="7302" id="169" weight="26.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7406" target="7401" id="170" weight="26.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7407" target="7404" id="171" weight="416.0">
+        <attvalues>
+          <attvalue for="16" value="2293.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7407" target="5305" id="172" weight="28.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7408" target="7313" id="173" weight="1956.0">
+        <attvalues>
+          <attvalue for="16" value="135454.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7412" target="7471" id="174" weight="464.0">
+        <attvalues>
+          <attvalue for="16" value="2139.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7414" target="7406" id="175" weight="142.0">
+        <attvalues>
+          <attvalue for="16" value="289.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7414" target="7472" id="176" weight="362.0">
+        <attvalues>
+          <attvalue for="16" value="994.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7415" target="7472" id="177" weight="382.0">
+        <attvalues>
+          <attvalue for="16" value="800.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7471" target="7412" id="178" weight="464.0">
+        <attvalues>
+          <attvalue for="16" value="2139.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7471" target="7206" id="179" weight="30.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7472" target="7406" id="180" weight="157.0">
+        <attvalues>
+          <attvalue for="16" value="362.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7472" target="7414" id="181" weight="362.0">
+        <attvalues>
+          <attvalue for="16" value="994.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7472" target="7415" id="182" weight="356.0">
+        <attvalues>
+          <attvalue for="16" value="800.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7472" target="7301" id="183" weight="33.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7472" target="7403" id="184" weight="26.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7504" target="7209" id="185" weight="36.0">
+        <attvalues>
+          <attvalue for="16" value="1.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7505" target="7502" id="186" weight="27.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7505" target="8208" id="187" weight="40.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7571" target="7209" id="188" weight="129.0">
+        <attvalues>
+          <attvalue for="16" value="39.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="7571" target="7172" id="189" weight="40.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7571" target="7211" id="190" weight="26.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7602" target="6302" id="191" weight="40.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7602" target="7606" id="192" weight="33.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7604" target="6302" id="193" weight="48.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7605" target="7604" id="194" weight="48.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7606" target="6474" id="195" weight="33.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="7606" target="7602" id="196" weight="33.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="8101" target="8106" id="197" weight="8729.0">
+        <attvalues>
+          <attvalue for="16" value="1166869.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8101" target="8171" id="198" weight="528.0">
+        <attvalues>
+          <attvalue for="16" value="29645.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8101" target="9203" id="199" weight="40.0">
+        <attvalues>
+          <attvalue for="16" value="6.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8102" target="9208" id="200" weight="30.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="8103" target="8108" id="201" weight="49.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="8104" target="8106" id="202" weight="1.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8104" target="8171" id="203" weight="808.0">
+        <attvalues>
+          <attvalue for="16" value="130390.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8104" target="8205" id="204" weight="29.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8105" target="8171" id="205" weight="1.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8105" target="8172" id="206" weight="12.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8106" target="8101" id="207" weight="8729.0">
+        <attvalues>
+          <attvalue for="16" value="1166869.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8106" target="8104" id="208" weight="1.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8106" target="8171" id="209" weight="1.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8107" target="8172" id="210" weight="22.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="8107" target="9404" id="211" weight="22.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="8108" target="8103" id="212" weight="49.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="8109" target="8171" id="213" weight="1.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8171" target="8101" id="214" weight="528.0">
+        <attvalues>
+          <attvalue for="16" value="29645.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8171" target="8104" id="215" weight="808.0">
+        <attvalues>
+          <attvalue for="16" value="130390.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8171" target="8105" id="216" weight="1.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8171" target="8106" id="217" weight="1.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8171" target="8109" id="218" weight="1.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8172" target="8105" id="219" weight="40.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8172" target="8107" id="220" weight="22.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="8201" target="8271" id="221" weight="1920.0">
+        <attvalues>
+          <attvalue for="16" value="65429.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8203" target="7172" id="222" weight="108.0">
+        <attvalues>
+          <attvalue for="16" value="3364.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8203" target="8206" id="223" weight="258.0">
+        <attvalues>
+          <attvalue for="16" value="1041.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8203" target="8207" id="224" weight="804.0">
+        <attvalues>
+          <attvalue for="16" value="31204.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8204" target="8271" id="225" weight="126.0">
+        <attvalues>
+          <attvalue for="16" value="815.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8204" target="8205" id="226" weight="74.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="8205" target="8104" id="227" weight="60.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8205" target="8208" id="228" weight="114.0">
+        <attvalues>
+          <attvalue for="16" value="26.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8205" target="7211" id="229" weight="26.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="8205" target="8204" id="230" weight="50.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="8206" target="8203" id="231" weight="258.0">
+        <attvalues>
+          <attvalue for="16" value="1041.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8207" target="8203" id="232" weight="804.0">
+        <attvalues>
+          <attvalue for="16" value="31204.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8208" target="8205" id="233" weight="90.0">
+        <attvalues>
+          <attvalue for="16" value="26.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8208" target="7211" id="234" weight="80.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="8271" target="8201" id="235" weight="1920.0">
+        <attvalues>
+          <attvalue for="16" value="65429.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8271" target="8204" id="236" weight="126.0">
+        <attvalues>
+          <attvalue for="16" value="815.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8271" target="8272" id="237" weight="2916.0">
+        <attvalues>
+          <attvalue for="16" value="287149.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="8272" target="8271" id="238" weight="2916.0">
+        <attvalues>
+          <attvalue for="16" value="287149.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9105" target="9106" id="239" weight="44.0">
+        <attvalues>
+          <attvalue for="16" value="40.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9105" target="9115" id="240" weight="44.0">
+        <attvalues>
+          <attvalue for="16" value="12.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9106" target="9105" id="241" weight="44.0">
+        <attvalues>
+          <attvalue for="16" value="40.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9106" target="9120" id="242" weight="40.0">
+        <attvalues>
+          <attvalue for="16" value="1.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9106" target="9202" id="243" weight="241.0">
+        <attvalues>
+          <attvalue for="16" value="40.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9106" target="9401" id="244" weight="43.0">
+        <attvalues>
+          <attvalue for="16" value="9.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9106" target="9119" id="245" weight="30.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="9115" target="9105" id="246" weight="44.0">
+        <attvalues>
+          <attvalue for="16" value="12.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9115" target="9401" id="247" weight="44.0">
+        <attvalues>
+          <attvalue for="16" value="12.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9119" target="9106" id="248" weight="58.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="9120" target="9106" id="249" weight="40.0">
+        <attvalues>
+          <attvalue for="16" value="1.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9202" target="9106" id="250" weight="237.0">
+        <attvalues>
+          <attvalue for="16" value="40.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9202" target="9207" id="251" weight="94.0">
+        <attvalues>
+          <attvalue for="16" value="93.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9203" target="8101" id="252" weight="40.0">
+        <attvalues>
+          <attvalue for="16" value="6.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9203" target="9208" id="253" weight="54.0">
+        <attvalues>
+          <attvalue for="16" value="15.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9207" target="9202" id="254" weight="94.0">
+        <attvalues>
+          <attvalue for="16" value="93.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9207" target="9401" id="255" weight="48.0">
+        <attvalues>
+          <attvalue for="16" value="15.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9208" target="9203" id="256" weight="54.0">
+        <attvalues>
+          <attvalue for="16" value="15.0" />
+          <attvalue for="17" value="2" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9208" target="8102" id="257" weight="30.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="9301" target="9303" id="258" weight="52.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="9303" target="9304" id="259" weight="46.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9303" target="9301" id="260" weight="52.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="9304" target="9303" id="261" weight="46.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9304" target="9404" id="262" weight="22.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9401" target="9106" id="263" weight="43.0">
+        <attvalues>
+          <attvalue for="16" value="9.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9401" target="9115" id="264" weight="44.0">
+        <attvalues>
+          <attvalue for="16" value="12.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9401" target="9207" id="265" weight="48.0">
+        <attvalues>
+          <attvalue for="16" value="15.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9404" target="9304" id="266" weight="22.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="ferry_crossing" />
+        </attvalues>
+      </edge>
+      <edge source="9404" target="8107" id="267" weight="22.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+      <edge source="9603" target="9602" id="268" weight="30.0">
+        <attvalues>
+          <attvalue for="16" value="0.0" />
+          <attvalue for="17" value="1" />
+          <attvalue for="18" value="pioneer_sea_route" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

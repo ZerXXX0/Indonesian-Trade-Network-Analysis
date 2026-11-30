@@ -1,0 +1,28 @@
+id,label,region_name,island_group,in_degree,out_degree,total_degree,in_degree_centrality,out_degree_centrality,degree_centrality,in_strength,out_strength,total_strength,net_balance_out_minus_in,betweenness_centrality,betweenness_weighted,closeness_in,closeness_out,closeness_undirected,eigenvector_undirected,eigenvector_directed,eigenvector_weighted,pagerank_unweighted,pagerank_weighted,clustering_coeff,community_louvain_weighted,community_louvain_unweighted,community_girvan_newman
+3578,Kota Surabaya,Kota Surabaya,Java,9,0,9,0.3462,0.0,0.3462,18.0,0.0,18.0,-18.0,0.0,0.0,0.3462,0.0,0.3752,0.3162,0.5947,0.3162,0.1739,0.1802,0.0,1,1,1
+7171,Kota Manado,Kota Manado,Sulawesi,0,3,3,0.0,0.1154,0.1154,0.0,18.0,18.0,18.0,0.0,0.0,0.0,0.1154,0.1154,0.0,0.0003,0.0,0.0223,0.0223,0.0,2,2,2
+3175,Kota Administrasi Jakarta Timur,Kota Administrasi Jakarta Timur,Java,12,0,12,0.4615,0.0,0.4615,12.0,0.0,12.0,-12.0,0.0,0.0,0.4615,0.0,0.4396,0.6324,0.7929,0.6324,0.2308,0.2245,0.0,0,0,0
+6310,Kabupaten Tanah Bumbu,Kabupaten Tanah Bumbu,Kalimantan,1,0,1,0.0385,0.0,0.0385,7.0,0.0,7.0,-7.0,0.0,0.0,0.0385,0.0,0.0385,0.0,0.0663,0.0,0.0412,0.0412,0.0,3,3,3
+7371,Kota Makassar,Kota Makassar,Sulawesi,0,1,1,0.0,0.0385,0.0385,0.0,7.0,7.0,7.0,0.0,0.0,0.0,0.0385,0.0385,0.0,0.0003,0.0,0.0223,0.0223,0.0,3,3,3
+7103,Kabupaten Kepulauan Sangihe,Kabupaten Kepulauan Sangihe,Sulawesi,1,0,1,0.0385,0.0,0.0385,6.0,0.0,6.0,-6.0,0.0,0.0,0.0385,0.0,0.0692,0.0,0.0663,0.0,0.0286,0.0286,0.0,2,2,2
+7104,Kabupaten Kepulauan Talaud,Kabupaten Kepulauan Talaud,Sulawesi,1,0,1,0.0385,0.0,0.0385,6.0,0.0,6.0,-6.0,0.0,0.0,0.0385,0.0,0.0692,0.0,0.0663,0.0,0.0286,0.0286,0.0,2,2,2
+7109,Kabupaten Kep. Siau Tagulandang Biaro,Kabupaten Kep. Siau Tagulandang Biaro,Sulawesi,1,0,1,0.0385,0.0,0.0385,6.0,0.0,6.0,-6.0,0.0,0.0,0.0385,0.0,0.0692,0.0,0.0663,0.0,0.0286,0.0286,0.0,2,2,2
+3508,Kabupaten Lumajang,Kabupaten Lumajang,Java,0,2,2,0.0,0.0769,0.0769,0.0,3.0,3.0,3.0,0.0,0.0,0.0,0.0769,0.4049,0.2631,0.0003,0.2631,0.0223,0.0223,0.0,1,1,1
+3510,Kabupaten Banyuwangi,Kabupaten Banyuwangi,Java,0,2,2,0.0,0.0769,0.0769,0.0,3.0,3.0,3.0,0.0,0.0,0.0,0.0769,0.4049,0.2631,0.0003,0.2631,0.0223,0.0223,0.0,1,1,1
+3518,Kabupaten Nganjuk,Kabupaten Nganjuk,Java,0,1,1,0.0,0.0385,0.0385,0.0,3.0,3.0,3.0,0.0,0.0,0.0,0.0385,0.2564,0.0877,0.0003,0.0877,0.0223,0.0223,0.0,1,1,1
+3509,Kabupaten Jember,Kabupaten Jember,Java,0,1,1,0.0,0.0385,0.0385,0.0,2.0,2.0,2.0,0.0,0.0,0.0,0.0385,0.2564,0.0877,0.0003,0.0877,0.0223,0.0223,0.0,1,1,1
+3515,Kabupaten Sidoarjo,Kabupaten Sidoarjo,Java,0,1,1,0.0,0.0385,0.0385,0.0,2.0,2.0,2.0,0.0,0.0,0.0,0.0385,0.2564,0.0877,0.0003,0.0877,0.0223,0.0223,0.0,1,1,1
+3522,Kabupaten Bojonegoro,Kabupaten Bojonegoro,Java,0,1,1,0.0,0.0385,0.0385,0.0,2.0,2.0,2.0,0.0,0.0,0.0,0.0385,0.2564,0.0877,0.0003,0.0877,0.0223,0.0223,0.0,1,1,1
+3524,Kabupaten Lamongan,Kabupaten Lamongan,Java,0,1,1,0.0,0.0385,0.0385,0.0,2.0,2.0,2.0,0.0,0.0,0.0,0.0385,0.2564,0.0877,0.0003,0.0877,0.0223,0.0223,0.0,1,1,1
+3525,Kabupaten Gresik,Kabupaten Gresik,Java,0,1,1,0.0,0.0385,0.0385,0.0,2.0,2.0,2.0,0.0,0.0,0.0,0.0385,0.2564,0.0877,0.0003,0.0877,0.0223,0.0223,0.0,1,1,1
+3210,Kabupaten Majalengka,Kabupaten Majalengka,Java,0,1,1,0.0,0.0385,0.0385,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0385,0.2849,0.1754,0.0003,0.1754,0.0223,0.0223,0.0,0,0,0
+3212,Kabupaten Indramayu,Kabupaten Indramayu,Java,0,1,1,0.0,0.0385,0.0385,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0385,0.2849,0.1754,0.0003,0.1754,0.0223,0.0223,0.0,0,0,0
+3307,Kabupaten Wonosobo,Kabupaten Wonosobo,Java,0,1,1,0.0,0.0385,0.0385,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0385,0.2849,0.1754,0.0003,0.1754,0.0223,0.0223,0.0,0,0,0
+3309,Kabupaten Boyolali,Kabupaten Boyolali,Java,0,1,1,0.0,0.0385,0.0385,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0385,0.2849,0.1754,0.0003,0.1754,0.0223,0.0223,0.0,0,0,0
+3321,Kabupaten Demak,Kabupaten Demak,Java,0,1,1,0.0,0.0385,0.0385,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0385,0.2849,0.1754,0.0003,0.1754,0.0223,0.0223,0.0,0,0,0
+3323,Kabupaten Temanggung,Kabupaten Temanggung,Java,0,1,1,0.0,0.0385,0.0385,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0385,0.2849,0.1754,0.0003,0.1754,0.0223,0.0223,0.0,0,0,0
+3324,Kabupaten Kendal,Kabupaten Kendal,Java,0,1,1,0.0,0.0385,0.0385,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0385,0.2849,0.1754,0.0003,0.1754,0.0223,0.0223,0.0,0,0,0
+3329,Kabupaten Brebes,Kabupaten Brebes,Java,0,1,1,0.0,0.0385,0.0385,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0385,0.2849,0.1754,0.0003,0.1754,0.0223,0.0223,0.0,0,0,0
+3404,Kabupaten Sleman,Kabupaten Sleman,Java,0,1,1,0.0,0.0385,0.0385,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0385,0.2849,0.1754,0.0003,0.1754,0.0223,0.0223,0.0,0,0,0
+3517,Kabupaten Jombang,Kabupaten Jombang,Java,0,1,1,0.0,0.0385,0.0385,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0385,0.2849,0.1754,0.0003,0.1754,0.0223,0.0223,0.0,0,0,0
+3529,Kabupaten Sumenep,Kabupaten Sumenep,Java,0,1,1,0.0,0.0385,0.0385,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0385,0.2564,0.0877,0.0003,0.0877,0.0223,0.0223,0.0,1,1,1

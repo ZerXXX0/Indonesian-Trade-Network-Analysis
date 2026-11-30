@@ -1,0 +1,6 @@
+layer,directed,nodes,edges_raw_rows,edges_distinct_pairs,edges_undirected_pairs,density,density_undirected,wcc_or_cc_count,giant_component_nodes,giant_component_pct,scc_count,largest_scc_nodes,diameter_lcc_undirected,avg_path_length_lcc_undirected,diameter_lscc_directed,avg_path_length_lscc_directed,avg_clustering_undirected,avg_clustering_directed,reciprocity,avg_degree_undirected,avg_in_out_degree,max_degree_undirected,degree_std,degree_cv,powerlaw_gamma_ols,powerlaw_loglog_r2
+Layer C: Perdagangan Antarprovinsi (BPS 2024),True,38,183,183,132,0.130156,0.187767,1,38,100.0,1.0,38.0,3,1.8947,4.0,2.1615,0.5207,0.4339,0.5574,6.9474,4.8158,32,5.3457,0.7695,0.7332,0.2778
+Layer B: Konektivitas Logistik (Berarah),True,137,233,269,143,0.014438,0.01535,16,64,46.72,20.0,62.0,18,6.8824,18.0,7.0481,0.1294,0.1024,0.9368,2.0876,1.9635,6,1.1868,0.5685,1.7674,0.818
+Layer B: Konektivitas Logistik (Tak Berarah),False,137,233,143,143,0.01535,0.01535,16,64,46.72,,,18,6.8824,,,0.1294,,,2.0876,,6,1.1868,0.5685,1.7674,0.818
+Layer A: Perdagangan Komoditas Kab/Kota,True,27,57,25,25,0.035613,0.071225,3,21,77.78,27.0,1.0,4,2.6476,,,0.0,0.0,0.0,1.8519,0.9259,12,2.5196,1.3606,1.0259,0.6322
+Layer D: Graf Dua Tingkat (Kab/Kota + Provinsi),True,65,267,235,184,0.05649,0.088462,1,65,100.0,28.0,38.0,4,2.3659,4.0,2.1615,0.4578,0.325,0.434,5.6615,3.6154,35,5.8527,1.0338,1.0216,0.7336
