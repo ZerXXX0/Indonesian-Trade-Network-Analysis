@@ -1,0 +1,91 @@
+layer,metric,rank,node,value
+A,degree,1,Jakarta Timur,0.46153846153846156
+A,degree,2,Surabaya,0.34615384615384615
+A,degree,3,Manado,0.11538461538461539
+A,degree,4,Lumajang,0.07692307692307693
+A,degree,5,Banyuwangi,0.07692307692307693
+A,degree,6,Majalengka,0.038461538461538464
+A,degree,7,Indramayu,0.038461538461538464
+A,degree,8,Wonosobo,0.038461538461538464
+A,degree,9,Boyolali,0.038461538461538464
+A,degree,10,Demak,0.038461538461538464
+A,closeness,1,Jakarta Timur,0.43956043956043955
+A,closeness,2,Lumajang,0.4048582995951417
+A,closeness,3,Banyuwangi,0.4048582995951417
+A,closeness,4,Surabaya,0.375234521575985
+A,closeness,5,Majalengka,0.2849002849002849
+A,closeness,6,Indramayu,0.2849002849002849
+A,closeness,7,Wonosobo,0.2849002849002849
+A,closeness,8,Boyolali,0.2849002849002849
+A,closeness,9,Demak,0.2849002849002849
+A,closeness,10,Temanggung,0.2849002849002849
+A,betweenness,1,Jakarta Timur,0.44769230769230767
+A,betweenness,2,Surabaya,0.34615384615384615
+A,betweenness,3,Lumajang,0.13538461538461538
+A,betweenness,4,Banyuwangi,0.13538461538461538
+A,betweenness,5,Manado,0.00923076923076923
+A,betweenness,6,Majalengka,0.0
+A,betweenness,7,Indramayu,0.0
+A,betweenness,8,Wonosobo,0.0
+A,betweenness,9,Boyolali,0.0
+A,betweenness,10,Demak,0.0
+A,eigenvector,1,Jakarta Timur,0.6324554386352877
+A,eigenvector,2,Surabaya,0.31622795281354543
+A,eigenvector,3,Lumajang,0.2631174388134043
+A,eigenvector,4,Banyuwangi,0.2631174388134043
+A,eigenvector,5,Majalengka,0.1754115708400911
+A,eigenvector,6,Indramayu,0.1754115708400911
+A,eigenvector,7,Wonosobo,0.1754115708400911
+A,eigenvector,8,Boyolali,0.1754115708400911
+A,eigenvector,9,Demak,0.1754115708400911
+A,eigenvector,10,Temanggung,0.1754115708400911
+A,pagerank,1,Jakarta Timur,0.22445187663646662
+A,pagerank,2,Surabaya,0.18023039762985962
+A,pagerank,3,Tanah Bumbu,0.04124860646623771
+A,pagerank,4,Kepulauan Sangihe,0.02861389817863571
+A,pagerank,5,Kepulauan Talaud,0.02861389817863571
+A,pagerank,6,Kep. Siau Tagulandang Biaro,0.02861389817863571
+A,pagerank,7,Majalengka,0.022296544034834713
+A,pagerank,8,Indramayu,0.022296544034834713
+A,pagerank,9,Wonosobo,0.022296544034834713
+A,pagerank,10,Boyolali,0.022296544034834713
+A,in_degree,1,Jakarta Timur,12.0
+A,in_degree,2,Surabaya,9.0
+A,in_degree,3,Tanah Bumbu,1.0
+A,in_degree,4,Kepulauan Sangihe,1.0
+A,in_degree,5,Kepulauan Talaud,1.0
+A,in_degree,6,Kep. Siau Tagulandang Biaro,1.0
+A,in_degree,7,Majalengka,0.0
+A,in_degree,8,Indramayu,0.0
+A,in_degree,9,Wonosobo,0.0
+A,in_degree,10,Boyolali,0.0
+A,out_degree,1,Manado,3.0
+A,out_degree,2,Lumajang,2.0
+A,out_degree,3,Banyuwangi,2.0
+A,out_degree,4,Majalengka,1.0
+A,out_degree,5,Indramayu,1.0
+A,out_degree,6,Wonosobo,1.0
+A,out_degree,7,Boyolali,1.0
+A,out_degree,8,Demak,1.0
+A,out_degree,9,Temanggung,1.0
+A,out_degree,10,Kendal,1.0
+A,in_strength,1,Surabaya,18.0
+A,in_strength,2,Jakarta Timur,12.0
+A,in_strength,3,Tanah Bumbu,6.0
+A,in_strength,4,Kepulauan Sangihe,6.0
+A,in_strength,5,Kepulauan Talaud,6.0
+A,in_strength,6,Kep. Siau Tagulandang Biaro,6.0
+A,in_strength,7,Majalengka,0.0
+A,in_strength,8,Indramayu,0.0
+A,in_strength,9,Wonosobo,0.0
+A,in_strength,10,Boyolali,0.0
+A,out_strength,1,Manado,18.0
+A,out_strength,2,Makassar,6.0
+A,out_strength,3,Lumajang,3.0
+A,out_strength,4,Banyuwangi,3.0
+A,out_strength,5,Nganjuk,3.0
+A,out_strength,6,Jember,2.0
+A,out_strength,7,Sidoarjo,2.0
+A,out_strength,8,Bojonegoro,2.0
+A,out_strength,9,Lamongan,2.0
+A,out_strength,10,Gresik,2.0

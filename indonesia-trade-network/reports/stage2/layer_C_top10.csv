@@ -1,0 +1,91 @@
+layer,metric,rank,node,value
+C,degree,1,DKI Jakarta,0.8648648648648649
+C,degree,2,Jawa Timur,0.6486486486486487
+C,degree,3,Kalimantan Timur,0.2972972972972973
+C,degree,4,Sulawesi Selatan,0.2702702702702703
+C,degree,5,Jawa Barat,0.24324324324324326
+C,degree,6,Kalimantan Selatan,0.24324324324324326
+C,degree,7,Jawa Tengah,0.21621621621621623
+C,degree,8,Sumatera Utara,0.1891891891891892
+C,degree,9,Sumatera Selatan,0.1891891891891892
+C,degree,10,Sulawesi Tengah,0.1891891891891892
+C,closeness,1,DKI Jakarta,0.8809523809523809
+C,closeness,2,Jawa Timur,0.74
+C,closeness,3,Kalimantan Timur,0.578125
+C,closeness,4,Sulawesi Selatan,0.578125
+C,closeness,5,Kalimantan Selatan,0.5692307692307692
+C,closeness,6,Jawa Barat,0.5606060606060606
+C,closeness,7,Jawa Tengah,0.5522388059701493
+C,closeness,8,Papua Selatan,0.5522388059701493
+C,closeness,9,Papua,0.5441176470588235
+C,closeness,10,Papua Barat,0.5441176470588235
+C,betweenness,1,DKI Jakarta,0.4613135571468905
+C,betweenness,2,Jawa Timur,0.21626058292724962
+C,betweenness,3,Kalimantan Timur,0.032926241259574586
+C,betweenness,4,Kalimantan Selatan,0.027138493805160473
+C,betweenness,5,Sulawesi Selatan,0.025621271454604785
+C,betweenness,6,Papua Selatan,0.025049454216120887
+C,betweenness,7,Papua,0.02070522903856237
+C,betweenness,8,Papua Tengah,0.015877782544449215
+C,betweenness,9,Jawa Barat,0.012631083464416796
+C,betweenness,10,Jawa Tengah,0.01048667715334382
+C,eigenvector,1,DKI Jakarta,0.47629071295168623
+C,eigenvector,2,Jawa Timur,0.37639378849683924
+C,eigenvector,3,Kalimantan Timur,0.20865118905375057
+C,eigenvector,4,Jawa Barat,0.1894191437319464
+C,eigenvector,5,Jawa Tengah,0.18368993986280246
+C,eigenvector,6,Sulawesi Selatan,0.1739830782675008
+C,eigenvector,7,Kalimantan Selatan,0.17294564221785594
+C,eigenvector,8,Papua Selatan,0.15740982126113692
+C,eigenvector,9,Banten,0.14927046470834435
+C,eigenvector,10,Sulawesi Utara,0.14606768578915533
+C,pagerank,1,DKI Jakarta,0.17986880015606235
+C,pagerank,2,Jawa Timur,0.14175999144453605
+C,pagerank,3,Jawa Barat,0.11110933918526358
+C,pagerank,4,Jawa Tengah,0.09620240875763716
+C,pagerank,5,Banten,0.029940438725803736
+C,pagerank,6,Sumatera Utara,0.029311123905157593
+C,pagerank,7,Lampung,0.025884707367749164
+C,pagerank,8,Kalimantan Timur,0.02341739483618758
+C,pagerank,9,Riau,0.022004644923495305
+C,pagerank,10,Aceh,0.021620309332260106
+C,in_degree,1,DKI Jakarta,20.0
+C,in_degree,2,Jawa Timur,16.0
+C,in_degree,3,Jawa Barat,9.0
+C,in_degree,4,Jawa Tengah,7.0
+C,in_degree,5,Kalimantan Selatan,7.0
+C,in_degree,6,Kalimantan Timur,6.0
+C,in_degree,7,Sulawesi Selatan,6.0
+C,in_degree,8,Sumatera Utara,5.0
+C,in_degree,9,Banten,5.0
+C,in_degree,10,Sulawesi Utara,5.0
+C,out_degree,1,DKI Jakarta,31.0
+C,out_degree,2,Jawa Timur,22.0
+C,out_degree,3,Kalimantan Timur,9.0
+C,out_degree,4,Jawa Tengah,6.0
+C,out_degree,5,Sulawesi Selatan,6.0
+C,out_degree,6,Sumatera Selatan,5.0
+C,out_degree,7,Jawa Barat,5.0
+C,out_degree,8,Sumatera Utara,4.0
+C,out_degree,9,Sumatera Barat,4.0
+C,out_degree,10,Riau,4.0
+C,in_strength,1,Jawa Barat,248035.4
+C,in_strength,2,DKI Jakarta,235858.85
+C,in_strength,3,Jawa Timur,211284.08
+C,in_strength,4,Jawa Tengah,174140.0
+C,in_strength,5,Aceh,139277.9
+C,in_strength,6,Riau,81650.0
+C,in_strength,7,Lampung,47060.0
+C,in_strength,8,Banten,39223.84
+C,in_strength,9,Kalimantan Timur,35768.41
+C,in_strength,10,Sumatera Utara,30860.0
+C,out_strength,1,DKI Jakarta,422475.02
+C,out_strength,2,Sumatera Utara,205462.21
+C,out_strength,3,Banten,132940.0
+C,out_strength,4,Jawa Barat,111270.0
+C,out_strength,5,Kalimantan Timur,109190.0
+C,out_strength,6,Jawa Timur,92803.73
+C,out_strength,7,Jawa Tengah,68750.0
+C,out_strength,8,Sulawesi Tenggara,41980.0
+C,out_strength,9,Riau,41030.0
+C,out_strength,10,Sumatera Selatan,38980.0

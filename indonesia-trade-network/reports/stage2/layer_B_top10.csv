@@ -1,0 +1,71 @@
+layer,metric,rank,node,value
+B,degree,1,Bintan,0.044117647058823525
+B,degree,2,Kepulauan Selayar,0.044117647058823525
+B,degree,3,Tanjung Pinang,0.03676470588235294
+B,degree,4,Kupang,0.03676470588235294
+B,degree,5,Kotabaru,0.03676470588235294
+B,degree,6,Banggai Laut,0.03676470588235294
+B,degree,7,Bau Bau,0.03676470588235294
+B,degree,8,Ambon,0.03676470588235294
+B,degree,9,Biak Numfor,0.03676470588235294
+B,degree,10,Natuna,0.029411764705882353
+B,closeness,1,Banggai Laut,0.10768938571738658
+B,closeness,2,Muna,0.1038570232363408
+B,closeness,3,Kepulauan Sula,0.09994460112812249
+B,closeness,4,Bau Bau,0.09892821535393818
+B,closeness,5,Makassar,0.09506131442805135
+B,closeness,6,Pulau Taliabu,0.09444603083952027
+B,closeness,7,Gorontalo,0.09383866086627578
+B,closeness,8,Kepulauan Selayar,0.09091533809785597
+B,closeness,9,Buru,0.08952093107181523
+B,closeness,10,Morowali Utara,0.08763910969793323
+B,betweenness,1,Banggai Laut,0.13976034858387798
+B,betweenness,2,Muna,0.10517429193899781
+B,betweenness,3,Kepulauan Sula,0.09760348583877995
+B,betweenness,4,Kepulauan Selayar,0.08945170660856935
+B,betweenness,5,Bau Bau,0.07505446623093681
+B,betweenness,6,Buru,0.0747276688453159
+B,betweenness,7,Gorontalo,0.06492374727668845
+B,betweenness,8,Ambon,0.059586056644880175
+B,betweenness,9,Sikka,0.05486564996368918
+B,betweenness,10,Flores Timur,0.05203340595497458
+B,eigenvector,1,Bintan,0.5005956932100465
+B,eigenvector,2,Tanjung Pinang,0.42877425425545734
+B,eigenvector,3,Natuna,0.34463949423103846
+B,eigenvector,4,Kepulauan Anambas,0.3369719315532848
+B,eigenvector,5,Batam,0.3168146452113733
+B,eigenvector,6,Lingga,0.26842966571446003
+B,eigenvector,7,Pontianak,0.24186867711803423
+B,eigenvector,8,Sambas,0.2235623413822916
+B,eigenvector,9,Karimun,0.19827990350298766
+B,eigenvector,10,Tanjung Jabung Barat,0.07099889528412874
+B,pagerank,1,Kotabaru,0.025346734512370787
+B,pagerank,2,Tanah Bumbu,0.022598425585436708
+B,pagerank,3,Bintan,0.021136777817277668
+B,pagerank,4,Maluku Tengah,0.018829005076547167
+B,pagerank,5,Batam,0.018693261608247455
+B,pagerank,6,Biak Numfor,0.01793770136401718
+B,pagerank,7,Kupang,0.017503588133246574
+B,pagerank,8,Tapanuli Tengah,0.016976769447805084
+B,pagerank,9,Halmahera Utara,0.01695732214708533
+B,pagerank,10,Kupang,0.016725529004710023
+B,in_degree,1,Kepulauan Selayar,6.0
+B,in_degree,2,Bintan,5.0
+B,in_degree,3,Kupang,5.0
+B,in_degree,4,Banggai Laut,5.0
+B,in_degree,5,Ambon,5.0
+B,in_degree,6,Biak Numfor,5.0
+B,in_degree,7,Natuna,4.0
+B,in_degree,8,Lingga,4.0
+B,in_degree,9,Tanjung Pinang,4.0
+B,in_degree,10,Flores Timur,4.0
+B,out_degree,1,Kepulauan Selayar,6.0
+B,out_degree,2,Bintan,5.0
+B,out_degree,3,Kupang,5.0
+B,out_degree,4,Banggai Laut,5.0
+B,out_degree,5,Bau Bau,5.0
+B,out_degree,6,Ambon,5.0
+B,out_degree,7,Biak Numfor,5.0
+B,out_degree,8,Flores Timur,4.0
+B,out_degree,9,Kotabaru,4.0
+B,out_degree,10,Bitung,4.0

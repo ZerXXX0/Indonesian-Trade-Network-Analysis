@@ -1,0 +1,1469 @@
+{
+ "A": {
+  "stats": {
+   "layer": "A",
+   "nodes": 27,
+   "edges_directed_pairs": 25,
+   "edges_undirected_pairs": 25,
+   "density_directed": 0.03561253561253561,
+   "density_undirected": 0.07122507122507123,
+   "components": 3,
+   "giant_nodes": 21,
+   "giant_share": 0.7777777777777778,
+   "diameter_giant": 4,
+   "avg_path_giant": 2.6476190476190475,
+   "avg_clustering": 0.0,
+   "transitivity": 0,
+   "component_sizes": [
+    21,
+    4,
+    2
+   ],
+   "reciprocity": 0.0,
+   "weak_components": 3,
+   "strong_components": 27,
+   "multigraph_edges": 57,
+   "commodities": 14
+  },
+  "centrality": {
+   "degree": [
+    [
+     "Jakarta Timur",
+     0.46153846153846156
+    ],
+    [
+     "Surabaya",
+     0.34615384615384615
+    ],
+    [
+     "Manado",
+     0.11538461538461539
+    ],
+    [
+     "Lumajang",
+     0.07692307692307693
+    ],
+    [
+     "Banyuwangi",
+     0.07692307692307693
+    ],
+    [
+     "Majalengka",
+     0.038461538461538464
+    ],
+    [
+     "Indramayu",
+     0.038461538461538464
+    ],
+    [
+     "Wonosobo",
+     0.038461538461538464
+    ],
+    [
+     "Boyolali",
+     0.038461538461538464
+    ],
+    [
+     "Demak",
+     0.038461538461538464
+    ]
+   ],
+   "closeness": [
+    [
+     "Jakarta Timur",
+     0.43956043956043955
+    ],
+    [
+     "Lumajang",
+     0.4048582995951417
+    ],
+    [
+     "Banyuwangi",
+     0.4048582995951417
+    ],
+    [
+     "Surabaya",
+     0.375234521575985
+    ],
+    [
+     "Majalengka",
+     0.2849002849002849
+    ],
+    [
+     "Indramayu",
+     0.2849002849002849
+    ],
+    [
+     "Wonosobo",
+     0.2849002849002849
+    ],
+    [
+     "Boyolali",
+     0.2849002849002849
+    ],
+    [
+     "Demak",
+     0.2849002849002849
+    ],
+    [
+     "Temanggung",
+     0.2849002849002849
+    ]
+   ],
+   "betweenness": [
+    [
+     "Jakarta Timur",
+     0.44769230769230767
+    ],
+    [
+     "Surabaya",
+     0.34615384615384615
+    ],
+    [
+     "Lumajang",
+     0.13538461538461538
+    ],
+    [
+     "Banyuwangi",
+     0.13538461538461538
+    ],
+    [
+     "Manado",
+     0.00923076923076923
+    ],
+    [
+     "Majalengka",
+     0.0
+    ],
+    [
+     "Indramayu",
+     0.0
+    ],
+    [
+     "Wonosobo",
+     0.0
+    ],
+    [
+     "Boyolali",
+     0.0
+    ],
+    [
+     "Demak",
+     0.0
+    ]
+   ],
+   "eigenvector": [
+    [
+     "Jakarta Timur",
+     0.6324554386352877
+    ],
+    [
+     "Surabaya",
+     0.31622795281354543
+    ],
+    [
+     "Lumajang",
+     0.2631174388134043
+    ],
+    [
+     "Banyuwangi",
+     0.2631174388134043
+    ],
+    [
+     "Majalengka",
+     0.1754115708400911
+    ],
+    [
+     "Indramayu",
+     0.1754115708400911
+    ],
+    [
+     "Wonosobo",
+     0.1754115708400911
+    ],
+    [
+     "Boyolali",
+     0.1754115708400911
+    ],
+    [
+     "Demak",
+     0.1754115708400911
+    ],
+    [
+     "Temanggung",
+     0.1754115708400911
+    ]
+   ],
+   "pagerank": [
+    [
+     "Jakarta Timur",
+     0.22445187663646662
+    ],
+    [
+     "Surabaya",
+     0.18023039762985962
+    ],
+    [
+     "Tanah Bumbu",
+     0.04124860646623771
+    ],
+    [
+     "Kepulauan Sangihe",
+     0.02861389817863571
+    ],
+    [
+     "Kepulauan Talaud",
+     0.02861389817863571
+    ],
+    [
+     "Kep. Siau Tagulandang Biaro",
+     0.02861389817863571
+    ],
+    [
+     "Majalengka",
+     0.022296544034834713
+    ],
+    [
+     "Indramayu",
+     0.022296544034834713
+    ],
+    [
+     "Wonosobo",
+     0.022296544034834713
+    ],
+    [
+     "Boyolali",
+     0.022296544034834713
+    ]
+   ],
+   "in_degree": [
+    [
+     "Jakarta Timur",
+     12.0
+    ],
+    [
+     "Surabaya",
+     9.0
+    ],
+    [
+     "Tanah Bumbu",
+     1.0
+    ],
+    [
+     "Kepulauan Sangihe",
+     1.0
+    ],
+    [
+     "Kepulauan Talaud",
+     1.0
+    ],
+    [
+     "Kep. Siau Tagulandang Biaro",
+     1.0
+    ],
+    [
+     "Majalengka",
+     0.0
+    ],
+    [
+     "Indramayu",
+     0.0
+    ],
+    [
+     "Wonosobo",
+     0.0
+    ],
+    [
+     "Boyolali",
+     0.0
+    ]
+   ],
+   "out_degree": [
+    [
+     "Manado",
+     3.0
+    ],
+    [
+     "Lumajang",
+     2.0
+    ],
+    [
+     "Banyuwangi",
+     2.0
+    ],
+    [
+     "Majalengka",
+     1.0
+    ],
+    [
+     "Indramayu",
+     1.0
+    ],
+    [
+     "Wonosobo",
+     1.0
+    ],
+    [
+     "Boyolali",
+     1.0
+    ],
+    [
+     "Demak",
+     1.0
+    ],
+    [
+     "Temanggung",
+     1.0
+    ],
+    [
+     "Kendal",
+     1.0
+    ]
+   ],
+   "in_strength": [
+    [
+     "Surabaya",
+     18.0
+    ],
+    [
+     "Jakarta Timur",
+     12.0
+    ],
+    [
+     "Tanah Bumbu",
+     6.0
+    ],
+    [
+     "Kepulauan Sangihe",
+     6.0
+    ],
+    [
+     "Kepulauan Talaud",
+     6.0
+    ],
+    [
+     "Kep. Siau Tagulandang Biaro",
+     6.0
+    ],
+    [
+     "Majalengka",
+     0.0
+    ],
+    [
+     "Indramayu",
+     0.0
+    ],
+    [
+     "Wonosobo",
+     0.0
+    ],
+    [
+     "Boyolali",
+     0.0
+    ]
+   ],
+   "out_strength": [
+    [
+     "Manado",
+     18.0
+    ],
+    [
+     "Makassar",
+     6.0
+    ],
+    [
+     "Lumajang",
+     3.0
+    ],
+    [
+     "Banyuwangi",
+     3.0
+    ],
+    [
+     "Nganjuk",
+     3.0
+    ],
+    [
+     "Jember",
+     2.0
+    ],
+    [
+     "Sidoarjo",
+     2.0
+    ],
+    [
+     "Bojonegoro",
+     2.0
+    ],
+    [
+     "Lamongan",
+     2.0
+    ],
+    [
+     "Gresik",
+     2.0
+    ]
+   ]
+  },
+  "louvain": {
+   "n": 4,
+   "modularity": 0.6742112482853223,
+   "sizes": [
+    11,
+    10,
+    4,
+    2
+   ],
+   "modularity_seed_mean": 0.6742112482853224,
+   "modularity_seed_sd": 1.1102230246251565e-16
+  },
+  "girvan_newman": {
+   "n": 4,
+   "modularity": 0.6742112482853223,
+   "sizes": [
+    11,
+    10,
+    4,
+    2
+   ]
+  },
+  "degree_hist": {
+   "1": 22,
+   "2": 2,
+   "3": 1,
+   "9": 1,
+   "12": 1
+  },
+  "louvain_members": [
+   [
+    "Jakarta Timur",
+    "Majalengka",
+    "Indramayu",
+    "Wonosobo",
+    "Boyolali",
+    "Demak",
+    "Temanggung",
+    "Kendal",
+    "Brebes",
+    "Sleman",
+    "Jombang"
+   ],
+   [
+    "Lumajang",
+    "Jember",
+    "Banyuwangi",
+    "Sidoarjo",
+    "Nganjuk",
+    "Bojonegoro",
+    "Lamongan",
+    "Gresik",
+    "Sumenep",
+    "Surabaya"
+   ],
+   [
+    "Kepulauan Sangihe",
+    "Kepulauan Talaud",
+    "Kep. Siau Tagulandang Biaro",
+    "Manado"
+   ],
+   [
+    "Tanah Bumbu",
+    "Makassar"
+   ]
+  ],
+  "powerlaw": null
+ },
+ "B": {
+  "stats": {
+   "layer": "B",
+   "nodes": 137,
+   "edges_directed_pairs": 269,
+   "edges_undirected_pairs": 143,
+   "density_directed": 0.01443752683555174,
+   "density_undirected": 0.015349935594675826,
+   "components": 16,
+   "giant_nodes": 64,
+   "giant_share": 0.46715328467153283,
+   "diameter_giant": 18,
+   "avg_path_giant": 6.882440476190476,
+   "avg_clustering": 0.1294403892944039,
+   "transitivity": 0.20238095238095238,
+   "component_sizes": [
+    64,
+    16,
+    14,
+    8,
+    7,
+    4,
+    3,
+    3
+   ],
+   "reciprocity": 0.9368029739776952,
+   "weak_components": 16,
+   "strong_components": 20,
+   "edge_records": 233
+  },
+  "centrality": {
+   "degree": [
+    [
+     "Bintan",
+     0.044117647058823525
+    ],
+    [
+     "Kepulauan Selayar",
+     0.044117647058823525
+    ],
+    [
+     "Tanjung Pinang",
+     0.03676470588235294
+    ],
+    [
+     "Kupang",
+     0.03676470588235294
+    ],
+    [
+     "Kotabaru",
+     0.03676470588235294
+    ],
+    [
+     "Banggai Laut",
+     0.03676470588235294
+    ],
+    [
+     "Bau Bau",
+     0.03676470588235294
+    ],
+    [
+     "Ambon",
+     0.03676470588235294
+    ],
+    [
+     "Biak Numfor",
+     0.03676470588235294
+    ],
+    [
+     "Natuna",
+     0.029411764705882353
+    ]
+   ],
+   "closeness": [
+    [
+     "Banggai Laut",
+     0.10768938571738658
+    ],
+    [
+     "Muna",
+     0.1038570232363408
+    ],
+    [
+     "Kepulauan Sula",
+     0.09994460112812249
+    ],
+    [
+     "Bau Bau",
+     0.09892821535393818
+    ],
+    [
+     "Makassar",
+     0.09506131442805135
+    ],
+    [
+     "Pulau Taliabu",
+     0.09444603083952027
+    ],
+    [
+     "Gorontalo",
+     0.09383866086627578
+    ],
+    [
+     "Kepulauan Selayar",
+     0.09091533809785597
+    ],
+    [
+     "Buru",
+     0.08952093107181523
+    ],
+    [
+     "Morowali Utara",
+     0.08763910969793323
+    ]
+   ],
+   "betweenness": [
+    [
+     "Banggai Laut",
+     0.13976034858387798
+    ],
+    [
+     "Muna",
+     0.10517429193899781
+    ],
+    [
+     "Kepulauan Sula",
+     0.09760348583877995
+    ],
+    [
+     "Kepulauan Selayar",
+     0.08945170660856935
+    ],
+    [
+     "Bau Bau",
+     0.07505446623093681
+    ],
+    [
+     "Buru",
+     0.0747276688453159
+    ],
+    [
+     "Gorontalo",
+     0.06492374727668845
+    ],
+    [
+     "Ambon",
+     0.059586056644880175
+    ],
+    [
+     "Sikka",
+     0.05486564996368918
+    ],
+    [
+     "Flores Timur",
+     0.05203340595497458
+    ]
+   ],
+   "eigenvector": [
+    [
+     "Bintan",
+     0.5005956932100465
+    ],
+    [
+     "Tanjung Pinang",
+     0.42877425425545734
+    ],
+    [
+     "Natuna",
+     0.34463949423103846
+    ],
+    [
+     "Kepulauan Anambas",
+     0.3369719315532848
+    ],
+    [
+     "Batam",
+     0.3168146452113733
+    ],
+    [
+     "Lingga",
+     0.26842966571446003
+    ],
+    [
+     "Pontianak",
+     0.24186867711803423
+    ],
+    [
+     "Sambas",
+     0.2235623413822916
+    ],
+    [
+     "Karimun",
+     0.19827990350298766
+    ],
+    [
+     "Tanjung Jabung Barat",
+     0.07099889528412874
+    ]
+   ],
+   "pagerank": [
+    [
+     "Kotabaru",
+     0.025346734512370787
+    ],
+    [
+     "Tanah Bumbu",
+     0.022598425585436708
+    ],
+    [
+     "Bintan",
+     0.021136777817277668
+    ],
+    [
+     "Maluku Tengah",
+     0.018829005076547167
+    ],
+    [
+     "Batam",
+     0.018693261608247455
+    ],
+    [
+     "Biak Numfor",
+     0.01793770136401718
+    ],
+    [
+     "Kupang",
+     0.017503588133246574
+    ],
+    [
+     "Tapanuli Tengah",
+     0.016976769447805084
+    ],
+    [
+     "Halmahera Utara",
+     0.01695732214708533
+    ],
+    [
+     "Kupang",
+     0.016725529004710023
+    ]
+   ],
+   "in_degree": [
+    [
+     "Kepulauan Selayar",
+     6.0
+    ],
+    [
+     "Bintan",
+     5.0
+    ],
+    [
+     "Kupang",
+     5.0
+    ],
+    [
+     "Banggai Laut",
+     5.0
+    ],
+    [
+     "Ambon",
+     5.0
+    ],
+    [
+     "Biak Numfor",
+     5.0
+    ],
+    [
+     "Natuna",
+     4.0
+    ],
+    [
+     "Lingga",
+     4.0
+    ],
+    [
+     "Tanjung Pinang",
+     4.0
+    ],
+    [
+     "Flores Timur",
+     4.0
+    ]
+   ],
+   "out_degree": [
+    [
+     "Kepulauan Selayar",
+     6.0
+    ],
+    [
+     "Bintan",
+     5.0
+    ],
+    [
+     "Kupang",
+     5.0
+    ],
+    [
+     "Banggai Laut",
+     5.0
+    ],
+    [
+     "Bau Bau",
+     5.0
+    ],
+    [
+     "Ambon",
+     5.0
+    ],
+    [
+     "Biak Numfor",
+     5.0
+    ],
+    [
+     "Flores Timur",
+     4.0
+    ],
+    [
+     "Kotabaru",
+     4.0
+    ],
+    [
+     "Bitung",
+     4.0
+    ]
+   ]
+  },
+  "louvain": {
+   "n": 20,
+   "modularity": 0.8691867572986455,
+   "sizes": [
+    16,
+    15,
+    14,
+    14,
+    13,
+    12,
+    10,
+    8,
+    7,
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "modularity_seed_mean": 0.8691745317619445,
+   "modularity_seed_sd": 0.002163919996087826
+  },
+  "girvan_newman": {
+   "n": 20,
+   "modularity": 0.8691378551518412,
+   "sizes": [
+    16,
+    15,
+    14,
+    14,
+    13,
+    12,
+    10,
+    8,
+    7,
+    4,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "degree_hist": {
+   "1": 52,
+   "2": 47,
+   "3": 23,
+   "4": 6,
+   "5": 7,
+   "6": 2
+  },
+  "louvain_island_purity": 0.7664233576642335,
+  "powerlaw": [
+   2.8260399838562837,
+   2,
+   85,
+   0.0804250004188376
+  ],
+  "louvain_members_top": [
+   [
+    "Siak",
+    "Tanjung Jabung Barat",
+    "Bangka Selatan",
+    "Belitung Timur",
+    "Bintan",
+    "Karimun",
+    "Natuna",
+    "Lingga"
+   ],
+   [
+    "Maluku Tengah",
+    "Maluku Tenggara",
+    "Buru",
+    "Seram Bagian Timur",
+    "Seram Bagian Barat",
+    "Kepulauan Aru",
+    "Buru Selatan",
+    "Ambon"
+   ],
+   [
+    "Kupang",
+    "Timor Tengah Utara",
+    "Belu",
+    "Alor",
+    "Flores Timur",
+    "Ende",
+    "Lembata",
+    "Rote Ndao"
+   ],
+   [
+    "Kotabaru",
+    "Tanah Bumbu",
+    "Paser",
+    "Balikpapan",
+    "Samarinda",
+    "Bontang",
+    "Nunukan",
+    "Tarakan"
+   ],
+   [
+    "Sikka",
+    "Manggarai",
+    "Nagekeo",
+    "Kepulauan Selayar",
+    "Bulukumba",
+    "Bone",
+    "Makassar",
+    "Kolaka"
+   ],
+   [
+    "Kepulauan Sangihe",
+    "Minahasa Selatan",
+    "Kep. Siau Tagulandang Biaro",
+    "Manado",
+    "Bitung",
+    "Parigi Moutong",
+    "Tojo Una Una",
+    "Pohuwato"
+   ],
+   [
+    "Banggai Laut",
+    "Morowali Utara",
+    "Boalemo",
+    "Gorontalo Utara",
+    "Halmahera Barat",
+    "Halmahera Selatan",
+    "Kepulauan Sula",
+    "Pulau Taliabu"
+   ],
+   [
+    "Kepulauan Yapen",
+    "Biak Numfor",
+    "Waropen",
+    "Supiori",
+    "Mamberamo Raya",
+    "Manokwari",
+    "Teluk Wondama",
+    "Nabire"
+   ]
+  ],
+  "cut_vertices": 55,
+  "bridges": 80
+ },
+ "C": {
+  "stats": {
+   "layer": "C",
+   "nodes": 38,
+   "edges_directed_pairs": 183,
+   "edges_undirected_pairs": 132,
+   "density_directed": 0.1301564722617354,
+   "density_undirected": 0.18776671408250356,
+   "components": 1,
+   "giant_nodes": 38,
+   "giant_share": 1.0,
+   "diameter_giant": 3,
+   "avg_path_giant": 1.894736842105263,
+   "avg_clustering": 0.5207288749733571,
+   "transitivity": 0.2936746987951807,
+   "component_sizes": [
+    38
+   ],
+   "reciprocity": 0.5573770491803278,
+   "weak_components": 1,
+   "strong_components": 1
+  },
+  "centrality": {
+   "degree": [
+    [
+     "DKI Jakarta",
+     0.8648648648648649
+    ],
+    [
+     "Jawa Timur",
+     0.6486486486486487
+    ],
+    [
+     "Kalimantan Timur",
+     0.2972972972972973
+    ],
+    [
+     "Sulawesi Selatan",
+     0.2702702702702703
+    ],
+    [
+     "Jawa Barat",
+     0.24324324324324326
+    ],
+    [
+     "Kalimantan Selatan",
+     0.24324324324324326
+    ],
+    [
+     "Jawa Tengah",
+     0.21621621621621623
+    ],
+    [
+     "Sumatera Utara",
+     0.1891891891891892
+    ],
+    [
+     "Sumatera Selatan",
+     0.1891891891891892
+    ],
+    [
+     "Sulawesi Tengah",
+     0.1891891891891892
+    ]
+   ],
+   "closeness": [
+    [
+     "DKI Jakarta",
+     0.8809523809523809
+    ],
+    [
+     "Jawa Timur",
+     0.74
+    ],
+    [
+     "Kalimantan Timur",
+     0.578125
+    ],
+    [
+     "Sulawesi Selatan",
+     0.578125
+    ],
+    [
+     "Kalimantan Selatan",
+     0.5692307692307692
+    ],
+    [
+     "Jawa Barat",
+     0.5606060606060606
+    ],
+    [
+     "Jawa Tengah",
+     0.5522388059701493
+    ],
+    [
+     "Papua Selatan",
+     0.5522388059701493
+    ],
+    [
+     "Papua",
+     0.5441176470588235
+    ],
+    [
+     "Papua Barat",
+     0.5441176470588235
+    ]
+   ],
+   "betweenness": [
+    [
+     "DKI Jakarta",
+     0.4613135571468905
+    ],
+    [
+     "Jawa Timur",
+     0.21626058292724962
+    ],
+    [
+     "Kalimantan Timur",
+     0.032926241259574586
+    ],
+    [
+     "Kalimantan Selatan",
+     0.027138493805160473
+    ],
+    [
+     "Sulawesi Selatan",
+     0.025621271454604785
+    ],
+    [
+     "Papua Selatan",
+     0.025049454216120887
+    ],
+    [
+     "Papua",
+     0.02070522903856237
+    ],
+    [
+     "Papua Tengah",
+     0.015877782544449215
+    ],
+    [
+     "Jawa Barat",
+     0.012631083464416796
+    ],
+    [
+     "Jawa Tengah",
+     0.01048667715334382
+    ]
+   ],
+   "eigenvector": [
+    [
+     "DKI Jakarta",
+     0.47629071295168623
+    ],
+    [
+     "Jawa Timur",
+     0.37639378849683924
+    ],
+    [
+     "Kalimantan Timur",
+     0.20865118905375057
+    ],
+    [
+     "Jawa Barat",
+     0.1894191437319464
+    ],
+    [
+     "Jawa Tengah",
+     0.18368993986280246
+    ],
+    [
+     "Sulawesi Selatan",
+     0.1739830782675008
+    ],
+    [
+     "Kalimantan Selatan",
+     0.17294564221785594
+    ],
+    [
+     "Papua Selatan",
+     0.15740982126113692
+    ],
+    [
+     "Banten",
+     0.14927046470834435
+    ],
+    [
+     "Sulawesi Utara",
+     0.14606768578915533
+    ]
+   ],
+   "pagerank": [
+    [
+     "DKI Jakarta",
+     0.17986880015606235
+    ],
+    [
+     "Jawa Timur",
+     0.14175999144453605
+    ],
+    [
+     "Jawa Barat",
+     0.11110933918526358
+    ],
+    [
+     "Jawa Tengah",
+     0.09620240875763716
+    ],
+    [
+     "Banten",
+     0.029940438725803736
+    ],
+    [
+     "Sumatera Utara",
+     0.029311123905157593
+    ],
+    [
+     "Lampung",
+     0.025884707367749164
+    ],
+    [
+     "Kalimantan Timur",
+     0.02341739483618758
+    ],
+    [
+     "Riau",
+     0.022004644923495305
+    ],
+    [
+     "Aceh",
+     0.021620309332260106
+    ]
+   ],
+   "in_degree": [
+    [
+     "DKI Jakarta",
+     20.0
+    ],
+    [
+     "Jawa Timur",
+     16.0
+    ],
+    [
+     "Jawa Barat",
+     9.0
+    ],
+    [
+     "Jawa Tengah",
+     7.0
+    ],
+    [
+     "Kalimantan Selatan",
+     7.0
+    ],
+    [
+     "Kalimantan Timur",
+     6.0
+    ],
+    [
+     "Sulawesi Selatan",
+     6.0
+    ],
+    [
+     "Sumatera Utara",
+     5.0
+    ],
+    [
+     "Banten",
+     5.0
+    ],
+    [
+     "Sulawesi Utara",
+     5.0
+    ]
+   ],
+   "out_degree": [
+    [
+     "DKI Jakarta",
+     31.0
+    ],
+    [
+     "Jawa Timur",
+     22.0
+    ],
+    [
+     "Kalimantan Timur",
+     9.0
+    ],
+    [
+     "Jawa Tengah",
+     6.0
+    ],
+    [
+     "Sulawesi Selatan",
+     6.0
+    ],
+    [
+     "Sumatera Selatan",
+     5.0
+    ],
+    [
+     "Jawa Barat",
+     5.0
+    ],
+    [
+     "Sumatera Utara",
+     4.0
+    ],
+    [
+     "Sumatera Barat",
+     4.0
+    ],
+    [
+     "Riau",
+     4.0
+    ]
+   ],
+   "in_strength": [
+    [
+     "Jawa Barat",
+     248035.4
+    ],
+    [
+     "DKI Jakarta",
+     235858.85
+    ],
+    [
+     "Jawa Timur",
+     211284.08
+    ],
+    [
+     "Jawa Tengah",
+     174140.0
+    ],
+    [
+     "Aceh",
+     139277.9
+    ],
+    [
+     "Riau",
+     81650.0
+    ],
+    [
+     "Lampung",
+     47060.0
+    ],
+    [
+     "Banten",
+     39223.84
+    ],
+    [
+     "Kalimantan Timur",
+     35768.41
+    ],
+    [
+     "Sumatera Utara",
+     30860.0
+    ]
+   ],
+   "out_strength": [
+    [
+     "DKI Jakarta",
+     422475.02
+    ],
+    [
+     "Sumatera Utara",
+     205462.21
+    ],
+    [
+     "Banten",
+     132940.0
+    ],
+    [
+     "Jawa Barat",
+     111270.0
+    ],
+    [
+     "Kalimantan Timur",
+     109190.0
+    ],
+    [
+     "Jawa Timur",
+     92803.73
+    ],
+    [
+     "Jawa Tengah",
+     68750.0
+    ],
+    [
+     "Sulawesi Tenggara",
+     41980.0
+    ],
+    [
+     "Riau",
+     41030.0
+    ],
+    [
+     "Sumatera Selatan",
+     38980.0
+    ]
+   ]
+  },
+  "louvain": {
+   "n": 4,
+   "modularity": 0.33637900447061614,
+   "sizes": [
+    17,
+    11,
+    5,
+    5
+   ],
+   "modularity_seed_mean": 0.3355322214262827,
+   "modularity_seed_sd": 0.0026877795832636743
+  },
+  "girvan_newman": {
+   "n": 4,
+   "modularity": 0.10482790395685404,
+   "sizes": [
+    24,
+    6,
+    4,
+    4
+   ]
+  },
+  "degree_hist": {
+   "3": 1,
+   "4": 9,
+   "5": 8,
+   "6": 9,
+   "7": 4,
+   "8": 1,
+   "9": 2,
+   "10": 1,
+   "11": 1,
+   "24": 1,
+   "32": 1
+  },
+  "louvain_island_purity": 0.5,
+  "louvain_members": [
+   [
+    "Jawa Tengah",
+    "DI Yogyakarta",
+    "Jawa Timur",
+    "Bali",
+    "Nusa Tenggara Barat",
+    "Kalimantan Tengah",
+    "Kalimantan Selatan",
+    "Kalimantan Timur",
+    "Kalimantan Utara",
+    "Sulawesi Tenggara",
+    "Maluku",
+    "Maluku Utara",
+    "Papua Barat",
+    "Papua Selatan",
+    "Papua Tengah",
+    "Papua Pegunungan",
+    "Papua Barat Daya"
+   ],
+   [
+    "Sumatera Barat",
+    "Jambi",
+    "Sumatera Selatan",
+    "Bengkulu",
+    "Lampung",
+    "Kepulauan Bangka Belitung",
+    "DKI Jakarta",
+    "Jawa Barat",
+    "Banten",
+    "Kalimantan Barat",
+    "Sulawesi Utara"
+   ],
+   [
+    "Aceh",
+    "Sumatera Utara",
+    "Riau",
+    "Kepulauan Riau",
+    "Papua"
+   ],
+   [
+    "Nusa Tenggara Timur",
+    "Sulawesi Tengah",
+    "Sulawesi Selatan",
+    "Gorontalo",
+    "Sulawesi Barat"
+   ]
+  ],
+  "powerlaw": [
+   3.2419778182519727,
+   5,
+   28,
+   0.07793679182511148
+  ],
+  "top3_in_share": 0.46844666915773864,
+  "total_value_idr_bn": 1484007.4138,
+  "gini_in_strength": 0.7121748049719885
+ },
+ "D": {
+  "nodes": 65,
+  "edges_records": 267,
+  "components": 1,
+  "diameter": 4,
+  "layers": {
+   "province_trade": 183,
+   "kab_trade": 57,
+   "part_of": 27
+  }
+ },
+ "meta": {
+  "seed": 42,
+  "networkx": "3.7",
+  "pandas": "3.1.1",
+  "numpy": "2.5.4"
+ }
+}
