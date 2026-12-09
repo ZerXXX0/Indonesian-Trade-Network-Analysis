@@ -1,8 +1,10 @@
 # Indonesia Kabupaten/Kota Interregional Trade & Logistics Network
 
+> **Tahap 3 (final) / Stage 3 (final).** The submission package with the standard file structure (`nodes.csv`, `edges.csv`, `metadata.json`, `datasheet.pdf`, `notebook.ipynb`, bilingual `README.md`) is in [`final_dataset/`](final_dataset/). Final analysis: `scripts/stage3_analysis.py`; package: `scripts/build_final_dataset.py`, `build_datasheet.py`, `build_notebook.py`; report: `scripts/build_stage3_report.py` (output `../docs/Laporan_Akhir_Tahap3.pdf`). Run order: `stage3_analysis.py` → `build_final_dataset.py` → `build_datasheet.py` → `build_notebook.py` → `build_stage3_report.py`. Extra requirements: python-igraph, ipykernel, nbformat, nbclient.
+
 A directed, weighted network of Indonesian kabupaten/kota, built by discovering, scraping and integrating public, mostly official sources, and checked for traceability and integrity.
 
-> **Bottom line.** Publicly accessible sources contain far fewer documented kab→kab **commodity trade** flows than the 200-node / 500-edge assignment target. The trade network (`nodes.csv` / `edges.csv`) has **27 nodes and 57 commodity-level edges**, and every edge traces to an official source. A larger, separate **logistics connectivity network** (ferry crossings and scheduled pioneer-shipping legs; **137 nodes, 233 edges**) is provided in `logistics_*.csv`. It describes transport links, **not** trade, and is never merged into `edges.csv`.
+> **Bottom line.** Publicly accessible sources contain far fewer documented kab→kab **commodity trade** flows than the 200-node / 500-edge assignment target. The trade network (`nodes.csv` / `edges.csv`) has **27 nodes and 57 commodity-level edges**, and every edge traces to an official source. A larger, separate **logistics connectivity network** (ferry crossings, scheduled pioneer-shipping legs and toll-sea legs; **157 nodes, 335 edges** after the December 2026 update) is provided in `logistics_*.csv`. It describes transport links, **not** trade, and is never merged into `edges.csv`.
 >
 > A third, **province-level trade network** (`province_*.csv`; **38 provinces, 183 directed edges**, IDR values for 2024) comes from BPS *Perdagangan Antarwilayah Indonesia 2024*. That PDF publishes only provincial data. Its rotated "top-3 partner" text boxes were transcribed visually (VLM), and 37 edges are confirmed by both trading provinces reporting the same value. See `reports/province_layer_report.md`.
 
@@ -14,7 +16,7 @@ A directed, weighted network of Indonesian kabupaten/kota, built by discovering,
 | `edges.csv` | Confirmed trade edges, using the exact 14-column schema from the brief |
 | `edge_evidence.csv` | One row per supporting record: URL, title, publisher, years, evidence type, verbatim excerpt, retrieval date, verification status |
 | `edges_supplementary.csv` | Evidence category, number of reports merged, notes (e.g. aggregate volumes not split) |
-| `logistics_nodes.csv`, `logistics_edges.csv` | Separate logistics connectivity network (ferry: undirected, 2023 vehicles/passengers/trips; pioneer shipping: directed legs, scheduled voyages/yr) |
+| `logistics_nodes.csv`, `logistics_edges.csv` | Separate logistics connectivity network (ferry: undirected, 2023 vehicles/passengers/trips; pioneer and toll-sea shipping: directed legs, scheduled voyages/yr or number of routes) |
 | `province_nodes.csv`, `province_edges.csv`, `province_edge_evidence.csv`, `province_review.csv` | Province x province trade layer from BPS PAW 2024 (top-3 partners per province, value in IDR billion). Same 14-column edge schema; `source`/`target` are province codes |
 | `multilevel_nodes.csv`, `multilevel_edges.csv`, `multilevel_rollup_check.csv`, `graphs/multilevel.gexf` | Two-level graph: kab/kota trade layer + province layer, joined by `part_of` edges (65 nodes, 267 edges). Weights keep their own units; compute measures per `level`. See `reports/multilevel_report.md` |
 | `extraction_review.csv` | Every excluded or low-confidence record, with the reason |
@@ -59,12 +61,13 @@ python -m venv .venv; .venv\Scripts\pip install -r requirements.txt
   * one planned (not observed) Bapanas mobilisation
   * one ambiguous-commodity sentence
 
-**Logistics network (137 nodes / 233 edges), not trade**
-* 80 ferry-crossing edges (PDDA 2023: trips, passengers and vehicles in 2023, undirected).
-* 153 directed pioneer-shipping legs (Hubla SK TA 2023: scheduled voyages per year).
-* Nodes span all seven island groups: Sulawesi 37, Sumatra 28, Maluku 20, Papua 16, Bali-NT 15, Kalimantan 14, Java 7.
-* Of 1,155 port names, 587 resolved with confidence (all legs consistent with officially stated distances), 312 Low, and 256 not found in OSM.
-* 2,029 legs were not accepted, mostly because a port was not resolved with confidence or the leg failed the distance check. They are listed in `extraction_review.csv`, so manual port fixes can recover more edges.
+**Logistics network (157 nodes / 335 edges), not trade** (updated December 2026; Tahap 2 had 137 nodes / 233 edges)
+* 87 ferry-crossing edges (PDDA 2023: trips, passengers and vehicles in 2023, undirected).
+* 210 directed pioneer-shipping legs (Hubla decrees TA 2023 and TA 2025: scheduled voyages per year; a leg listed in both years is not double counted).
+* 38 directed toll-sea legs (Hubla decree TA 2024; no frequency is published, so the weight is the number of routes). The two newer decrees were downloaded manually because the PPID Kemendagri certificate chain is incomplete; the TA 2025 toll-sea decree (`KP_DJPL_702_2024_tollaut_TA2025_scan.pdf`) is an image-only scan and was not transcribed.
+* Nodes span all seven island groups: Sulawesi 44, Sumatra 29, Bali-Nusa Tenggara 24, Maluku 21, Kalimantan 15, Papua 15, Java 9.
+* Of 1,389 port name-context pairs, 750 resolved with confidence (all legs consistent with officially stated distances), 402 Low, and 237 not resolved (OSM county is read from the display name when missing, accepted only inside the known province).
+* 3,524 of 4,107 candidate legs were not accepted, mostly because a port was not resolved with confidence or the leg failed the distance check. They are listed in `extraction_review.csv`, so manual port fixes can recover more edges.
 
 ## Recommended ways to reach a defensible 200/500 network
 
@@ -82,7 +85,7 @@ python -m venv .venv; .venv\Scripts\pip install -r requirements.txt
 | Layer | File | Year(s) |
 |---|---|---|
 | A: commodity trade, kab/kota | `edges.csv` | Mixed: 2016 (6 edges), 2021 (18), 2023 (1), 2025 (25), 2026 (7) |
-| B: logistics | `logistics_edges.csv` | 2023 (all 233) |
+| B: logistics | `logistics_edges.csv` | 2023 (ferry, pioneer), 2024 (toll sea), 2025 (pioneer) |
 | C: provinces | `province_edges.csv` | 2024 (all 183) |
 
 Layer A is a pool of every documented link, not a single-year picture. Filter on `year` if you need a consistent period.
@@ -94,7 +97,7 @@ Layer A is a pool of every documented link, not a single-year picture. Filter on
 
 **Weights are not comparable across layers.** A = volume in tonnes (only 7 edges have one), B = trips or voyages per year, C = IDR billion. Compute metrics per layer or per `level` in the two-level graph, and never sum across units.
 
-**Size vs. brief.** The core layer (A) has 27 nodes / 57 edges, below the 200 / 500 minimum, and needs lecturer approval. The 155 distinct kab/kota nodes come from A and B combined.
+**Size vs. brief.** The core layer (A) has 27 nodes / 57 edges, below the 200 / 500 minimum, and needs lecturer approval. The 175 distinct kab/kota nodes come from A and B combined; with the 38 provinces the unified multilayer dataset in `final_dataset/` has 213 nodes and 750 edges, which meets the combined size target but no single layer does.
 
 **Submission file names.** The course brief requires `nodes.csv`, `edges.csv`, `metadata.json`, `datasheet.pdf`, `notebook.ipynb`, `README.md`. Only Layer A already uses the standard names. Decide which layer, or which combination, is submitted as the main `edges.csv`.
 

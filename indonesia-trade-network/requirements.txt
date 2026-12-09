@@ -10,3 +10,7 @@ networkx>=3.3
 pydantic>=2.7
 matplotlib>=3.8
 truststore>=0.9
+python-igraph>=1.0
+ipykernel>=7.0
+nbformat>=5.10
+nbclient>=0.10

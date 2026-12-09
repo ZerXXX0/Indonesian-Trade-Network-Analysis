@@ -1,0 +1,6 @@
+layer,algorithm,communities,modularity
+C,Louvain,4,0.3364
+C,Girvan-Newman,4,0.1048
+C,Greedy modularity,4,0.338
+C,Label propagation,2,0.2404
+C,Leiden,4,0.338

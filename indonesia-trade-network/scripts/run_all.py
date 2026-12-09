@@ -16,6 +16,7 @@ NETWORK = [
 OFFLINE = [
     ["normalize_regions.py"],
     ["extract_tables.py"],
+    ["extract_tables_2425.py"],   # pioneer TA2025 + toll-sea TA2024 legs (manually downloaded decrees)
     ["geocode_ports.py"],          # uses cache; only queries names not yet cached
     ["extract_trade_flows.py"],
     ["deduplicate.py"],

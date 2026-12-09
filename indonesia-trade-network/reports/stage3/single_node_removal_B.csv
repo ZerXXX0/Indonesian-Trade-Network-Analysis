@@ -1,0 +1,158 @@
+node,deg,LCC_after,LCC_drop,components_after,delta_components
+Makassar,12,86,18,14,1
+Tarakan,4,87,17,15,2
+Toli-Toli,4,90,14,15,2
+Donggala,4,92,12,14,1
+Balikpapan,4,95,9,14,1
+Paser,2,96,8,14,1
+Kotabaru,5,97,7,16,3
+Maluku Tenggara,3,97,7,14,1
+Nabire,3,98,6,15,2
+Kepulauan Sula,5,98,6,14,1
+Banggai,6,99,5,14,1
+Halmahera Selatan,2,99,5,14,1
+Bombana,6,100,4,14,1
+Seram Bagian Timur,5,100,4,14,1
+Ternate,3,100,4,14,1
+Mimika,3,100,4,14,1
+Teluk Wondama,2,100,4,14,1
+Kepulauan Selayar,7,101,3,15,2
+Tojo Una Una,4,101,3,15,2
+Raja Ampat,3,101,3,15,2
+Morowali,3,101,3,14,1
+Mamuju,3,101,3,14,1
+Fak Fak,3,101,3,14,1
+Manokwari,2,101,3,14,1
+Asmat,2,101,3,14,1
+Kupang,5,102,2,14,1
+Kepulauan Sangihe,5,102,2,14,1
+Gorontalo Utara,4,102,2,14,1
+Kolaka,3,102,2,14,1
+Maluku Barat Daya,3,102,2,14,1
+Halmahera Utara,3,102,2,14,1
+Tidore Kepulauan,3,102,2,14,1
+Surabaya,2,102,2,14,1
+Kendari,2,102,2,14,1
+Biak Numfor,2,102,2,14,1
+Mappi,2,102,2,14,1
+Bitung,7,103,1,13,0
+Banggai Laut,6,103,1,13,0
+Muna,6,103,1,13,0
+Buton Selatan,5,103,1,13,0
+Bau Bau,5,103,1,13,0
+Maluku Tengah,5,103,1,13,0
+Ambon,5,103,1,13,0
+Pulau Taliabu,5,103,1,13,0
+Flores Timur,4,103,1,13,0
+Wakatobi,4,103,1,13,0
+Buton Utara,4,103,1,13,0
+Seram Bagian Barat,4,103,1,13,0
+Alor,3,103,1,13,0
+Sikka,3,103,1,13,0
+Lembata,3,103,1,13,0
+Sumba Barat Daya,3,103,1,13,0
+Sabu Raijua,3,103,1,13,0
+Minahasa Utara,3,103,1,13,0
+Kep. Siau Tagulandang Biaro,3,103,1,13,0
+Morowali Utara,3,103,1,13,0
+Buru,3,103,1,13,0
+Tual,3,103,1,13,0
+Kaimana,3,103,1,13,0
+Timor Tengah Utara,2,103,1,13,0
+Ende,2,103,1,13,0
+Sumba Timur,2,103,1,13,0
+Rote Ndao,2,103,1,13,0
+Manggarai Barat,2,103,1,13,0
+Nagekeo,2,103,1,13,0
+Kupang,2,103,1,13,0
+Samarinda,2,103,1,13,0
+Bontang,2,103,1,13,0
+Bulungan,2,103,1,13,0
+Kepulauan Talaud,2,103,1,13,0
+Banggai Kepulauan,2,103,1,13,0
+Palu,2,103,1,13,0
+Bulukumba,2,103,1,13,0
+Buton,2,103,1,13,0
+Buton Tengah,2,103,1,13,0
+Gorontalo,2,103,1,13,0
+Polewali Mandar,2,103,1,13,0
+Majene,2,103,1,13,0
+Mamuju Tengah,2,103,1,13,0
+Kepulauan Aru,2,103,1,13,0
+Buru Selatan,2,103,1,13,0
+Halmahera Barat,2,103,1,13,0
+Halmahera Timur,2,103,1,13,0
+Bangkalan,1,103,1,13,0
+Belu,1,103,1,13,0
+Manggarai,1,103,1,13,0
+Tanah Bumbu,1,103,1,13,0
+Nunukan,1,103,1,13,0
+Minahasa Selatan,1,103,1,13,0
+Poso,1,103,1,13,0
+Parigi Moutong,1,103,1,13,0
+Bantaeng,1,103,1,13,0
+Bone,1,103,1,13,0
+Konawe Kepulauan,1,103,1,13,0
+Boalemo,1,103,1,13,0
+Pohuwato,1,103,1,13,0
+Kepulauan Tanimbar,1,103,1,13,0
+Halmahera Tengah,1,103,1,13,0
+Pulau Morotai,1,103,1,13,0
+Kepulauan Yapen,1,103,1,13,0
+Supiori,1,103,1,13,0
+Merauke,1,103,1,13,0
+Sorong Selatan,1,103,1,13,0
+Sorong,1,103,1,13,0
+Simeulue,4,104,0,15,2
+Lombok Timur,3,104,0,15,2
+Bintan,7,104,0,14,1
+Lingga,4,104,0,14,1
+Gunungsitoli,3,104,0,14,1
+Karimun,3,104,0,14,1
+Pontianak,3,104,0,14,1
+Tapanuli Tengah,2,104,0,14,1
+Tapanuli Utara,2,104,0,14,1
+Samosir,2,104,0,14,1
+Belitung Timur,2,104,0,14,1
+Banyuwangi,2,104,0,14,1
+Lamongan,2,104,0,14,1
+Sumenep,2,104,0,14,1
+Karangasem,2,104,0,14,1
+Ketapang,2,104,0,14,1
+Kayong Utara,2,104,0,14,1
+Kubu Raya,2,104,0,14,1
+Tanjung Pinang,5,104,0,13,0
+Natuna,4,104,0,13,0
+Kepulauan Anambas,3,104,0,13,0
+Batam,3,104,0,13,0
+Aceh Singkil,2,104,0,13,0
+Bengkalis,2,104,0,13,0
+Kepulauan Meranti,2,104,0,13,0
+Dumai,2,104,0,13,0
+Sambas,2,104,0,13,0
+Aceh Barat,1,104,0,13,0
+Aceh Jaya,1,104,0,13,0
+Karo,1,104,0,13,0
+Dairi,1,104,0,13,0
+Toba,1,104,0,13,0
+Nias Selatan,1,104,0,13,0
+Humbang Hasundutan,1,104,0,13,0
+Indragiri Hilir,1,104,0,13,0
+Siak,1,104,0,13,0
+Tanjung Jabung Barat,1,104,0,13,0
+Lampung Selatan,1,104,0,13,0
+Bangka Selatan,1,104,0,13,0
+Administrasi Kepulauan Seribu,1,104,0,13,0
+Jakarta Utara,1,104,0,13,0
+Situbondo,1,104,0,13,0
+Cilegon,1,104,0,13,0
+Jembrana,1,104,0,13,0
+Klungkung,1,104,0,13,0
+Buleleng,1,104,0,13,0
+Denpasar,1,104,0,13,0
+Lombok Barat,1,104,0,13,0
+Sumbawa Barat,1,104,0,13,0
+Seruyan,1,104,0,13,0
+Barru,1,104,0,13,0
+Wajo,1,104,0,13,0
+Kolaka Utara,1,104,0,13,0

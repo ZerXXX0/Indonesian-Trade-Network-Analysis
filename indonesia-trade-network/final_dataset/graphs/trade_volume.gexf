@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-09">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="5" title="unit" type="string" />
+      <attribute id="6" title="commodity" type="string" />
+      <attribute id="7" title="year" type="long" />
+      <attribute id="8" title="networkx_key" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="region_name" type="string" />
+      <attribute id="1" title="region_code" type="string" />
+      <attribute id="2" title="region_type" type="string" />
+      <attribute id="3" title="island_group" type="string" />
+      <attribute id="4" title="province_name" type="string" />
+    </attributes>
+    <nodes>
+      <node id="7371" label="Kota Makassar">
+        <attvalues>
+          <attvalue for="0" value="Kota Makassar" />
+          <attvalue for="1" value="73.71" />
+          <attvalue for="2" value="City" />
+          <attvalue for="3" value="Sulawesi" />
+          <attvalue for="4" value="Sulawesi Selatan" />
+        </attvalues>
+      </node>
+      <node id="6310" label="Kabupaten Tanah Bumbu">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Tanah Bumbu" />
+          <attvalue for="1" value="63.10" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Kalimantan" />
+          <attvalue for="4" value="Kalimantan Selatan" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="7371" target="6310" id="0" weight="165.0">
+        <attvalues>
+          <attvalue for="5" value="tonnes" />
+          <attvalue for="6" value="Bawang merah" />
+          <attvalue for="7" value="2026" />
+          <attvalue for="8" value="T0051" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="6310" id="1" weight="5.0">
+        <attvalues>
+          <attvalue for="5" value="tonnes" />
+          <attvalue for="6" value="Cabai" />
+          <attvalue for="7" value="2026" />
+          <attvalue for="8" value="T0052" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="6310" id="2" weight="6.5">
+        <attvalues>
+          <attvalue for="5" value="tonnes" />
+          <attvalue for="6" value="Cabai merah" />
+          <attvalue for="7" value="2026" />
+          <attvalue for="8" value="T0053" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="6310" id="3" weight="1.6">
+        <attvalues>
+          <attvalue for="5" value="tonnes" />
+          <attvalue for="6" value="Kubis/kol" />
+          <attvalue for="7" value="2026" />
+          <attvalue for="8" value="T0054" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="6310" id="4" weight="1.5">
+        <attvalues>
+          <attvalue for="5" value="tonnes" />
+          <attvalue for="6" value="Labu siam" />
+          <attvalue for="7" value="2026" />
+          <attvalue for="8" value="T0055" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="6310" id="5" weight="5.0">
+        <attvalues>
+          <attvalue for="5" value="tonnes" />
+          <attvalue for="6" value="Mangga" />
+          <attvalue for="7" value="2026" />
+          <attvalue for="8" value="T0056" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="6310" id="6" weight="2.5">
+        <attvalues>
+          <attvalue for="5" value="tonnes" />
+          <attvalue for="6" value="Tomat" />
+          <attvalue for="7" value="2026" />
+          <attvalue for="8" value="T0057" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

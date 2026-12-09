@@ -1,0 +1,184 @@
+edge_id,verification,n_reports,values_reported
+PV0001,mirror_consistent,2,penjualan:17580; pembelian:17580
+PV0002,single_side,1,penjualan:3.8
+PV0003,single_side,1,penjualan:5.4
+PV0004,mirror_consistent,2,pembelian:137990; penjualan:137990
+PV0005,mirror_consistent,2,penjualan:63620; pembelian:63620
+PV0006,single_side,1,penjualan:3160
+PV0007,single_side,1,pembelian:692.21
+PV0008,single_side,1,penjualan:1760
+PV0009,mirror_consistent,2,penjualan:4520; pembelian:4520
+PV0010,single_side,1,pembelian:1610
+PV0011,single_side,1,penjualan:2880
+PV0012,single_side,1,pembelian:4050
+PV0013,mirror_consistent,2,penjualan:9670; pembelian:9670
+PV0014,single_side,1,penjualan:16080
+PV0015,single_side,1,penjualan:11230
+PV0016,single_side,1,penjualan:1060
+PV0017,mirror_consistent,2,pembelian:4000; penjualan:4000
+PV0018,single_side,1,penjualan:1750
+PV0019,mirror_consistent,2,pembelian:6980; penjualan:6970
+PV0020,single_side,1,pembelian:2800
+PV0021,mirror_consistent,2,penjualan:21090; pembelian:21090
+PV0022,single_side,1,pembelian:1620
+PV0023,single_side,1,penjualan:6490
+PV0024,single_side,1,penjualan:3350
+PV0025,single_side,1,penjualan:7140
+PV0026,mirror_consistent,2,pembelian:1990; penjualan:1990
+PV0027,single_side,1,pembelian:542.67
+PV0028,single_side,1,penjualan:13040
+PV0029,single_side,1,penjualan:2190
+PV0030,single_side,1,penjualan:1550
+PV0031,single_side,1,penjualan:983.84
+PV0032,mirror_consistent,2,penjualan:6910; pembelian:6910
+PV0033,single_side,1,penjualan:4870
+PV0034,single_side,1,penjualan:1450
+PV0035,single_side,1,penjualan:826.57
+PV0036,single_side,1,pembelian:781.63
+PV0037,single_side,1,pembelian:6410
+PV0038,single_side,1,pembelian:3310
+PV0039,single_side,1,pembelian:11760
+PV0040,single_side,1,pembelian:2377
+PV0041,single_side,1,pembelian:21820
+PV0042,single_side,1,pembelian:915.51
+PV0043,single_side,1,pembelian:17720
+PV0044,single_side,1,pembelian:2900
+PV0045,single_side,1,pembelian:5900
+PV0046,mirror_consistent,2,penjualan:124250; pembelian:124250
+PV0047,single_side,1,pembelian:60800
+PV0048,single_side,1,pembelian:3160
+PV0049,mirror_consistent,2,penjualan:75050; pembelian:75050
+PV0050,single_side,1,pembelian:20290
+PV0051,single_side,1,pembelian:6820
+PV0052,single_side,1,pembelian:2050
+PV0053,single_side,1,pembelian:9650
+PV0054,single_side,1,pembelian:24010
+PV0055,single_side,1,pembelian:319.95
+PV0056,single_side,1,pembelian:1320
+PV0057,single_side,1,pembelian:3810
+PV0058,single_side,1,pembelian:12890
+PV0059,single_side,1,pembelian:170.77
+PV0060,single_side,1,pembelian:1050
+PV0061,single_side,1,pembelian:1290
+PV0062,single_side,1,pembelian:730.43
+PV0063,single_side,1,pembelian:518.88
+PV0064,single_side,1,pembelian:155.85
+PV0065,single_side,1,pembelian:64.61
+PV0066,single_side,1,pembelian:180.39
+PV0067,single_side,1,pembelian:2120
+PV0068,mirror_consistent,2,pembelian:63540; penjualan:63540
+PV0069,single_side,1,penjualan:18880
+PV0070,single_side,1,penjualan:13970
+PV0071,single_side,1,pembelian:12760
+PV0072,single_side,1,pembelian:4900
+PV0073,single_side,1,penjualan:14310
+PV0074,single_side,1,penjualan:14390
+PV0075,single_side,1,pembelian:5920
+PV0076,mirror_consistent,2,penjualan:26210; pembelian:26210
+PV0077,single_side,1,pembelian:3020
+PV0078,single_side,1,penjualan:440
+PV0079,single_side,1,penjualan:390
+PV0080,single_side,1,penjualan:9310
+PV0081,single_side,1,pembelian:506.27
+PV0082,single_side,1,pembelian:1790
+PV0083,single_side,1,penjualan:14160
+PV0084,mirror_consistent,2,pembelian:18510; penjualan:18510
+PV0085,mirror_consistent,2,pembelian:21830; penjualan:21830
+PV0086,single_side,1,pembelian:1710
+PV0087,single_side,1,pembelian:3740
+PV0088,single_side,1,pembelian:5090
+PV0089,single_side,1,pembelian:3710
+PV0090,single_side,1,pembelian:5330
+PV0091,single_side,1,pembelian:5090
+PV0092,single_side,1,pembelian:2490
+PV0093,single_side,1,pembelian:3310
+PV0094,single_side,1,pembelian:550.72
+PV0095,single_side,1,pembelian:1670
+PV0096,single_side,1,pembelian:157.65
+PV0097,single_side,1,pembelian:981.77
+PV0098,single_side,1,pembelian:298.4
+PV0099,single_side,1,pembelian:187.56
+PV0100,single_side,1,pembelian:886.77
+PV0101,single_side,1,pembelian:208.26
+PV0102,single_side,1,pembelian:596.33
+PV0103,mirror_consistent,2,pembelian:46920; penjualan:46920
+PV0104,mirror_consistent,2,pembelian:78650; penjualan:78650
+PV0105,single_side,1,penjualan:7370
+PV0106,single_side,1,penjualan:536.55
+PV0107,single_side,1,penjualan:1320
+PV0108,single_side,1,penjualan:543.8
+PV0109,single_side,1,pembelian:41.73
+PV0110,single_side,1,penjualan:5390
+PV0111,single_side,1,penjualan:613.08
+PV0112,single_side,1,penjualan:408.41
+PV0113,single_side,1,penjualan:451.93
+PV0114,single_side,1,penjualan:111
+PV0115,single_side,1,penjualan:127.1
+PV0116,mirror_consistent,2,pembelian:2610; penjualan:2610
+PV0117,single_side,1,penjualan:4530
+PV0118,mirror_consistent,2,penjualan:4320; pembelian:4320
+PV0119,single_side,1,penjualan:11700
+PV0120,mirror_consistent,2,penjualan:4250; pembelian:4250
+PV0121,mirror_consistent,2,penjualan:4660; pembelian:4660
+PV0122,single_side,1,penjualan:6110
+PV0123,single_side,1,penjualan:7670
+PV0124,single_side,1,pembelian:1630
+PV0125,mirror_consistent,2,pembelian:6650; penjualan:6650
+PV0126,mirror_consistent,2,pembelian:27570; penjualan:27570
+PV0127,mirror_consistent,2,pembelian:44720; penjualan:44720
+PV0128,single_side,1,penjualan:17350
+PV0129,single_side,1,pembelian:3360
+PV0130,single_side,1,pembelian:9000
+PV0131,single_side,1,pembelian:2090
+PV0132,single_side,1,pembelian:1770
+PV0133,single_side,1,pembelian:1700
+PV0134,single_side,1,pembelian:1630
+PV0135,single_side,1,penjualan:10280
+PV0136,single_side,1,penjualan:2220
+PV0137,mirror_consistent,2,penjualan:2800; pembelian:2800
+PV0138,single_side,1,penjualan:9610
+PV0139,single_side,1,penjualan:428.39
+PV0140,mirror_consistent,2,penjualan:667.16; pembelian:667.16
+PV0141,single_side,1,pembelian:4660
+PV0142,single_side,1,pembelian:1540
+PV0143,single_side,1,pembelian:854.91
+PV0144,single_side,1,pembelian:1670
+PV0145,single_side,1,penjualan:2350
+PV0146,mirror_consistent,2,pembelian:6510; penjualan:6510
+PV0147,single_side,1,pembelian:2180
+PV0148,mirror_consistent,2,penjualan:2970; pembelian:2970
+PV0149,single_side,1,pembelian:74.79
+PV0150,single_side,1,pembelian:33.77
+PV0151,mirror_consistent,2,pembelian:36510; penjualan:36510
+PV0152,mirror_consistent,2,pembelian:3800; penjualan:3800
+PV0153,mirror_consistent,2,penjualan:1670; pembelian:1670
+PV0154,single_side,1,penjualan:184.03
+PV0155,single_side,1,penjualan:325.8
+PV0156,single_side,1,penjualan:361.16
+PV0157,single_side,1,penjualan:162
+PV0158,single_side,1,penjualan:3280
+PV0159,mirror_consistent,2,pembelian:1700; penjualan:1700
+PV0160,single_side,1,penjualan:55.51
+PV0161,single_side,1,penjualan:1380
+PV0162,single_side,1,penjualan:54.67
+PV0163,single_side,1,penjualan:1450
+PV0164,single_side,1,penjualan:641.18
+PV0165,single_side,1,penjualan:792.74
+PV0166,single_side,1,penjualan:162.99
+PV0167,single_side,1,penjualan:40.5
+PV0168,mirror_consistent,2,penjualan:28.13; pembelian:28.13
+PV0169,single_side,1,penjualan:493.59
+PV0170,single_side,1,penjualan:34.81
+PV0171,mirror_consistent,2,penjualan:227.56; pembelian:227.56
+PV0172,single_side,1,penjualan:1040
+PV0173,single_side,1,penjualan:2980
+PV0174,single_side,1,penjualan:556.76
+PV0175,single_side,1,pembelian:7.2
+PV0176,single_side,1,penjualan:0.27
+PV0177,single_side,1,penjualan:0.037
+PV0178,mirror_consistent,2,penjualan:36.81; pembelian:36.81
+PV0179,single_side,1,penjualan:0.072
+PV0180,single_side,1,penjualan:0.0048
+PV0181,single_side,1,penjualan:100.17
+PV0182,single_side,1,penjualan:276.48
+PV0183,mirror_consistent,2,pembelian:79.08; penjualan:79.08

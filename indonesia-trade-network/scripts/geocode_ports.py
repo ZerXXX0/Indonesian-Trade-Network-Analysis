@@ -115,7 +115,7 @@ def province_code(state):
     return None
 
 
-def admin_from_address(addr):
+def admin_from_address(addr, display=None):
     pc = province_code(addr.get("state") or addr.get("province"))
     tries = []
     for f, t in (("county", "Regency"), ("regency", "Regency"), ("city", "City"), ("municipality", None),
@@ -126,6 +126,19 @@ def admin_from_address(addr):
         rid, st = resolve(name, province_code=pc, rtype=t)
         if rid:
             return rid, pc, f"{name}|{t or 'any'}|{st}"
+    # fallback (added with the TA2024/2025 decrees): OSM often omits the county field for island ports, but the
+    # regency name is still in display_name ("..., Sumba Timur, Nusa Tenggara Timur, Indonesia"). Accept a token
+    # only when the province is known and the name resolves uniquely INSIDE that province.
+    if display:
+        toks = [x.strip() for x in str(display).split(",")]
+        pc2 = pc or next((province_code(x) for x in reversed(toks) if province_code(x)), None)
+        if pc2:
+            for tok in toks:
+                if province_code(tok):
+                    continue
+                rid, st = resolve(tok, province_code=pc2)
+                if rid and rid[:2] == pc2:
+                    return rid, pc2, f"display:{tok}|{st}"
     return None, pc, "unresolved"
 
 
@@ -152,7 +165,7 @@ def candidates(name, hint):
             if x["osm"] in seen:
                 continue
             seen.add(x["osm"])
-            rid, pc, ev = admin_from_address(x["address"])
+            rid, pc, ev = admin_from_address(x["address"], x.get("display"))
             cands.append({"query": q, "lat": float(x["lat"]), "lon": float(x["lon"]), "osm": x["osm"],
                           "display": x["display"], "kab_id": rid, "prov": pc, "resolve_note": ev,
                           "osm_class": f"{x['category']}/{x['type']}"})
@@ -185,6 +198,19 @@ def main():
     for r in per.itertuples():
         legs.append({"layer": "pioneer_sea_route", "ka": (r.port_a_raw, r.prov_hint), "kb": (r.port_b_raw, r.prov_hint),
                      "d": r.distance_nm, "ref": f"{r.route_code}#{r.leg_seq}", "page": r.source_page})
+    # later-added sources (see extract_tables_2425.py): pioneer TA2025 (province-hinted) and toll-sea TA2024 (no hint)
+    p25 = INTERIM / "perintis_legs_2025.csv"
+    if p25.exists():
+        per25 = pd.read_csv(p25)
+        for r in per25.itertuples():
+            h = PROV_FIX.get(str(r.province_section), str(r.province_section).title())
+            legs.append({"layer": "pioneer_sea_route", "ka": (r.port_a_raw, h), "kb": (r.port_b_raw, h),
+                         "d": r.distance_nm, "ref": f"{r.route_code}#{r.leg_seq}", "page": r.source_page})
+    tl = INTERIM / "tollaut_legs_2024.csv"
+    if tl.exists():
+        for r in pd.read_csv(tl).itertuples():
+            legs.append({"layer": "toll_sea_route", "ka": (r.port_a_raw, "FERRY"), "kb": (r.port_b_raw, "FERRY"),
+                         "d": r.distance_nm, "ref": f"{r.route_code}#{r.leg_seq}", "page": r.source_page})
     for r in ferry.itertuples():
         legs.append({"layer": "ferry_crossing", "ka": (r.port_a_raw, "FERRY"), "kb": (r.port_b_raw, "FERRY"),
                      "d": r.distance_nm, "ref": f"{r.table.split()[0]}#{r.row_no}", "page": r.source_page})

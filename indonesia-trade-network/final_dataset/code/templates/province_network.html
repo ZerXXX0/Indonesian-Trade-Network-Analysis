@@ -1,0 +1,527 @@
+<title>Interprovincial Trade Backbone</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@400;500;600&display=swap">
+<style>
+/* Layout: a sea-tinted map plate of the archipelago carries both network levels; a side ledger reads out the selection. */
+:root {
+  --page: #f6f7f7;
+  --plate: #eaf0f3;
+  --ink: #101418;
+  --ink-2: #4b545c;
+  --muted: #7d868e;
+  --grid: #d6dfe4;
+  --rule: #d3d8db;
+  --node: #3b444c;
+  --ring: #eaf0f3;
+  --high: #2a78d6;
+  --medium: #eb6834;
+  --kab: #1baf7a;
+  --kab-ink: #0b7a54;
+  --bar: #2a78d6;
+  --focus: #101418;
+  --panel: #ffffff;
+  --font-ui: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-label: "IBM Plex Sans Condensed", "Arial Narrow", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --page: #0f1214; --plate: #151c21; --ink: #eef1f2; --ink-2: #b9c1c7; --muted: #7f8a92;
+    --grid: #233038; --rule: #2a3339; --node: #c9d1d6; --ring: #151c21;
+    --high: #3987e5; --medium: #d95926; --kab: #199e70; --kab-ink: #5fd3a8; --bar: #3987e5; --focus: #eef1f2; --panel: #13181b;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --page: #0f1214; --plate: #151c21; --ink: #eef1f2; --ink-2: #b9c1c7; --muted: #7f8a92;
+  --grid: #233038; --rule: #2a3339; --node: #c9d1d6; --ring: #151c21;
+  --high: #3987e5; --medium: #d95926; --kab: #199e70; --kab-ink: #5fd3a8; --bar: #3987e5; --focus: #eef1f2; --panel: #13181b;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--page); color: var(--ink); font-family: var(--font-ui); font-size: 14px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 24px 40px;
+}
+.wrap { max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+header { display: flex; flex-direction: column; gap: 6px; }
+.eyebrow { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1 { font-size: clamp(22px, 3vw, 30px); line-height: 1.15; margin: 0; font-weight: 600; text-wrap: balance; }
+.lede { margin: 0; color: var(--ink-2); max-width: 72ch; }
+.facts { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 4px 0 0; padding: 0; list-style: none; color: var(--ink-2); }
+.facts b { color: var(--ink); font-weight: 600; font-size: 16px; margin-right: 4px; }
+
+.controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: end; }
+.ctl { display: flex; flex-direction: column; gap: 4px; }
+.ctl > span { font-size: 12px; color: var(--muted); letter-spacing: .04em; }
+select, button { font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--rule); border-radius: 6px; padding: 6px 10px; }
+button { cursor: pointer; }
+button:hover, select:hover { border-color: var(--muted); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+.seg button { border: 0; border-radius: 0; background: var(--panel); }
+.seg button + button { border-left: 1px solid var(--rule); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--page); }
+.zoom { display: inline-flex; gap: 6px; margin-left: auto; }
+.zoom button { min-width: 36px; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; color: var(--ink-2); font-size: 13px; }
+.legend .key { display: inline-flex; align-items: center; gap: 8px; }
+.legend svg { display: block; overflow: visible; }
+
+.main { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 18px; align-items: start; }
+@media (max-width: 900px) { .main { grid-template-columns: minmax(0, 1fr); } }
+.plate { position: relative; background: var(--plate); border-radius: 10px; overflow: hidden; touch-action: none; }
+#map { display: block; width: 100%; height: auto; cursor: grab; user-select: none; }
+#map.dragging { cursor: grabbing; }
+.grat { stroke: var(--grid); stroke-width: 1; fill: none; }
+.grat-label { fill: var(--muted); font: 11px var(--font-label); }
+.region { fill: var(--muted); opacity: .55; font: 600 11px var(--font-label); letter-spacing: .32em; }
+.edge { fill: none; stroke-linecap: round; transition: opacity .15s; }
+.edge.high { stroke: var(--high); }
+.edge.medium { stroke: var(--medium); stroke-dasharray: 5 4; }
+.edge.kab { stroke: var(--kab); }
+.edge.kab.medium-k { stroke-dasharray: 4 3; }
+.arrow.high { fill: var(--high); } .arrow.medium { fill: var(--medium); } .arrow.kab { fill: var(--kab); }
+.member { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 1 3; fill: none; opacity: .8; }
+.hit { fill: none; stroke: transparent; pointer-events: stroke; cursor: pointer; }
+.node { fill: var(--node); stroke: var(--ring); stroke-width: 2; cursor: pointer; }
+.node.sel { stroke: var(--focus); stroke-width: 2.5; }
+.knode { fill: var(--kab); stroke: var(--ring); stroke-width: 1.5; cursor: pointer; }
+.knode.sel { stroke: var(--focus); stroke-width: 2.5; }
+.nlabel { fill: var(--ink); font: 500 11.5px var(--font-label); paint-order: stroke; stroke: var(--plate); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.klabel { fill: var(--kab-ink); font: 500 10.5px var(--font-label); paint-order: stroke; stroke: var(--plate); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.dim { opacity: .07; }
+@media (prefers-reduced-motion: reduce) { .edge { transition: none; } }
+
+.tip { position: absolute; pointer-events: none; background: var(--panel); color: var(--ink); border: 1px solid var(--rule);
+  border-radius: 8px; padding: 8px 10px; font-size: 13px; line-height: 1.4; max-width: 280px; box-shadow: 0 6px 20px rgba(0,0,0,.14); z-index: 2; }
+.tip .v { font-size: 16px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.tip .m { color: var(--ink-2); }
+.tip ul { margin: 4px 0 0; padding-left: 16px; color: var(--ink-2); }
+.hint { position: absolute; left: 10px; bottom: 8px; font-size: 11px; color: var(--muted); }
+
+aside { background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+aside h2 { font-size: 16px; margin: 0; font-weight: 600; text-wrap: balance; }
+aside h3 { font-size: 12px; margin: 0; color: var(--muted); font-weight: 500; letter-spacing: .06em; text-transform: uppercase; }
+.sub { color: var(--ink-2); margin: 0; font-size: 13px; }
+.rows { display: flex; flex-direction: column; gap: 7px; margin: 0; padding: 0; list-style: none; }
+.row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; font-size: 13px; }
+.row .n { overflow-wrap: anywhere; }
+.row .val { font-variant-numeric: tabular-nums; color: var(--ink-2); text-align: right; }
+.row .bar { grid-column: 1 / -1; height: 4px; background: var(--grid); border-radius: 2px; overflow: hidden; }
+.row .bar i { display: block; height: 100%; background: var(--bar); border-radius: 0 2px 2px 0; }
+.row .tag { font-size: 11px; color: var(--muted); margin-left: 4px; }
+.row .det { grid-column: 1 / -1; color: var(--ink-2); font-size: 12px; }
+.empty { color: var(--muted); font-size: 13px; margin: 0; }
+
+.notes { color: var(--ink-2); font-size: 13px; max-width: 82ch; display: flex; flex-direction: column; gap: 6px; }
+.notes p { margin: 0; }
+details { border-top: 1px solid var(--rule); padding-top: 12px; }
+summary { cursor: pointer; font-weight: 500; }
+.tablewrap { overflow-x: auto; margin-top: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+th { color: var(--muted); font-weight: 500; font-size: 12px; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Indonesia trade network · province layer (BPS 2024) + kabupaten/kota layer</div>
+    <h1>Trade flows between provinces and between kabupaten/kota</h1>
+    <p class="lede">The province level shows each province's three largest trading partners in 2024 (BPS), sized by rupiah value. The kabupaten/kota level shows documented commodity supply links from official tables and government news. Each kab/kota is linked to its own province by a dotted line. Values are never moved between levels.</p>
+    <ul class="facts" id="facts"></ul>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lbl-level">Level</span>
+      <div class="seg" role="group" aria-labelledby="lbl-level">
+        <button type="button" data-level="both" aria-pressed="true">Both</button>
+        <button type="button" data-level="prov" aria-pressed="false">Provinces</button>
+        <button type="button" data-level="kab" aria-pressed="false">Kab/kota</button>
+      </div>
+    </div>
+    <div class="ctl"><span id="lbl-conf">Evidence</span>
+      <div class="seg" role="group" aria-labelledby="lbl-conf">
+        <button type="button" id="conf-all" aria-pressed="true">All flows</button>
+        <button type="button" id="conf-high" aria-pressed="false">High confidence only</button>
+      </div>
+    </div>
+    <label class="ctl"><span>Minimum province value</span>
+      <select id="minv">
+        <option value="0">Any value</option>
+        <option value="100">Rp 100 bn and up</option>
+        <option value="1000">Rp 1 tn and up</option>
+        <option value="10000">Rp 10 tn and up</option>
+      </select>
+    </label>
+    <label class="ctl"><span>Region</span>
+      <select id="prov"></select>
+    </label>
+    <div class="ctl"><span id="lbl-dir">Direction</span>
+      <div class="seg" role="group" aria-labelledby="lbl-dir">
+        <button type="button" data-dir="both" aria-pressed="true">Both</button>
+        <button type="button" data-dir="in" aria-pressed="false">Buys from</button>
+        <button type="button" data-dir="out" aria-pressed="false">Sells to</button>
+      </div>
+    </div>
+    <div class="zoom">
+      <button type="button" id="zin" aria-label="Zoom in">+</button>
+      <button type="button" id="zout" aria-label="Zoom out">−</button>
+      <button type="button" id="zjava">Java</button>
+      <button type="button" id="zreset">Whole country</button>
+    </div>
+  </div>
+
+  <div class="legend" id="legend"></div>
+
+  <div class="main">
+    <div class="plate" id="plate">
+      <svg id="map" role="img" aria-label="Map of trade flows in Indonesia at province and kabupaten/kota level"></svg>
+      <div class="tip" id="tip" hidden></div>
+      <div class="hint">Scroll or use the buttons to zoom · drag to pan · click a node · kab/kota names appear when zoomed in</div>
+    </div>
+    <aside id="panel" aria-live="polite"></aside>
+  </div>
+
+  <div class="notes">
+    <p><b>How to read it.</b> Province arrows show only each province's top three partners, so a missing arrow means "not in the top three", not zero trade. Kab/kota arrows show documented supply links. Most have no volume, because the sources give one combined total for several origins. Never compare rupiah (province) with tonnes (kab/kota).</p>
+    <p><b>Evidence.</b> Province level: solid blue arrows were printed by both provinces with the same value; dashed orange arrows were printed by one province only. Kab/kota level: solid green arrows come from an official data table (High); dashed green arrows come from official news text (Medium). <span id="reviewnote"></span> Province points sit at provincial capitals, nudged apart around Jakarta. Kab/kota points come from OpenStreetMap, with two placed by hand at their seat of government.</p>
+  </div>
+
+  <details>
+    <summary id="tablesum">Province flows as a table</summary>
+    <div class="tablewrap"><table id="table"></table></div>
+  </details>
+  <details>
+    <summary id="ktablesum">Kab/kota flows as a table</summary>
+    <div class="tablewrap"><table id="ktable"></table></div>
+  </details>
+</div>
+
+<script>
+const DATA = /*__DATA__*/null;
+const N = new Map(DATA.nodes.map(n => [n.id, { ...n, level: 'prov' }]));
+DATA.knodes.forEach(n => N.set(n.id, { ...n, level: 'kab' }));
+const E = DATA.edges, KE = DATA.kedges;
+const $ = id => document.getElementById(id);
+const svg = $('map'), plate = $('plate'), tip = $('tip'), panel = $('panel');
+const LON0 = 94.3, LON1 = 141.6, LAT0 = 6.6, LAT1 = -11.2;
+const state = { level: 'both', conf: 'all', minv: 0, sel: '', dir: 'both', k: 1, tx: 0, ty: 0 };
+
+function fmt(v) {
+  if (v >= 1000) return 'Rp ' + (v / 1000).toLocaleString('en-US', { maximumFractionDigits: 2, minimumFractionDigits: 2 }) + ' tn';
+  if (v >= 1) return 'Rp ' + v.toLocaleString('en-US', { maximumFractionDigits: 2, minimumFractionDigits: 2 }) + ' bn';
+  return 'Rp ' + Math.round(v * 1000).toLocaleString('en-US') + ' mn';
+}
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const showProv = () => state.level !== 'kab';
+const showKab = () => state.level !== 'prov';
+
+const vmin = Math.min(...E.map(e => e.v)), vmax = Math.max(...E.map(e => e.v));
+const L0 = Math.log10(vmin), L1 = Math.log10(vmax);
+const width = v => 0.6 + 4.8 * Math.pow((Math.log10(v) - L0) / (L1 - L0), 1.8);
+const tot = new Map(DATA.nodes.map(n => [n.id, 0]));
+E.forEach(e => { tot.set(e.s, tot.get(e.s) + e.v); tot.set(e.t, tot.get(e.t) + e.v); });
+const tmax = Math.max(...tot.values());
+const radius = id => N.get(id).level === 'kab' ? 4.5 : 3.5 + 10 * Math.sqrt(tot.get(id) / tmax);
+
+let W = 1000, H = 400, S = 1, OX = 0, OY = 0;
+function layout() {
+  W = Math.max(320, plate.clientWidth);
+  H = Math.round(Math.max(300, Math.min(W / 2.45, 620)));
+  S = Math.min(W / (LON1 - LON0), H / (LAT0 - LAT1));
+  OX = (W - S * (LON1 - LON0)) / 2; OY = (H - S * (LAT0 - LAT1)) / 2;
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.setAttribute('height', H);
+}
+const px = lon => (OX + (lon - LON0) * S) * state.k + state.tx;
+const py = lat => (OY + (LAT0 - lat) * S) * state.k + state.ty;
+
+const visible = e => (state.conf !== 'high' || e.conf === 'High') && e.v >= state.minv;
+const kvisible = e => state.conf !== 'high' || e.conf === 'High';
+const provOf = id => N.get(id).level === 'kab' ? N.get(id).prov : id;
+function incident(e) {     // works for province and kab/kota edges
+  if (!state.sel) return true;
+  const sel = state.sel, selKab = N.get(sel).level === 'kab';
+  const match = id => selKab ? id === sel : provOf(id) === sel;
+  if (state.dir === 'in') return match(e.t);
+  if (state.dir === 'out') return match(e.s);
+  return match(e.s) || match(e.t);
+}
+
+function geom(e, bend) {
+  const a = N.get(e.s), b = N.get(e.t);
+  const x1 = px(a.lon), y1 = py(a.lat), x2 = px(b.lon), y2 = py(b.lat);
+  const dx = x2 - x1, dy = y2 - y1;
+  const cx = (x1 + x2) / 2 - dy * bend, cy = (y1 + y2) / 2 + dx * bend;
+  const ra = radius(e.s) + 2, rb = radius(e.t) + 3;
+  const ux1 = cx - x1, uy1 = cy - y1, l1 = Math.hypot(ux1, uy1) || 1;
+  const ux2 = x2 - cx, uy2 = y2 - cy, l2 = Math.hypot(ux2, uy2) || 1;
+  return { sx: x1 + ux1 / l1 * ra, sy: y1 + uy1 / l1 * ra, cx, cy, ex: x2 - ux2 / l2 * rb, ey: y2 - uy2 / l2 * rb, ux: ux2 / l2, uy: uy2 / l2 };
+}
+function arrowSvg(g, w, cls, op, extra, hitAttr) {
+  const d = `M${g.sx.toFixed(1)},${g.sy.toFixed(1)} Q${g.cx.toFixed(1)},${g.cy.toFixed(1)} ${g.ex.toFixed(1)},${g.ey.toFixed(1)}`;
+  const ah = 4 + w * 0.8, hw = ah * 0.55, bx = g.ex - g.ux * ah, by = g.ey - g.uy * ah;
+  const tri = `${g.ex.toFixed(1)},${g.ey.toFixed(1)} ${(bx - g.uy * hw).toFixed(1)},${(by + g.ux * hw).toFixed(1)} ${(bx + g.uy * hw).toFixed(1)},${(by - g.ux * hw).toFixed(1)}`;
+  const arrowCls = cls.split(' ')[0];
+  return `<g class="${extra}"><path class="edge ${cls}" d="${d}" stroke-width="${w.toFixed(2)}" stroke-opacity="${op}"/>` +
+    `<polygon class="arrow ${arrowCls}" points="${tri}" fill-opacity="${Math.min(1, op + 0.15)}"/>` +
+    `<path class="hit" d="${d}" stroke-width="${Math.max(12, w + 8)}" ${hitAttr}/></g>`;
+}
+
+function render() {
+  const parts = [];
+  for (let lon = 95; lon <= 140; lon += 5) {
+    const x = px(lon);
+    parts.push(`<line class="grat" x1="${x}" y1="0" x2="${x}" y2="${H}"/><text class="grat-label" x="${x + 3}" y="14">${lon}°E</text>`);
+  }
+  for (let lat = 5; lat >= -10; lat -= 5) {
+    const y = py(lat);
+    parts.push(`<line class="grat" x1="0" y1="${y}" x2="${W}" y2="${y}"${lat === 0 ? ' stroke-dasharray="2 4"' : ''}/>` +
+      `<text class="grat-label" x="${W - 6}" y="${y - 4}" text-anchor="end">${lat === 0 ? 'Equator' : Math.abs(lat) + '°' + (lat > 0 ? 'N' : 'S')}</text>`);
+  }
+  DATA.regions.forEach(r => parts.push(`<text class="region" x="${px(r.lon)}" y="${py(r.lat)}" text-anchor="middle">${r.name}</text>`));
+
+  const shown = showProv() ? E.filter(visible).sort((a, b) => (a.conf === 'High') - (b.conf === 'High') || b.v - a.v) : [];
+  const kshown = showKab() ? KE.filter(kvisible) : [];
+
+  // membership links (both levels visible)
+  if (showProv() && showKab()) DATA.knodes.forEach(n => {
+    const p = N.get(n.prov);
+    const dim = state.sel && provOf(n.id) !== provOf(state.sel) ? ' dim' : '';
+    parts.push(`<line class="member${dim}" x1="${px(n.lon)}" y1="${py(n.lat)}" x2="${px(p.lon)}" y2="${py(p.lat)}"/>`);
+  });
+  shown.forEach(e => {
+    const cls = e.conf === 'High' ? 'high' : 'medium';
+    const both = state.level === 'both' && !state.sel;   // fade province arrows so kab/kota links read on top
+    const op = cls === 'high' ? (both ? 0.55 : 0.85) : (both ? 0.22 : 0.42);
+    parts.push(arrowSvg(geom(e, 0.18), width(e.v), cls, op, incident(e) ? '' : 'dim', `data-e="${e.id}"`));
+  });
+  kshown.forEach(e => {
+    parts.push(arrowSvg(geom(e, 0.12), 1.4 + Math.min(1.6, 0.3 * e.items.length), 'kab' + (e.conf === 'High' ? '' : ' medium-k'), 0.9,
+      incident(e) ? '' : 'dim', `data-k="${e.id}"`));
+  });
+
+  const activeIds = new Set();
+  [...shown, ...kshown].forEach(e => { if (incident(e)) { activeIds.add(e.s); activeIds.add(e.t); } });
+  const nodeDim = id => state.sel && id !== state.sel && !activeIds.has(id) ? ' dim' : '';
+  const label = (n, x, y, r, cls) => {
+    const o = r + 4, p = n.lp || 'r';
+    let lx = x + o, ly = y + 4, anc = 'start';
+    if (p === 'l') { lx = x - o; anc = 'end'; }
+    if (p === 't') { lx = x; ly = y - o - 2; anc = 'middle'; }
+    if (p === 'b') { lx = x; ly = y + o + 10; anc = 'middle'; }
+    if (p === 'bl') { lx = x - o * .6; ly = y + o + 8; anc = 'end'; }
+    if (p === 'br') { lx = x + o * .6; ly = y + o + 8; anc = 'start'; }
+    return `<text class="${cls}${nodeDim(n.id)}" x="${lx}" y="${ly}" text-anchor="${anc}">${esc(n.short)}</text>`;
+  };
+  if (showProv()) DATA.nodes.forEach(n => {
+    const x = px(n.lon), y = py(n.lat), r = radius(n.id);
+    parts.push(`<circle class="node${state.sel === n.id ? ' sel' : ''}${nodeDim(n.id)}" cx="${x}" cy="${y}" r="${r}" data-n="${n.id}" tabindex="0" role="button" aria-label="${esc(n.name)}"/>`);
+    parts.push(label(n, x, y, r, 'nlabel'));
+  });
+  if (showKab()) DATA.knodes.forEach(n => {
+    const x = px(n.lon), y = py(n.lat), h = 4.5;
+    parts.push(`<rect class="knode${state.sel === n.id ? ' sel' : ''}${nodeDim(n.id)}" x="${x - h}" y="${y - h}" width="${2 * h}" height="${2 * h}" rx="1.5" data-n="${n.id}" tabindex="0" role="button" aria-label="${esc(n.name)}"/>`);
+    if (state.k >= 2.5 || state.level === 'kab' && state.k >= 1.8 || state.sel === n.id) parts.push(label({ ...n, lp: 'r' }, x, y, h, 'klabel'));
+  });
+  svg.innerHTML = parts.join('');
+  renderPanel(shown, kshown);
+  renderTables(shown, kshown);
+}
+
+function reporterText(e) {
+  return e.reported.map(r => r.map === 'pembelian'
+    ? `${N.get(e.t).name} (purchases map, PDF p.${r.page})`
+    : `${N.get(e.s).name} (sales map, PDF p.${r.page})`).join('; ');
+}
+const itemText = it => `${esc(it.c)} · ${it.y}${it.vol != null ? ' · ' + it.vol + ' ' + esc(it.unit) : ''} · ${it.conf === 'High' ? 'official table' : 'news text'}`;
+
+function rowsHtml(list, labelOf, max) {
+  if (!list.length) return '<p class="empty">No flows match the current filters.</p>';
+  return '<ul class="rows">' + list.map(e => `<li class="row"><span class="n">${labelOf(e)}${e.conf === 'High' ? '' : '<span class="tag">one side</span>'}</span>` +
+    `<span class="val">${fmt(e.v)}</span><span class="bar"><i style="width:${Math.max(1.5, 100 * e.v / max).toFixed(1)}%"></i></span></li>`).join('') + '</ul>';
+}
+function krowsHtml(list, labelOf) {
+  if (!list.length) return '<p class="empty">No documented kab/kota links.</p>';
+  return '<ul class="rows">' + list.map(e => `<li class="row"><span class="n">${labelOf(e)}</span><span class="val">${e.items.length} item${e.items.length > 1 ? 's' : ''}</span>` +
+    `<span class="det">${e.items.map(itemText).join('<br>')}</span></li>`).join('') + '</ul>';
+}
+
+function renderPanel(shown, kshown) {
+  if (!state.sel) {
+    let h = '';
+    if (showProv()) {
+      const top = shown.slice().sort((a, b) => b.v - a.v).slice(0, 8);
+      h += `<h2>Largest province flows</h2>` + rowsHtml(top, e => `${esc(N.get(e.s).short)} → ${esc(N.get(e.t).short)}`, top.length ? top[0].v : 1);
+    }
+    if (showKab()) {
+      const hubs = new Map();
+      kshown.forEach(e => hubs.set(e.t, (hubs.get(e.t) || 0) + 1));
+      const list = [...hubs].sort((a, b) => b[1] - a[1]).slice(0, 6);
+      h += `<h2>Kab/kota receiving the most links</h2><ul class="rows">` + list.map(([id, c]) =>
+        `<li class="row"><span class="n">${esc(N.get(id).name)}</span><span class="val">${c} supplying kab/kota</span></li>`).join('') + '</ul>';
+    }
+    panel.innerHTML = h + `<p class="sub">Click a province or kab/kota on the map to see its partners.</p>`;
+    return;
+  }
+  const n = N.get(state.sel);
+  let h;
+  if (n.level === 'kab') {
+    const ins = kshown.filter(e => e.t === n.id), outs = kshown.filter(e => e.s === n.id);
+    h = `<h2>${esc(n.name)}</h2><p class="sub">Kabupaten/kota · part of ${esc(N.get(n.prov).name)}</p>`;
+    if (state.dir !== 'out') h += `<h3>Supplied by</h3>` + krowsHtml(ins, e => esc(N.get(e.s).name));
+    if (state.dir !== 'in') h += `<h3>Supplies</h3>` + krowsHtml(outs, e => esc(N.get(e.t).name));
+  } else {
+    const ins = shown.filter(e => e.t === n.id), outs = shown.filter(e => e.s === n.id);
+    const max = Math.max(1e-9, ...ins.map(e => e.v), ...outs.map(e => e.v));
+    const sum = l => l.reduce((a, e) => a + e.v, 0);
+    h = `<h2>${esc(n.name)}</h2><p class="sub">${esc(n.island)} · total purchases ${n.buy ? fmt(n.buy) : 'not available'} (BPS Lampiran 2)</p>`;
+    if (showProv()) {
+      if (state.dir !== 'out') h += `<h3>Buys from · ${fmt(sum(ins))} mapped</h3>` + rowsHtml(ins.sort((a, b) => b.v - a.v), e => esc(N.get(e.s).name), max);
+      if (state.dir !== 'in') h += `<h3>Sells to · ${fmt(sum(outs))} mapped</h3>` + rowsHtml(outs.sort((a, b) => b.v - a.v), e => esc(N.get(e.t).name), max);
+    }
+    const members = DATA.knodes.filter(k => k.prov === n.id);
+    if (showKab()) h += `<h3>Kab/kota in this network</h3>` + (members.length
+      ? '<ul class="rows">' + members.map(k => `<li class="row"><span class="n">${esc(k.name)}</span></li>`).join('') + '</ul>'
+      : '<p class="empty">None of its kab/kota have documented commodity links.</p>');
+  }
+  panel.innerHTML = h + `<button type="button" id="clearsel">Clear selection</button>`;
+  $('clearsel').onclick = () => select('');
+}
+
+function renderTables(shown, kshown) {
+  $('tablesum').textContent = `Province flows as a table (${shown.length} shown)`;
+  $('table').innerHTML = '<thead><tr><th>Seller (origin)</th><th>Buyer (destination)</th><th style="text-align:right">Value, 2024</th><th>Evidence</th><th>Reported by</th></tr></thead><tbody>' +
+    shown.slice().sort((a, b) => b.v - a.v).map(e => `<tr><td>${esc(N.get(e.s).name)}</td><td>${esc(N.get(e.t).name)}</td><td class="num">${fmt(e.v)}</td>` +
+      `<td>${e.conf === 'High' ? 'Both sides' : 'One side'}</td><td>${esc(reporterText(e))}</td></tr>`).join('') + '</tbody>';
+  const rows = kshown.flatMap(e => e.items.map(it => ({ e, it })));
+  $('ktablesum').textContent = `Kab/kota flows as a table (${rows.length} commodity edges shown)`;
+  $('ktable').innerHTML = '<thead><tr><th>Edge</th><th>Origin</th><th>Destination</th><th>Commodity</th><th>Year</th><th style="text-align:right">Volume</th><th>Evidence</th></tr></thead><tbody>' +
+    rows.map(({ e, it }) => `<tr><td>${it.eid}</td><td>${esc(N.get(e.s).name)}</td><td>${esc(N.get(e.t).name)}</td><td>${esc(it.c)}</td><td>${it.y}</td>` +
+      `<td class="num">${it.vol != null ? it.vol + ' ' + esc(it.unit) : '–'}</td><td>${it.conf === 'High' ? 'Official table' : 'News text'}</td></tr>`).join('') + '</tbody>';
+}
+
+function legend() {
+  const line = (cls, dash) => `<svg width="34" height="10"><line x1="1" y1="5" x2="27" y2="5" stroke="var(--${cls})" stroke-width="3" ${dash ? 'stroke-dasharray="5 4"' : ''} stroke-linecap="round"/><polygon points="33,5 26,1.5 26,8.5" fill="var(--${cls})"/></svg>`;
+  const ws = [1, 100, 10000, 100000].map(v => `<span class="key"><svg width="26" height="10"><line x1="1" y1="5" x2="25" y2="5" stroke="var(--ink-2)" stroke-width="${width(v).toFixed(2)}" stroke-linecap="round"/></svg>${fmt(v).replace('.00', '')}</span>`).join('');
+  $('legend').innerHTML =
+    `<span class="key"><svg width="22" height="22"><circle cx="11" cy="11" r="8" fill="var(--node)"/></svg>Province (size: mapped flows)</span>` +
+    `<span class="key">${line('high', false)}Province flow, both sides</span><span class="key">${line('medium', true)}Province flow, one side</span>` + ws +
+    `<span class="key"><svg width="14" height="14"><rect x="2" y="2" width="10" height="10" rx="1.5" fill="var(--kab)"/></svg>Kab/kota</span>` +
+    `<span class="key">${line('kab', false)}Kab/kota link, official table</span><span class="key">${line('kab', true)}Kab/kota link, news text</span>` +
+    `<span class="key"><svg width="30" height="10"><line x1="1" y1="5" x2="29" y2="5" stroke="var(--muted)" stroke-dasharray="1 3"/></svg>Part of province</span>`;
+}
+
+function facts() {
+  const high = E.filter(e => e.conf === 'High').length;
+  const kitems = KE.reduce((a, e) => a + e.items.length, 0);
+  $('facts').innerHTML = `<li><b>${DATA.nodes.length}</b>provinces</li><li><b>${E.length}</b>province flows (${high} confirmed by both sides)</li>` +
+    `<li><b>${DATA.knodes.length}</b>kab/kota</li><li><b>${kitems}</b>kab/kota commodity edges</li><li><b>${DATA.knodes.length}</b>part-of links</li>`;
+  $('reviewnote').textContent = `${DATA.review} province pairs are left out because the two provinces disagree or the box looks like a publication error.`;
+}
+
+// ---- interaction
+function select(id) { state.sel = id; $('prov').value = id; tip.hidden = true; render(); }
+function showTip(html, evt) {
+  tip.innerHTML = html; tip.hidden = false;
+  const r = plate.getBoundingClientRect();
+  let x = evt.clientX - r.left + 14, y = evt.clientY - r.top + 14;
+  const tw = tip.offsetWidth, th = tip.offsetHeight;
+  if (x + tw > r.width - 6) x = evt.clientX - r.left - tw - 14;
+  if (y + th > r.height - 6) y = evt.clientY - r.top - th - 14;
+  tip.style.left = Math.max(6, x) + 'px'; tip.style.top = Math.max(6, y) + 'px';
+}
+svg.addEventListener('pointermove', evt => {
+  if (drag) return;
+  const t = evt.target, ds = t.dataset || {};
+  if (ds.e) {
+    const e = E.find(x => x.id === ds.e);
+    showTip(`<div><b>${esc(N.get(e.s).name)} → ${esc(N.get(e.t).name)}</b></div><div class="v">${fmt(e.v)}</div>` +
+      `<div class="m">${e.conf === 'High' ? 'Confirmed by both provinces' : 'Printed by one province only'}</div>` +
+      `<div class="m">Reported by ${esc(reporterText(e))}</div>`, evt);
+  } else if (ds.k) {
+    const e = KE.find(x => x.id === ds.k);
+    showTip(`<div><b>${esc(N.get(e.s).name)} → ${esc(N.get(e.t).name)}</b></div><ul>${e.items.map(it => `<li>${itemText(it)}</li>`).join('')}</ul>`, evt);
+  } else if (ds.n) {
+    const n = N.get(ds.n);
+    if (n.level === 'kab') {
+      const ins = KE.filter(e => e.t === n.id && kvisible(e)).length, outs = KE.filter(e => e.s === n.id && kvisible(e)).length;
+      showTip(`<div><b>${esc(n.name)}</b></div><div class="m">Part of ${esc(N.get(n.prov).name)}</div><div class="m">${ins} supplying · ${outs} supplied</div>`, evt);
+    } else {
+      const ins = E.filter(e => e.t === n.id && visible(e)).length, outs = E.filter(e => e.s === n.id && visible(e)).length;
+      showTip(`<div><b>${esc(n.name)}</b></div><div class="m">${esc(n.island)}</div><div class="m">${ins} supplying provinces · ${outs} buying provinces</div>`, evt);
+    }
+  } else tip.hidden = true;
+});
+svg.addEventListener('pointerleave', () => { tip.hidden = true; });
+svg.addEventListener('click', evt => {
+  if (moved) return;
+  const ds = evt.target.dataset || {};
+  if (ds.n) select(state.sel === ds.n ? '' : ds.n);
+  else if (ds.e) select(E.find(x => x.id === ds.e).t);
+  else if (ds.k) select(KE.find(x => x.id === ds.k).t);
+});
+svg.addEventListener('keydown', evt => {
+  const ds = evt.target.dataset || {};
+  if ((evt.key === 'Enter' || evt.key === ' ') && ds.n) { evt.preventDefault(); select(state.sel === ds.n ? '' : ds.n); }
+});
+
+function zoomAt(f, cx, cy) {
+  const k = Math.min(10, Math.max(1, state.k * f)), real = k / state.k;
+  state.tx = cx - (cx - state.tx) * real; state.ty = cy - (cy - state.ty) * real; state.k = k;
+  clamp(); render();
+}
+function clamp() {
+  if (state.k === 1) { state.tx = 0; state.ty = 0; return; }
+  state.tx = Math.min(0, Math.max(W - W * state.k, state.tx));
+  state.ty = Math.min(0, Math.max(H - H * state.k, state.ty));
+}
+function toSvg(evt) { const r = svg.getBoundingClientRect(); return [(evt.clientX - r.left) * W / r.width, (evt.clientY - r.top) * H / r.height]; }
+svg.addEventListener('wheel', evt => { evt.preventDefault(); const [x, y] = toSvg(evt); zoomAt(evt.deltaY < 0 ? 1.25 : 0.8, x, y); }, { passive: false });
+let drag = null, moved = false;
+svg.addEventListener('pointerdown', evt => { drag = { p: toSvg(evt), tx: state.tx, ty: state.ty }; moved = false; });
+window.addEventListener('pointermove', evt => {
+  if (!drag) return;
+  const [x, y] = toSvg(evt);
+  if (Math.hypot(x - drag.p[0], y - drag.p[1]) > 4) { moved = true; svg.classList.add('dragging'); }
+  if (moved) { state.tx = drag.tx + x - drag.p[0]; state.ty = drag.ty + y - drag.p[1]; clamp(); render(); }
+});
+window.addEventListener('pointerup', () => { drag = null; svg.classList.remove('dragging'); setTimeout(() => { moved = false; }, 0); });
+$('zin').onclick = () => zoomAt(1.4, W / 2, H / 2);
+$('zout').onclick = () => zoomAt(1 / 1.4, W / 2, H / 2);
+$('zreset').onclick = () => { state.k = 1; clamp(); render(); };
+$('zjava').onclick = () => {
+  state.k = Math.min(10, W / ((116.5 - 104.8) * S));
+  const cx = OX + (110.6 - LON0) * S, cy = OY + (LAT0 - (-6.9)) * S;
+  state.tx = W / 2 - cx * state.k; state.ty = H / 2 - cy * state.k; clamp(); render();
+};
+
+const press = (sel, btn) => document.querySelectorAll(sel).forEach(x => x.setAttribute('aria-pressed', String(x === btn)));
+document.querySelectorAll('[data-level]').forEach(b => b.onclick = () => {
+  state.level = b.dataset.level; press('[data-level]', b);
+  if (state.sel && ((state.level === 'prov' && N.get(state.sel).level === 'kab') || (state.level === 'kab' && N.get(state.sel).level === 'prov'))) state.sel = '';
+  $('prov').value = state.sel; render();
+});
+$('conf-all').onclick = () => { state.conf = 'all'; press('#conf-all,#conf-high', $('conf-all')); render(); };
+$('conf-high').onclick = () => { state.conf = 'high'; press('#conf-all,#conf-high', $('conf-high')); render(); };
+$('minv').onchange = evt => { state.minv = +evt.target.value; render(); };
+const provSel = $('prov');
+provSel.innerHTML = '<option value="">No selection</option><optgroup label="Provinces">' +
+  [...DATA.nodes].sort((a, b) => a.name.localeCompare(b.name)).map(n => `<option value="${n.id}">${esc(n.name)}</option>`).join('') +
+  '</optgroup><optgroup label="Kabupaten/kota">' +
+  [...DATA.knodes].sort((a, b) => a.name.localeCompare(b.name)).map(n => `<option value="${n.id}">${esc(n.name)}</option>`).join('') + '</optgroup>';
+provSel.onchange = evt => {
+  const id = evt.target.value;
+  if (id && N.get(id).level === 'kab' && state.level === 'prov') press('[data-level]', document.querySelector('[data-level="both"]')), state.level = 'both';
+  if (id && N.get(id).level === 'prov' && state.level === 'kab') press('[data-level]', document.querySelector('[data-level="both"]')), state.level = 'both';
+  select(id);
+};
+document.querySelectorAll('[data-dir]').forEach(b => b.onclick = () => { state.dir = b.dataset.dir; press('[data-dir]', b); render(); });
+let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { layout(); clamp(); render(); }, 120); });
+
+legend(); facts(); layout(); render();
+</script>

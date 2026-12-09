@@ -25,8 +25,9 @@ DOCUMENTS = [
     ("S07_permenhub_tollaut", "permenhub-no-pm-5-tahun-2024.pdf", "https://peraturan.go.id/files/permenhub-no-pm-5-tahun-2024.pdf"),
     ("S08_tollaut_trayek", "SK_trayek_tollaut_TA2024.pdf", "https://ppid.kemendagri.go.id/storage/dokumen/9I7J7j271BCk2Bn3olm22IDwXTE6d30swLRlIx6h.pdf"),
     ("S09_perintis_trayek", "SK_trayek_perintis_TA2023.pdf", "https://ppid.kemenhub.go.id/fileupload/informasi-berkala/20230512152206.SK_Jaringan_Trayek_Kapal_Perintis_Tahun_2023.pdf"),
-    ("S09_perintis_trayek", "KP_DJPL_693_2024_perintis_TA2025.pdf", "https://ppid.kemendagri.go.id/storage/dokumen/9Wi9OZXIJ1mzvL61FGwmtFSVZddnHjhbvDLeIe6A.pdf"),
-    ("S09_perintis_trayek", "ppid_kemendagri_qhDRp.pdf", "https://ppid.kemendagri.go.id/storage/dokumen/qhDRpPHGBemTunAVFAuX3rrlS8qMX2ko5YGFKNrQ.pdf"),
+    ("S09_perintis_trayek", "KP_DJPL_693_2024_perintis_TA2025.pdf", "https://ppid.kemendagri.go.id/storage/dokumen/qhDRpPHGBemTunAVFAuX3rrlS8qMX2ko5YGFKNrQ.pdf"),
+    # image-only scan (no text layer), toll-sea TA2025; downloaded but not transcribed
+    ("S08_tollaut_trayek", "KP_DJPL_702_2024_tollaut_TA2025_scan.pdf", "https://ppid.kemendagri.go.id/storage/dokumen/9Wi9OZXIJ1mzvL61FGwmtFSVZddnHjhbvDLeIe6A.pdf"),
     ("S10_barantin_pintu", "24KepDepKI6.pdf", "https://jdih.karantinaindonesia.go.id/storage/common/dokumen/24KepDepKI6.pdf"),
     ("S00_kode_wilayah", "wilayah_kepmendagri_2025.sql", "https://raw.githubusercontent.com/cahyadsn/wilayah/master/db/wilayah.sql"),
 ]

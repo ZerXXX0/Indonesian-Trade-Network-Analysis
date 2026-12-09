@@ -1,0 +1,751 @@
+edge_id,source,target,weight,weight_unit,timestamp,layer,directed,relation,commodity_code,commodity_name,trade_volume,volume_unit,trade_value_idr_billion,trips_per_year,passengers_per_year,vehicles_per_year,scheduled_voyages_per_year,stated_distance_nm,source_type,confidence,evidence_ref
+T0001,3210,3175,1,documented_flow,2016,trade_kabkota,True,supplies_commodity_to,HS2022:0703.10,Bawang merah,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0001
+T0002,3212,3175,1,documented_flow,2016,trade_kabkota,True,supplies_commodity_to,HS2022:0703.10,Bawang merah,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0002
+T0003,3307,3175,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:0709.60,Cabai,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0003
+T0004,3309,3175,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:0709.60,Cabai,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0004
+T0005,3321,3175,1,documented_flow,2016,trade_kabkota,True,supplies_commodity_to,HS2022:0703.10,Bawang merah,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0005
+T0006,3323,3175,1,documented_flow,2023,trade_kabkota,True,supplies_commodity_to,HS2022:0709.60,Cabai,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0006
+T0007,3323,3175,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:0709.60,Cabai,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0007
+T0008,3324,3175,1,documented_flow,2016,trade_kabkota,True,supplies_commodity_to,HS2022:0703.10,Bawang merah,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0008
+T0009,3329,3175,1,documented_flow,2016,trade_kabkota,True,supplies_commodity_to,HS2022:0703.10,Bawang merah,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0009
+T0010,3404,3175,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:0709.60,Cabai,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0010
+T0011,3508,3175,1,documented_flow,2016,trade_kabkota,True,supplies_commodity_to,HS2022:0703.10,Bawang merah,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0011
+T0012,3508,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:0207.1,Daging ayam ras,,,,,,,,,Table,High,edge_evidence.csv:T0012
+T0013,3508,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:03,Ikan,,,,,,,,,Table,High,edge_evidence.csv:T0013
+T0014,3509,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:1006.30,Beras,,,,,,,,,Table,High,edge_evidence.csv:T0014
+T0015,3509,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:03,Ikan,,,,,,,,,Table,Medium,edge_evidence.csv:T0015
+T0016,3510,3175,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:0709.60,Cabai,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0016
+T0017,3510,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:1006.30,Beras,,,,,,,,,Table,High,edge_evidence.csv:T0017
+T0018,3510,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:03,Ikan,,,,,,,,,Table,High,edge_evidence.csv:T0018
+T0019,3515,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:1006.30,Beras,,,,,,,,,Table,Medium,edge_evidence.csv:T0019
+T0020,3515,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:03,Ikan,,,,,,,,,Table,High,edge_evidence.csv:T0020
+T0021,3517,3175,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:0709.60,Cabai,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0021
+T0022,3518,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:0703.10,Bawang merah,,,,,,,,,Table,High,edge_evidence.csv:T0022
+T0023,3518,3578,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:0703.10,Bawang merah,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0023
+T0024,3518,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:0703.20,Bawang putih,,,,,,,,,Table,High,edge_evidence.csv:T0024
+T0025,3518,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:0201,Daging sapi,,,,,,,,,Table,High,edge_evidence.csv:T0025
+T0026,3522,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:1006.30,Beras,,,,,,,,,Table,High,edge_evidence.csv:T0026
+T0027,3522,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:0207.1,Daging ayam ras,,,,,,,,,Table,High,edge_evidence.csv:T0027
+T0028,3524,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:1006.30,Beras,,,,,,,,,Table,High,edge_evidence.csv:T0028
+T0029,3524,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:0207.1,Daging ayam ras,,,,,,,,,Table,High,edge_evidence.csv:T0029
+T0030,3525,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:0207.1,Daging ayam ras,,,,,,,,,Table,High,edge_evidence.csv:T0030
+T0031,3525,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:03,Ikan,,,,,,,,,Table,High,edge_evidence.csv:T0031
+T0032,3529,3578,1,documented_flow,2021,trade_kabkota,True,supplies_commodity_to,HS2022:03,Ikan,,,,,,,,,Table,High,edge_evidence.csv:T0032
+T0033,7171,7103,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:0703.10,Bawang merah,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0033
+T0034,7171,7103,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:0703.20,Bawang putih,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0034
+T0035,7171,7103,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:1006.30,Beras,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0035
+T0036,7171,7103,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:1701.99,Gula pasir,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0036
+T0037,7171,7103,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:15,Minyak goreng,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0037
+T0038,7171,7103,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:0407,Telur,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0038
+T0039,7171,7104,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:0703.10,Bawang merah,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0039
+T0040,7171,7104,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:0703.20,Bawang putih,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0040
+T0041,7171,7104,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:1006.30,Beras,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0041
+T0042,7171,7104,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:1701.99,Gula pasir,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0042
+T0043,7171,7104,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:15,Minyak goreng,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0043
+T0044,7171,7104,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:0407,Telur,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0044
+T0045,7171,7109,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:0703.10,Bawang merah,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0045
+T0046,7171,7109,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:0703.20,Bawang putih,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0046
+T0047,7171,7109,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:1006.30,Beras,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0047
+T0048,7171,7109,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:1701.99,Gula pasir,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0048
+T0049,7171,7109,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:15,Minyak goreng,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0049
+T0050,7171,7109,1,documented_flow,2025,trade_kabkota,True,supplies_commodity_to,HS2022:0407,Telur,,,,,,,,,Narrative text,Medium,edge_evidence.csv:T0050
+T0051,7371,6310,1,documented_flow,2026,trade_kabkota,True,supplies_commodity_to,HS2022:0703.10,Bawang merah,165.0,tonnes,,,,,,,Narrative text,Medium,edge_evidence.csv:T0051
+T0052,7371,6310,1,documented_flow,2026,trade_kabkota,True,supplies_commodity_to,HS2022:0709.60,Cabai,5.0,tonnes,,,,,,,Narrative text,Medium,edge_evidence.csv:T0052
+T0053,7371,6310,1,documented_flow,2026,trade_kabkota,True,supplies_commodity_to,HS2022:0709.60,Cabai merah,6.5,tonnes,,,,,,,Narrative text,Medium,edge_evidence.csv:T0053
+T0054,7371,6310,1,documented_flow,2026,trade_kabkota,True,supplies_commodity_to,HS2022:0704.90,Kubis/kol,1.6,tonnes,,,,,,,Narrative text,Medium,edge_evidence.csv:T0054
+T0055,7371,6310,1,documented_flow,2026,trade_kabkota,True,supplies_commodity_to,HS2022:0709.99,Labu siam,1.5,tonnes,,,,,,,Narrative text,Medium,edge_evidence.csv:T0055
+T0056,7371,6310,1,documented_flow,2026,trade_kabkota,True,supplies_commodity_to,HS2022:0804.50,Mangga,5.0,tonnes,,,,,,,Narrative text,Medium,edge_evidence.csv:T0056
+T0057,7371,6310,1,documented_flow,2026,trade_kabkota,True,supplies_commodity_to,HS2022:0702.00,Tomat,2.5,tonnes,,,,,,,Narrative text,Medium,edge_evidence.csv:T0057
+L0001,1110,1278,162.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,162.0,7163.0,1208.0,,72.0,Table (PDF),Medium,pdf p.171; T.6.16#5
+L0002,1201,1214,312.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,312.0,17919.0,4881.0,,105.0,Table (PDF),Medium,pdf p.169; T.6.15#23
+L0003,1201,1278,1224.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,1224.0,495985.0,50649.0,,86.0,Table (PDF),Medium,pdf p.169; T.6.15#22
+L0004,1202,1216,300.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,300.0,223.0,0.0,,6.0,Table (PDF),Medium,pdf p.171; T.6.16#9
+L0005,1202,1217,268.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,268.0,276.0,298.0,,,Table (PDF),Medium,pdf p.171; T.6.16#8
+L0006,1206,1211,300.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,300.0,2364.0,0.0,,6.2,Table (PDF),Medium,pdf p.171; T.6.16#10
+L0007,1212,1217,5790.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,5790.0,3200718.0,598151.0,,9.0,Table (PDF),Medium,pdf p.170;171; T.6.15#45;T.6.16#7
+L0008,1403,1410,17.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,17.0,508.0,101.0,,43.0,Table (PDF),Medium,pdf p.171; T.6.16#28
+L0009,1403,1472,8329.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,8329.0,399883.0,936120.0,,4.0,Table (PDF),Medium,pdf p.170; T.6.15#52
+L0010,1408,2102,124.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,124.0,50626.0,19501.0,,,Table (PDF),Medium,pdf p.170; T.6.15#63
+L0011,1410,1472,84.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,84.0,5091.0,133.0,,107.0,Table (PDF),Medium,pdf p.171; T.6.16#31
+L0012,1506,2104,0.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,0.0,0.0,0.0,,,Table (PDF),Medium,pdf p.171; T.6.16#27
+L0013,1801,3672,74752.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,74752.0,17121508.0,4550449.0,,17.0,Table (PDF),Medium,pdf p.169; T.6.15#1
+L0014,2101,2105,36.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,36.0,10600.0,322.0,,193.0,Table (PDF),Medium,pdf p.171; T.6.16#19
+L0015,2101,2171,8160.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,8160.0,1340756.0,1128058.0,,18.0,Table (PDF),Medium,pdf p.169; T.6.15#10
+L0016,2101,6101,44.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,44.0,5374.0,59.0,,97.0,Table (PDF),Medium,pdf p.171; T.6.16#25
+L0017,2102,2172,128.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,128.0,6510.0,784.0,,107.0,Table (PDF),Medium,pdf p.171; T.6.16#15
+L0018,2103,2105,32.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,32.0,4265.0,193.0,,98.0,Table (PDF),Medium,pdf p.171; T.6.16#20
+L0019,2103,6101,30.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,30.0,5608.0,38.0,,88.0,Table (PDF),Medium,pdf p.171; T.6.16#26
+L0020,2104,2171,0.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,0.0,0.0,0.0,,,Table (PDF),Medium,pdf p.171; T.6.16#17
+L0021,2104,2172,127.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,127.0,4620.0,780.0,,88.0,Table (PDF),Medium,pdf p.171; T.6.16#16
+L0022,3101,3172,0.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,0.0,0.0,0.0,,,Table (PDF),Medium,pdf p.171; T.6.16#35;T.6.16#37
+L0023,3510,5101,148705.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,148705.0,6176074.0,1970060.0,,5.0,Table (PDF),Medium,pdf p.169; T.6.15#3
+L0024,3512,3529,153.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,153.0,12704.0,1095.0,,38.0,Table (PDF),Medium,pdf p.172; T.6.16#39;T.6.16#41;T.6.16#43;T.6.16#45
+L0025,3524,6207,49.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,49.0,10088.0,834.0,,253.0,Table (PDF),Medium,pdf p.172; T.6.16#49
+L0026,3524,7311,20.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,20.0,119.0,212.0,,940.0,Table (PDF),Medium,pdf p.169;172; T.6.15#27;T.6.16#48
+L0027,3526,3578,868.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,868.0,1729446.0,323875.0,,3.0,Table (PDF),Medium,pdf p.169; T.6.15#2
+L0028,5105,5107,0.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,0.0,0.0,0.0,,10.0,Table (PDF),Medium,pdf p.170; T.6.15#50
+L0029,5107,5201,9469.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,9469.0,4230644.0,330234.0,,38.0,Table (PDF),Medium,pdf p.169; T.6.15#4
+L0030,5203,5207,28712.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,28712.0,3270456.0,1143291.0,,11.0,Table (PDF),Medium,pdf p.169; T.6.15#5
+L0031,5301,5304,0.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,0.0,0.0,0.0,,,Table (PDF),Medium,pdf p.172; T.6.16#75
+L0032,5301,5314,46.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,46.0,4042.0,5947.0,,,Table (PDF),Medium,pdf p.170; T.6.15#56
+L0033,5301,5371,984.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,984.0,102055.0,128621.0,,6.0,Table (PDF),Medium,pdf p.170; T.6.15#55
+L0034,5305,5306,72.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,72.0,22.0,0.0,,60.0,Table (PDF),Medium,pdf p.172; T.6.16#64
+L0035,5306,5307,103.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,103.0,0.0,0.0,,120.0,Table (PDF),Medium,pdf p.173; T.6.16#79
+L0036,5306,5313,356.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,356.0,1093.0,3503.0,,12.0,Table (PDF),Medium,pdf p.170;172; T.6.15#59;T.6.16#63
+L0037,5307,5316,98.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,98.0,0.0,0.0,,19.0,Table (PDF),Medium,pdf p.172; T.6.16#77
+L0038,5308,5320,28.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,28.0,941.0,18.0,,78.0,Table (PDF),Medium,pdf p.173; T.6.16#80
+L0039,5313,5371,144.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,144.0,36600.0,12286.0,,128.0,Table (PDF),Medium,pdf p.170; T.6.15#57
+L0040,5316,7301,31.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,31.0,828.0,153.0,,117.0,Table (PDF),Medium,pdf p.173; T.6.16#100
+L0041,6111,6112,372.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,372.0,162030.0,78784.0,,70.0,Table (PDF),Medium,pdf p.169; T.6.15#29
+L0042,6302,6310,32196.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,32196.0,4377392.0,2050147.0,,35.0,Table (PDF),Medium,pdf p.169; T.6.15#32
+L0043,6471,7271,384.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,384.0,22214.0,5822.0,,230.0,Table (PDF),Medium,pdf p.170; T.6.15#46
+L0044,6571,7204,42.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,42.0,1730.0,45.0,,260.0,Table (PDF),Medium,pdf p.172; T.6.16#60
+L0045,7103,7105,53.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,53.0,3.0,554.0,,157.0,Table (PDF),Medium,pdf p.174; T.6.16#130
+L0046,7103,7106,82.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,82.0,19.0,926.0,,117.0,Table (PDF),Medium,pdf p.174; T.6.16#133
+L0047,7103,7109,4.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,4.0,27.0,2.0,,60.0,Table (PDF),Medium,pdf p.174; T.6.16#138
+L0048,7104,7172,94.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,94.0,3193.0,9487.0,,212.0,Table (PDF),Medium,pdf p.170; T.6.15#61
+L0049,7106,7109,24.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,24.0,1571.0,79.0,,43.0,Table (PDF),Medium,pdf p.174; T.6.16#139
+L0050,7172,8203,108.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,108.0,11573.0,3364.0,,240.0,Table (PDF),Medium,pdf p.170; T.6.15#58
+L0051,7201,7207,492.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,492.0,122181.0,53542.0,,55.0,Table (PDF),Medium,pdf p.170; T.6.15#51
+L0052,7201,7211,130.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,130.0,3876.0,470.0,,77.0,Table (PDF),Medium,pdf p.173; T.6.16#102
+L0053,7207,7211,62.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,62.0,507.0,79.0,,10.0,Table (PDF),Medium,pdf p.173; T.6.16#103
+L0054,7208,7209,8.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,8.0,41.0,0.0,,115.0,Table (PDF),Medium,pdf p.173; T.6.16#106
+L0055,7209,7504,36.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,36.0,625.0,1.0,,45.0,Table (PDF),Medium,pdf p.173; T.6.16#110
+L0056,7209,7571,65.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,65.0,4144.0,39.0,,96.0,Table (PDF),Medium,pdf p.173; T.6.16#109
+L0057,7211,8208,86.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,86.0,5967.0,661.0,,75.0,Table (PDF),Medium,pdf p.174; T.6.16#127
+L0058,7308,7401,2126.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,2126.0,1212686.0,78804.0,,85.0,Table (PDF),Medium,pdf p.169; T.6.15#8
+L0059,7313,7408,1956.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,1956.0,580574.0,135454.0,,32.0,Table (PDF),Medium,pdf p.169; T.6.15#12
+L0060,7404,7407,416.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,416.0,5721.0,2293.0,,34.0,Table (PDF),Medium,pdf p.174; T.6.16#120;T.6.16#123
+L0061,7406,7414,142.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,142.0,2854.0,289.0,,14.0,Table (PDF),Medium,pdf p.173; T.6.16#116
+L0062,7406,7472,157.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,157.0,3572.0,362.0,,38.0,Table (PDF),Medium,pdf p.173; T.6.16#115
+L0063,7412,7471,464.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,464.0,56509.0,2139.0,,30.0,Table (PDF),Medium,pdf p.173; T.6.16#112
+L0064,7414,7472,362.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,362.0,4635.0,994.0,,8.0,Table (PDF),Medium,pdf p.174; T.6.16#122
+L0065,7415,7472,356.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,356.0,58.0,800.0,,7.0,Table (PDF),Medium,pdf p.173; T.6.16#113
+L0066,8101,8106,8729.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,8729.0,3471229.0,1166869.0,,5.0,Table (PDF),Medium,pdf p.169;175; T.6.15#14;T.6.16#179
+L0067,8101,8171,528.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,528.0,44076.0,29645.0,,17.0,Table (PDF),Medium,pdf p.170;175; T.6.15#65;T.6.16#177
+L0068,8101,9203,40.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,40.0,681.0,6.0,,176.0,Table (PDF),Medium,pdf p.176; T.6.16#225
+L0069,8104,8106,0.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,0.0,0.0,0.0,,36.0,Table (PDF),Medium,pdf p.175; T.6.16#173
+L0070,8104,8171,780.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,780.0,556611.0,130390.0,,85.0,Table (PDF),Medium,pdf p.169; T.6.15#15
+L0071,8104,8205,0.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,0.0,0.0,0.0,,75.0,Table (PDF),Medium,pdf p.175; T.6.16#170
+L0072,8105,8171,0.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,0.0,0.0,0.0,,170.0,Table (PDF),Medium,pdf p.175; T.6.16#189
+L0073,8105,8172,12.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,12.0,8.0,0.0,,57.0,Table (PDF),Medium,pdf p.176; T.6.16#199
+L0074,8106,8171,0.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,0.0,0.0,0.0,,90.0,Table (PDF),Medium,pdf p.175; T.6.16#176
+L0075,8109,8171,0.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,0.0,0.0,0.0,,70.0,Table (PDF),Medium,pdf p.175; T.6.16#183
+L0076,8201,8271,1920.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,1920.0,205855.0,65429.0,,12.0,Table (PDF),Medium,pdf p.170; T.6.15#39
+L0077,8203,8206,258.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,258.0,9720.0,1041.0,,42.0,Table (PDF),Medium,pdf p.174; T.6.16#149
+L0078,8203,8207,804.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,804.0,84406.0,31204.0,,26.0,Table (PDF),Medium,pdf p.170; T.6.15#60
+L0079,8204,8271,126.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,126.0,6007.0,815.0,,10.0,Table (PDF),Medium,pdf p.174; T.6.16#155
+L0080,8205,8208,38.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,38.0,515.0,26.0,,90.0,Table (PDF),Medium,pdf p.175; T.6.16#167
+L0081,8271,8272,2916.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,2916.0,754245.0,287149.0,,3.0,Table (PDF),Medium,pdf p.170; T.6.15#40
+L0082,9106,9202,67.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,67.0,4701.0,22.0,,50.0,Table (PDF),Medium,pdf p.177; T.6.16#247
+L0083,9202,9207,94.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,94.0,2286.0,93.0,,130.0,Table (PDF),Medium,pdf p.177; T.6.16#260
+L0084,9203,9208,24.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,24.0,720.0,15.0,,165.0,Table (PDF),Medium,pdf p.177; T.6.16#242
+L0085,9207,9401,48.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,48.0,836.0,15.0,,117.0,Table (PDF),Medium,pdf p.177; T.6.16#248
+L0086,9303,9304,46.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,46.0,648.0,0.0,,96.0,Table (PDF),Medium,pdf p.177; T.6.16#268;T.6.16#274
+L0087,9304,9404,22.0,trips/year,2023,logistics_ferry,False,ferry_crossing_between,,,,,,22.0,66.0,0.0,,212.0,Table (PDF),Medium,pdf p.177; T.6.16#273
+L0088,1105,1109,45.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,45.0,105.0,Table (PDF),Medium,pdf p.7; R-1#2
+L0089,1109,1105,45.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,45.0,105.0,Table (PDF),Medium,pdf p.7; R-1#1
+L0090,1109,1110,40.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,128.0,Table (PDF),Medium,pdf p.8; P25-R-2#6
+L0091,1109,1114,40.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,140.0,Table (PDF),Medium,pdf p.7;8; R-2#6;P25-R-2#9
+L0092,1109,1278,40.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,93.0,Table (PDF),Medium,pdf p.7;8; R-2#2;P25-R-2#4
+L0093,1114,1109,40.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,140.0,Table (PDF),Medium,pdf p.7;8; R-2#1;P25-R-2#1
+L0094,1201,1214,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,97.0,Table (PDF),Medium,pdf p.7;8; R-3#11;P25-R-3#10
+L0095,1214,1201,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,97.0,Table (PDF),Medium,pdf p.7;8; R-3#10;P25-R-3#9
+L0096,1278,1109,40.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,93.0,Table (PDF),Medium,pdf p.8; P25-R-2#5
+L0097,1278,1110,35.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,35.0,140.0,Table (PDF),Medium,pdf p.7; R-2#3
+L0098,1404,2101,28.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,72.0,Table (PDF),Medium,pdf p.9; P25-R-8#15
+L0099,1903,1906,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,124.8,Table (PDF),Medium,pdf p.8;9; R-10#9;P25-R-10#9
+L0100,1906,1903,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,124.8,Table (PDF),Medium,pdf p.8;9; R-10#8;P25-R-10#8
+L0101,1906,6104,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,122.6,Table (PDF),Medium,pdf p.8;9; R-10#10;P25-R-10#10
+L0102,2101,1404,28.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,72.0,Table (PDF),Medium,pdf p.9; P25-R-8#12
+L0103,2101,2103,28.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,131.0,Table (PDF),Medium,pdf p.8;9; R-7#10;P25-R-7#8
+L0104,2101,2171,28.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,227.0,Table (PDF),Medium,pdf p.8;9; R-7#15;P25-R-7#18
+L0105,2101,6101,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,95.0,Table (PDF),Medium,pdf p.8;9; R-9#11;P25-R-9#11
+L0106,2101,6171,58.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,58.0,125.0,Table (PDF),Medium,pdf p.8;9; R-8#2;R-10#2;P25-R-8#2;P25-R-10#2
+L0107,2102,2104,28.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,81.0,Table (PDF),Medium,pdf p.8; R-7#3
+L0108,2103,2105,64.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,64.0,112.0,Table (PDF),Medium,pdf p.8;9; R-8#9;R-9#7;P25-R-8#9;P25-R-9#7
+L0109,2103,6101,28.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,92.0,Table (PDF),Medium,pdf p.8;9; R-7#13;P25-R-7#16
+L0110,2104,2172,28.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,132.0,Table (PDF),Medium,pdf p.8;9; R-7#8;P25-R-7#6
+L0111,2105,2101,28.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,162.0,Table (PDF),Medium,pdf p.8;9; R-8#11;P25-R-8#11
+L0112,2105,2172,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,176.0,Table (PDF),Medium,pdf p.8;9; R-9#9;P25-R-9#9
+L0113,2171,2172,28.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,25.0,Table (PDF),Medium,pdf p.8;9; R-7#16;P25-R-7#19
+L0114,2172,2101,62.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,62.0,205.0,Table (PDF),Medium,pdf p.8;9; R-7#9;R-9#10;P25-R-7#7;P25-R-9#10
+L0115,2172,2102,28.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,75.0,Table (PDF),Medium,pdf p.8; R-7#1
+L0116,2172,2104,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,132.0,Table (PDF),Medium,pdf p.9; P25-R-7#1
+L0117,3510,3529,52.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,52.0,120.0,Table (PDF),Medium,pdf p.10;11;9; R-15#10;R-17#10;P25-R-17#1
+L0118,3529,3510,52.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,52.0,120.0,Table (PDF),Medium,pdf p.10;11;9; R-15#9;R-17#9;P25-R-17#12
+L0119,5108,5203,30.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,94.0,Table (PDF),Medium,pdf p.10; R-20#6
+L0120,5171,5203,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,115.0,Table (PDF),Medium,pdf p.12;14; R-33#6;P25-R-33#6
+L0121,5203,5108,30.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,94.0,Table (PDF),Medium,pdf p.10; R-20#7
+L0122,5203,5171,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,115.0,Table (PDF),Medium,pdf p.12;14; R-33#5;P25-R-33#5
+L0123,5301,5303,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,51.0,Table (PDF),Medium,pdf p.11;14; R-24#2;P25-R-88#3
+L0124,5301,5306,40.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,100.0,Table (PDF),Medium,pdf p.11;12; R-25#2;P25-R-25#2
+L0125,5303,5301,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,51.0,Table (PDF),Medium,pdf p.11;14; R-24#25;P25-R-88#27
+L0126,5303,8108,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,137.0,Table (PDF),Medium,pdf p.14; P25-R-88#4
+L0127,5305,5313,28.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,90.0,Table (PDF),Medium,pdf p.15; R-56#9
+L0128,5305,7407,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,154.0,Table (PDF),Medium,pdf p.15;19; R-56#11;P25-R-56#9
+L0129,5306,5301,40.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,100.0,Table (PDF),Medium,pdf p.11;12; R-25#13;P25-R-25#13
+L0130,5306,5307,33.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,63.0,Table (PDF),Medium,pdf p.11;12; R-26#3;P25-R-26#3
+L0131,5306,5313,40.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,24.0,Table (PDF),Medium,pdf p.11;12; R-25#3;P25-R-25#3
+L0132,5307,5306,33.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,63.0,Table (PDF),Medium,pdf p.11;12; R-26#14;P25-R-26#16
+L0133,5307,7301,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,81.0,Table (PDF),Medium,pdf p.16;20; R-59#8;P25-R-59#9
+L0134,5308,5318,28.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,153.0,Table (PDF),Medium,pdf p.10;11; R-19#13;P25-R-19#13
+L0135,5308,5320,61.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,61.0,105.0,Table (PDF),Medium,pdf p.10;11;12; R-23#15;P25-R-19#9;P25-R-23#15
+L0136,5310,7301,28.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,79.0,Table (PDF),Medium,pdf p.10;11; R-19#2;P25-R-19#2
+L0137,5311,5318,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,75.0,Table (PDF),Medium,pdf p.12;14; R-33#1;P25-R-33#1
+L0138,5311,5320,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,100.0,Table (PDF),Medium,pdf p.12;14; R-34#2;P25-R-34#2
+L0139,5313,5305,28.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,90.0,Table (PDF),Medium,pdf p.15; R-56#10
+L0140,5313,5306,70.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,70.0,24.0,Table (PDF),Medium,pdf p.11;12;13; R-25#12;R-28#17;P25-R-25#12;P25-R-28#17
+L0141,5315,5318,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,89.0,Table (PDF),Medium,pdf p.12;14; R-33#9;P25-R-33#9
+L0142,5315,7301,80.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,80.0,123.0,Table (PDF),Medium,pdf p.10;12;13; R-22#2;P25-R-22#2;P25-R-30#8
+L0143,5318,5308,28.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,153.0,Table (PDF),Medium,pdf p.10;11; R-19#8;P25-R-19#8
+L0144,5318,5311,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,75.0,Table (PDF),Medium,pdf p.12;14; R-33#10;P25-R-33#10
+L0145,5318,5315,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,89.0,Table (PDF),Medium,pdf p.12;14; R-33#2;P25-R-33#2
+L0146,5320,5308,61.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,61.0,105.0,Table (PDF),Medium,pdf p.10;11;12; R-23#4;P25-R-19#12;P25-R-23#4
+L0147,5320,5311,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,100.0,Table (PDF),Medium,pdf p.12;14; R-34#15;P25-R-34#15
+L0148,6101,2101,28.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,95.0,Table (PDF),Medium,pdf p.8;9; R-7#14;P25-R-7#17
+L0149,6101,2103,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,92.0,Table (PDF),Medium,pdf p.8;9; R-9#1;P25-R-9#1
+L0150,6104,1906,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,122.6,Table (PDF),Medium,pdf p.8;9; R-10#7;P25-R-10#7
+L0151,6104,6111,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,72.3,Table (PDF),Medium,pdf p.8;9; R-10#11;P25-R-10#11
+L0152,6111,6104,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,72.3,Table (PDF),Medium,pdf p.8;9; R-10#6;P25-R-10#6
+L0153,6111,6112,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,46.3,Table (PDF),Medium,pdf p.8;9; R-10#13;P25-R-10#13
+L0154,6112,6111,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,46.3,Table (PDF),Medium,pdf p.8;9; R-10#4;P25-R-10#4
+L0155,6112,6171,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,73.4,Table (PDF),Medium,pdf p.8;9; R-10#14;P25-R-10#14
+L0156,6171,2101,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,125.0,Table (PDF),Medium,pdf p.8;9; R-10#1;P25-R-10#1
+L0157,6171,2103,28.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,178.0,Table (PDF),Medium,pdf p.8;9; R-8#3;P25-R-8#3
+L0158,6171,6112,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,73.4,Table (PDF),Medium,pdf p.8;9; R-10#3;P25-R-10#3
+L0159,6302,6310,254.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,254.0,22.0,Table (PDF),Medium,pdf p.10;9; R-11#1;R-11#7;R-16#6;R-16#8;P25-R-11#1;P25-R-11#7;P25-R-12#1;P25-R-12#7;P25-R-16#8;P25-R-16#10
+L0160,6302,6401,40.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,85.0,Table (PDF),Medium,pdf p.9; R-12#2
+L0161,6302,7602,52.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,52.0,181.0,Table (PDF),Medium,pdf p.10;9; R-12#7;P25-R-12#9
+L0162,6302,7605,48.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,48.0,193.0,Table (PDF),Medium,pdf p.10;9; R-11#9;P25-R-11#9
+L0163,6310,6302,254.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,254.0,22.0,Table (PDF),Medium,pdf p.10;9; R-11#2;R-11#8;R-16#7;R-16#9;P25-R-11#2;P25-R-11#8;P25-R-12#2;P25-R-12#8;P25-R-16#9;P25-R-16#11
+L0164,6401,6302,40.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,85.0,Table (PDF),Medium,pdf p.9; R-12#5
+L0165,6401,6471,40.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,70.0,Table (PDF),Medium,pdf p.9; R-12#3
+L0166,6471,6401,40.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,70.0,Table (PDF),Medium,pdf p.9; R-12#4
+L0167,6471,6472,28.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,90.0,Table (PDF),Medium,pdf p.14; R-47#3
+L0168,6472,7203,60.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,60.0,178.0,Table (PDF),Medium,pdf p.14;17; R-47#4;P25-R-47#3;P25-R-47#9
+L0169,6474,7602,40.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,224.0,Table (PDF),Medium,pdf p.17; P25-R-44#12
+L0170,6474,7606,33.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,204.0,Table (PDF),Medium,pdf p.14; R-44#11
+L0171,6501,6571,45.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,45.0,30.0,Table (PDF),Medium,pdf p.10; P25-R-13#8
+L0172,6501,7204,45.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,45.0,220.0,Table (PDF),Medium,pdf p.10; P25-R-13#2
+L0173,6503,6571,33.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,86.0,Table (PDF),Medium,pdf p.13;16; R-43#7;P25-R-43#7
+L0174,6571,6501,45.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,45.0,30.0,Table (PDF),Medium,pdf p.10; P25-R-13#1
+L0175,6571,6503,33.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,88.0,Table (PDF),Medium,pdf p.13;16; R-43#5;P25-R-43#5
+L0176,6571,7204,63.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,63.0,250.0,Table (PDF),Medium,pdf p.13;16;9; R-13#1;R-43#8;P25-R-43#8
+L0177,7103,7104,33.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,95.0,Table (PDF),Medium,pdf p.15; P25-R-35#5
+L0178,7103,7109,33.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,41.0,Table (PDF),Medium,pdf p.12;15; R-35#19;P25-R-35#15
+L0179,7106,7109,60.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,60.0,38.6,Table (PDF),Medium,pdf p.13;15; R-39#10;P25-R-36#2
+L0180,7106,7172,73.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,73.0,55.0,Table (PDF),Medium,pdf p.13;15; R-39#8;P25-R-35#17;P25-R-36#18
+L0181,7109,7106,73.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,73.0,38.6,Table (PDF),Medium,pdf p.13;15; R-39#7;P25-R-35#16;P25-R-36#17
+L0182,7109,7172,84.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,84.0,74.0,Table (PDF),Medium,pdf p.12; R-35#20;R-36#13
+L0183,7172,7106,88.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,88.0,51.0,Table (PDF),Medium,pdf p.12;13;15; R-35#1;R-39#9;P25-R-36#1
+L0184,7172,7109,56.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,56.0,74.0,Table (PDF),Medium,pdf p.12;15; R-36#1;P25-R-35#1
+L0185,7172,7201,40.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,175.0,Table (PDF),Medium,pdf p.14;17; R-45#5;P25-R-46#9
+L0186,7172,8205,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,225.0,Table (PDF),Medium,pdf p.17; P25-R-49#5
+L0187,7172,8208,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,223.0,Table (PDF),Medium,pdf p.17; P25-R-49#7
+L0188,7201,7172,40.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,175.0,Table (PDF),Medium,pdf p.14;17; R-45#4;P25-R-46#8
+L0189,7201,7209,64.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,64.0,94.0,Table (PDF),Medium,pdf p.14;15;19; R-45#6;R-57#5;P25-R-57#5
+L0190,7201,7211,56.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,56.0,107.0,Table (PDF),Medium,pdf p.14;15;17;19; R-49#14;R-57#9;P25-R-49#2;P25-R-57#9
+L0191,7201,7505,40.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,83.0,Table (PDF),Medium,pdf p.13; R-40#2
+L0192,7201,7571,52.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,52.0,98.0,Table (PDF),Medium,pdf p.13;16; R-40#6;P25-R-40#6
+L0193,7202,7204,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,250.0,Table (PDF),Medium,pdf p.17; P25-R-47#6
+L0194,7203,6471,28.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,185.0,Table (PDF),Medium,pdf p.14; R-47#2
+L0195,7203,6472,60.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,60.0,178.0,Table (PDF),Medium,pdf p.17; P25-R-47#2;P25-R-47#8
+L0196,7203,7204,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,60.0,Table (PDF),Medium,pdf p.14;17; R-48#4;P25-R-47#4
+L0197,7203,7271,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,8.0,Table (PDF),Medium,pdf p.17; P25-R-47#10
+L0198,7204,6501,45.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,45.0,220.0,Table (PDF),Medium,pdf p.10; P25-R-13#7
+L0199,7204,6571,63.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,63.0,250.0,Table (PDF),Medium,pdf p.13;16;9; R-13#8;R-43#4;P25-R-43#4
+L0200,7204,7202,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,250.0,Table (PDF),Medium,pdf p.17; P25-R-47#5
+L0201,7204,7203,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,60.0,Table (PDF),Medium,pdf p.14;17; R-48#17;P25-R-47#7
+L0202,7206,7471,40.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,46.0,Table (PDF),Medium,pdf p.14;17; R-51#3;P25-R-51#3
+L0203,7208,7209,133.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,133.0,90.0,Table (PDF),Medium,pdf p.14;15;18; R-49#7;R-52#1;R-52#6;R-52#8;R-53#9;P25-R-53#10
+L0204,7209,7201,64.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,64.0,94.0,Table (PDF),Medium,pdf p.14;15;19; R-45#3;R-57#8;P25-R-57#8
+L0205,7209,7208,133.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,133.0,90.0,Table (PDF),Medium,pdf p.14;15;18; R-49#6;R-52#5;R-52#7;R-52#16;R-53#8;P25-R-53#9
+L0206,7209,7571,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,120.0,Table (PDF),Medium,pdf p.15;19; R-57#6;P25-R-57#6
+L0207,7211,7201,56.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,56.0,107.0,Table (PDF),Medium,pdf p.14;15;17;19; R-49#17;R-57#4;P25-R-49#9;P25-R-57#4
+L0208,7211,7212,40.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,110.0,Table (PDF),Medium,pdf p.14;17; R-51#11;P25-R-51#11
+L0209,7211,7403,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,220.0,Table (PDF),Medium,pdf p.15;18; R-54#10;P25-R-54#13
+L0210,7211,8205,26.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,178.0,Table (PDF),Medium,pdf p.15; R-54#6
+L0211,7211,8208,155.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,155.0,70.0,Table (PDF),Medium,pdf p.14;15;16;17;18;19; R-49#15;R-51#9;R-57#10;P25-R-41#3;P25-R-49#3;P25-R-51#9;P25-R-54#7;P25-R-57#10
+L0212,7212,7211,40.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,110.0,Table (PDF),Medium,pdf p.14;17; R-51#8;P25-R-51#8
+L0213,7271,7203,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,8.0,Table (PDF),Medium,pdf p.17; P25-R-47#1
+L0214,7301,5307,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,81.0,Table (PDF),Medium,pdf p.16;20; R-59#7;P25-R-59#8
+L0215,7301,5310,28.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,28.0,79.0,Table (PDF),Medium,pdf p.10;11; R-19#5;P25-R-19#5
+L0216,7301,5315,80.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,80.0,123.0,Table (PDF),Medium,pdf p.10;12;13; R-22#7;P25-R-22#7;P25-R-30#7
+L0217,7301,7303,33.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,46.0,Table (PDF),Medium,pdf p.20; P25-R-59#15
+L0218,7301,7371,33.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,155.0,Table (PDF),Medium,pdf p.12; R-30#5
+L0219,7301,7472,33.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,190.0,Table (PDF),Medium,pdf p.10; R-22#4
+L0220,7302,7401,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,120.0,Table (PDF),Medium,pdf p.18; P25-R-55#11
+L0221,7302,7406,26.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,109.0,Table (PDF),Medium,pdf p.15; R-55#12
+L0222,7303,7301,33.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,46.0,Table (PDF),Medium,pdf p.20; P25-R-59#2
+L0223,7371,7301,33.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,155.0,Table (PDF),Medium,pdf p.12; R-30#6
+L0224,7371,7403,27.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,27.0,285.0,Table (PDF),Medium,pdf p.13; R-42#5
+L0225,7371,7415,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,232.0,Table (PDF),Medium,pdf p.16; P25-R-42#6
+L0226,7401,7302,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,120.0,Table (PDF),Medium,pdf p.18; P25-R-55#10
+L0227,7401,7406,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,78.0,Table (PDF),Medium,pdf p.15;18; R-55#10;P25-R-55#12
+L0228,7403,7211,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,220.0,Table (PDF),Medium,pdf p.15;18; R-54#5;P25-R-54#6
+L0229,7403,7371,27.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,27.0,285.0,Table (PDF),Medium,pdf p.13; R-42#4
+L0230,7403,7415,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,52.0,Table (PDF),Medium,pdf p.16; P25-R-42#4
+L0231,7403,7472,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,32.0,Table (PDF),Medium,pdf p.18; P25-R-54#14
+L0232,7404,7407,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,44.0,Table (PDF),Medium,pdf p.19; P25-R-56#4
+L0233,7406,7302,26.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,109.0,Table (PDF),Medium,pdf p.15; R-55#11
+L0234,7406,7401,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,78.0,Table (PDF),Medium,pdf p.15;18; R-55#9;P25-R-55#9
+L0235,7407,5305,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,154.0,Table (PDF),Medium,pdf p.15;19; R-56#8;P25-R-56#8
+L0236,7407,7415,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,44.0,Table (PDF),Medium,pdf p.19; P25-R-56#13
+L0237,7410,7404,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,65.0,Table (PDF),Medium,pdf p.19; P25-R-56#3
+L0238,7410,7415,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,67.0,Table (PDF),Medium,pdf p.18; P25-R-54#3
+L0239,7415,7371,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,232.0,Table (PDF),Medium,pdf p.16; P25-R-42#5
+L0240,7415,7403,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,52.0,Table (PDF),Medium,pdf p.16; P25-R-42#7
+L0241,7415,7410,62.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,62.0,67.0,Table (PDF),Medium,pdf p.18;19; P25-R-54#16;P25-R-56#14
+L0242,7415,7472,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,54.0,Table (PDF),Medium,pdf p.15;18; R-54#3;P25-R-54#4
+L0243,7471,7206,40.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,46.0,Table (PDF),Medium,pdf p.14;17; R-51#4;P25-R-51#4
+L0244,7472,7301,33.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,190.0,Table (PDF),Medium,pdf p.10; R-22#5
+L0245,7472,7403,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,32.0,Table (PDF),Medium,pdf p.15;18; R-54#4;P25-R-54#5
+L0246,7472,7415,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,54.0,Table (PDF),Medium,pdf p.18; P25-R-54#15
+L0247,7505,7502,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,35.0,Table (PDF),Medium,pdf p.13;16; R-42#9;P25-R-42#11
+L0248,7505,8208,40.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,205.0,Table (PDF),Medium,pdf p.13; R-40#3
+L0249,7571,7201,52.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,52.0,98.0,Table (PDF),Medium,pdf p.13;16; R-40#1;P25-R-40#1
+L0250,7571,7209,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,120.0,Table (PDF),Medium,pdf p.15;19; R-57#7;P25-R-57#7
+L0251,7602,6302,52.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,52.0,181.0,Table (PDF),Medium,pdf p.10;9; R-12#8;P25-R-12#10
+L0252,7602,6474,40.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,40.0,224.0,Table (PDF),Medium,pdf p.17; P25-R-44#11
+L0253,7602,7606,33.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,58.0,Table (PDF),Medium,pdf p.14; R-44#9
+L0254,7604,6302,48.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,48.0,198.0,Table (PDF),Medium,pdf p.10;9; R-11#11;P25-R-11#11
+L0255,7605,7604,48.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,48.0,30.0,Table (PDF),Medium,pdf p.10;9; R-11#10;P25-R-11#10
+L0256,7606,6474,33.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,204.0,Table (PDF),Medium,pdf p.14; R-44#10
+L0257,7606,7602,33.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,58.0,Table (PDF),Medium,pdf p.14; R-44#12
+L0258,8101,8108,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,34.0,Table (PDF),Medium,pdf p.24; P25-R-75#5
+L0259,8102,9208,30.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,126.0,Table (PDF),Medium,pdf p.20; R-79#5
+L0260,8103,8108,54.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,54.0,86.57,Table (PDF),Medium,pdf p.11;13;14; R-24#14;R-27#10;P25-R-27#10;P25-R-88#16
+L0261,8104,8171,66.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,66.0,125.0,Table (PDF),Medium,pdf p.13;16;22; R-6#7;P25-R-6#7;P25-R-67#10
+L0262,8104,8205,66.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,66.0,106.0,Table (PDF),Medium,pdf p.13;16;22; R-6#9;P25-R-6#9;P25-R-67#12
+L0263,8105,8172,129.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,129.0,33.0,Table (PDF),Medium,pdf p.22;25; P25-R-69#6;P25-R-78#17;P25-R-79#17;P25-R-81#17
+L0264,8105,9603,59.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,59.0,64.0,Table (PDF),Medium,pdf p.31;33; P25-R-112#17;P25-R-117#14
+L0265,8107,8172,22.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,22.0,116.0,Table (PDF),Medium,pdf p.23; R-105#6
+L0266,8107,9404,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,182.0,Table (PDF),Medium,pdf p.23;33; R-105#8;P25-R-118#9
+L0267,8108,5303,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,158.0,Table (PDF),Medium,pdf p.14; P25-R-88#26
+L0268,8108,8103,54.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,54.0,86.57,Table (PDF),Medium,pdf p.11;13;14; R-24#13;R-27#9;P25-R-27#9;P25-R-88#15
+L0269,8171,8104,66.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,66.0,125.0,Table (PDF),Medium,pdf p.13;16;22; R-6#8;P25-R-6#8;P25-R-67#11
+L0270,8172,8101,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,133.38,Table (PDF),Medium,pdf p.23; P25-R-71#12
+L0271,8172,8105,129.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,129.0,33.0,Table (PDF),Medium,pdf p.18;22;25; R-69#9;P25-R-69#9;P25-R-78#4;P25-R-79#10;P25-R-81#8
+L0272,8172,8107,22.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,22.0,116.0,Table (PDF),Medium,pdf p.23; R-105#7
+L0273,8204,8205,52.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,52.0,113.0,Table (PDF),Medium,pdf p.15;17;18;21; R-54#8;R-63#4;P25-R-54#10;P25-R-63#10
+L0274,8205,7172,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,225.0,Table (PDF),Medium,pdf p.17; P25-R-49#6
+L0275,8205,7211,26.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,178.0,Table (PDF),Medium,pdf p.15; R-54#9
+L0276,8205,8104,66.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,66.0,85.0,Table (PDF),Medium,pdf p.13;16;18;22; R-6#6;R-67#11;P25-R-6#6;P25-R-67#9
+L0277,8205,8204,52.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,52.0,113.0,Table (PDF),Medium,pdf p.15;17;18;21; R-54#7;R-63#11;P25-R-54#9;P25-R-63#19
+L0278,8205,8208,85.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,85.0,16.0,Table (PDF),Medium,pdf p.13;16;17;18;21; R-6#12;R-63#6;P25-R-6#12;P25-R-54#11;P25-R-63#12
+L0279,8208,7172,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,223.0,Table (PDF),Medium,pdf p.17; P25-R-49#4
+L0280,8208,7211,155.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,155.0,70.0,Table (PDF),Medium,pdf p.14;15;16;17;18;19; R-49#16;R-51#10;R-57#3;P25-R-41#10;P25-R-49#8;P25-R-51#10;P25-R-54#12;P25-R-57#3
+L0281,8208,8205,85.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,85.0,16.0,Table (PDF),Medium,pdf p.13;16;17;18;21; R-6#3;R-63#9;P25-R-6#3;P25-R-54#8;P25-R-63#17
+L0282,9106,9119,30.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,53.0,Table (PDF),Medium,pdf p.22;29; R-97#19;P25-R-97#19
+L0283,9106,9202,111.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,111.0,42.0,Table (PDF),Medium,pdf p.22;23;28;29; R-95#11;R-97#17;R-98#6;R-99#10;P25-R-95#11;P25-R-97#17;P25-R-98#6;P25-R-99#10
+L0284,9119,9106,59.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,59.0,33.0,Table (PDF),Medium,pdf p.22;23;29; R-97#16;R-98#5;P25-R-97#16;P25-R-98#5
+L0285,9202,9106,104.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,104.0,42.0,Table (PDF),Medium,pdf p.22;23;28;29; R-95#12;R-97#18;R-99#11;R-99#24;P25-R-95#12;P25-R-97#18;P25-R-99#11;P25-R-99#24
+L0286,9203,9208,30.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,170.0,Table (PDF),Medium,pdf p.20; R-79#7
+L0287,9208,8102,30.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,110.0,Table (PDF),Medium,pdf p.20; R-79#8
+L0288,9208,9203,30.0,voyages/year,2023,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,30.0,170.0,Table (PDF),Medium,pdf p.20; R-79#6
+L0289,9208,9404,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,207.0,Table (PDF),Medium,pdf p.31; P25-R-112#9
+L0290,9301,9303,70.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,70.0,134.0,Table (PDF),Medium,pdf p.23;30; R-105#2;R-106#2;P25-R-105#2;P25-R-106#2
+L0291,9303,9301,70.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,70.0,134.0,Table (PDF),Medium,pdf p.23;30; R-105#11;R-106#7;P25-R-105#9;P25-R-106#7
+L0292,9404,8107,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,182.0,Table (PDF),Medium,pdf p.23;33; R-105#5;P25-R-118#8
+L0293,9404,9208,26.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,26.0,207.0,Table (PDF),Medium,pdf p.31; P25-R-112#10
+L0294,9603,8105,59.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,59.0,64.0,Table (PDF),Medium,pdf p.31;33; P25-R-112#2;P25-R-117#2
+L0295,9603,9602,33.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,33.0,80.0,Table (PDF),Medium,pdf p.25;33; R-117#17;P25-R-117#15
+L0296,9603,9671,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,75.0,Table (PDF),Medium,pdf p.22; P25-R-66#12
+L0297,9671,9603,36.0,voyages/year,2025,logistics_pioneer,True,pioneer_shipping_leg_to,,,,,,,,,36.0,75.0,Table (PDF),Medium,pdf p.22; P25-R-66#13
+L0298,2101,2105,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,144.0,Table (PDF),Medium,pdf p.8; TL24-T-2#3
+L0299,2103,2101,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,241.0,Table (PDF),Medium,pdf p.8; TL24-T-2#9
+L0300,2105,2103,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,122.0,Table (PDF),Medium,pdf p.8; TL24-T-2#5
+L0301,3578,9203,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,1264.0,Table (PDF),Medium,pdf p.10; TL24-T-26#1
+L0302,5306,5313,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,32.0,Table (PDF),Medium,pdf p.7; TL24-S-5B#2
+L0303,5314,5320,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,78.0,Table (PDF),Medium,pdf p.7; TL24-S-5A#2
+L0304,6571,7371,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,570.0,Table (PDF),Medium,pdf p.8; TL24-T-3#4
+L0305,7103,7104,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,100.0,Table (PDF),Medium,pdf p.7; TL24-S-1#3
+L0306,7109,7103,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,64.0,Table (PDF),Medium,pdf p.7; TL24-S-1#2
+L0307,7201,7209,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,28.0,Table (PDF),Medium,pdf p.8; TL24-T-4#3
+L0308,7206,7212,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,61.0,Table (PDF),Medium,pdf p.7; TL24-S-2B#2
+L0309,7209,7208,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,107.0,Table (PDF),Medium,pdf p.8; TL24-T-4#5
+L0310,7212,7371,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,563.0,Table (PDF),Medium,pdf p.7; TL24-S-2B#3
+L0311,7371,7103,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,766.0,Table (PDF),Medium,pdf p.6; TL24-H-1#2
+L0312,7371,7206,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,501.0,Table (PDF),Medium,pdf p.7; TL24-S-2B#1
+L0313,7371,7410,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,358.0,Table (PDF),Medium,pdf p.7; TL24-S-2A#1
+L0314,7371,7505,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,580.0,Table (PDF),Medium,pdf p.8; TL24-T-3#1
+L0315,7371,8206,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,853.0,Table (PDF),Medium,pdf p.9; TL24-T-9#2
+L0316,7371,8208,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,570.0,Table (PDF),Medium,pdf p.6; TL24-H-2#2
+L0317,7403,7406,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,111.0,Table (PDF),Medium,pdf p.7; TL24-S-2A#3
+L0318,7406,7371,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,185.0,Table (PDF),Medium,pdf p.7; TL24-S-2A#4
+L0319,7407,8109,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,216.0,Table (PDF),Medium,pdf p.9; TL24-T-10#2
+L0320,7410,7403,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,89.0,Table (PDF),Medium,pdf p.7; TL24-S-2A#2
+L0321,8105,8102,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,221.0,Table (PDF),Medium,pdf p.10; TL24-T-24#3
+L0322,8106,8105,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,274.0,Table (PDF),Medium,pdf p.10; TL24-T-24#2
+L0323,8201,8272,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,23.0,Table (PDF),Medium,pdf p.8; TL24-T-6#2
+L0324,8203,8207,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,72.0,Table (PDF),Medium,pdf p.9; TL24-T-9#4
+L0325,8206,8203,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,144.0,Table (PDF),Medium,pdf p.9; TL24-T-9#3
+L0326,8208,8205,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,108.0,Table (PDF),Medium,pdf p.6; TL24-H-2#3
+L0327,8272,8202,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,206.0,Table (PDF),Medium,pdf p.8; TL24-T-6#4
+L0328,9105,9401,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,114.0,Table (PDF),Medium,pdf p.10; TL24-T-21#7
+L0329,9202,9106,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,51.0,Table (PDF),Medium,pdf p.10; TL24-T-20#2
+L0330,9203,9208,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,180.0,Table (PDF),Medium,pdf p.10; TL24-T-26#2
+L0331,9207,9401,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,126.0,Table (PDF),Medium,pdf p.8; TL24-T-5#2
+L0332,9303,9304,2,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,96.0,Table (PDF),Medium,pdf p.10;9; TL24-T-17#5;TL24-T-18#3
+L0333,9304,9303,2,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,96.0,Table (PDF),Medium,pdf p.10;9; TL24-T-17#4;TL24-T-18#2
+L0334,9401,8102,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,687.0,Table (PDF),Medium,pdf p.10; TL24-T-21#8
+L0335,9401,9105,1,routes,2024,logistics_tollsea,True,toll_sea_leg_to,,,,,,,,,,95.0,Table (PDF),Medium,pdf p.8; TL24-T-5#3
+PV0001,11,12,17580.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,17580.0,,,,,,Image/visualization (VLM transcription),High,pdf p.38 (book p.24); pdf p.42 (book p.28)
+PV0002,11,31,3.8,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,3.8,,,,,,Image/visualization (VLM transcription),Medium,pdf p.38 (book p.24)
+PV0003,11,32,5.4,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,5.4,,,,,,Image/visualization (VLM transcription),Medium,pdf p.38 (book p.24)
+PV0004,12,11,137990.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,137990.0,,,,,,Image/visualization (VLM transcription),High,pdf p.36 (book p.22); pdf p.44 (book p.30)
+PV0005,12,14,63620.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,63620.0,,,,,,Image/visualization (VLM transcription),High,pdf p.44 (book p.30); pdf p.54 (book p.40)
+PV0006,12,32,3160.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,3160.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.44 (book p.30)
+PV0007,12,91,692.21,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,692.21,,,,,,Image/visualization (VLM transcription),Medium,pdf p.240 (book p.226)
+PV0008,13,12,1760.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1760.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.50 (book p.36)
+PV0009,13,14,4520.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,4520.0,,,,,,Image/visualization (VLM transcription),High,pdf p.50 (book p.36); pdf p.54 (book p.40)
+PV0010,13,17,1610.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1610.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.72 (book p.58)
+PV0011,13,31,2880.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,2880.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.50 (book p.36)
+PV0012,14,12,4050.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,4050.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.42 (book p.28)
+PV0013,14,21,9670.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,9670.0,,,,,,Image/visualization (VLM transcription),High,pdf p.56 (book p.42); pdf p.90 (book p.76)
+PV0014,14,31,16080.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,16080.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.56 (book p.42)
+PV0015,14,33,11230.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,11230.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.56 (book p.42)
+PV0016,15,12,1060.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1060.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.62 (book p.48)
+PV0017,15,13,4000.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,4000.0,,,,,,Image/visualization (VLM transcription),High,pdf p.48 (book p.34); pdf p.62 (book p.48)
+PV0018,15,14,1750.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1750.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.62 (book p.48)
+PV0019,16,15,6980.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,6980.0,,,,,,Image/visualization (VLM transcription),High,pdf p.60 (book p.46); pdf p.68 (book p.54)
+PV0020,16,17,2800.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,2800.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.72 (book p.58)
+PV0021,16,18,21090.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,21090.0,,,,,,Image/visualization (VLM transcription),High,pdf p.68 (book p.54); pdf p.78 (book p.64)
+PV0022,16,19,1620.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1620.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.84 (book p.70)
+PV0023,16,32,6490.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,6490.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.68 (book p.54)
+PV0024,17,18,3350.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,3350.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.74 (book p.60)
+PV0025,17,31,7140.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,7140.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.74 (book p.60)
+PV0026,18,16,1990.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1990.0,,,,,,Image/visualization (VLM transcription),High,pdf p.66 (book p.52); pdf p.80 (book p.66)
+PV0027,18,19,542.67,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,542.67,,,,,,Image/visualization (VLM transcription),Medium,pdf p.84 (book p.70)
+PV0028,18,31,13040.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,13040.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.80 (book p.66)
+PV0029,18,32,2190.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,2190.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.80 (book p.66)
+PV0030,19,31,1550.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1550.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.86 (book p.72)
+PV0031,19,36,983.84,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,983.84,,,,,,Image/visualization (VLM transcription),Medium,pdf p.86 (book p.72)
+PV0032,19,61,6910.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,6910.0,,,,,,Image/visualization (VLM transcription),High,pdf p.86 (book p.72); pdf p.150 (book p.136)
+PV0033,21,31,4870.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,4870.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.92 (book p.78)
+PV0034,21,36,1450.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1450.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.92 (book p.78)
+PV0035,21,63,826.57,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,826.57,,,,,,Image/visualization (VLM transcription),Medium,pdf p.92 (book p.78)
+PV0036,31,11,781.63,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,781.63,,,,,,Image/visualization (VLM transcription),Medium,pdf p.36 (book p.22)
+PV0037,31,12,6410.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,6410.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.42 (book p.28)
+PV0038,31,13,3310.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,3310.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.48 (book p.34)
+PV0039,31,14,11760.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,11760.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.54 (book p.40)
+PV0040,31,15,2377.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,2377.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.60 (book p.46)
+PV0041,31,16,21820.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,21820.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.66 (book p.52)
+PV0042,31,17,915.51,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,915.51,,,,,,Image/visualization (VLM transcription),Medium,pdf p.72 (book p.58)
+PV0043,31,18,17720.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,17720.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.78 (book p.64)
+PV0044,31,19,2900.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,2900.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.84 (book p.70)
+PV0045,31,21,5900.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,5900.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.90 (book p.76)
+PV0046,31,32,124250.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,124250.0,,,,,,Image/visualization (VLM transcription),High,pdf p.98 (book p.84); pdf p.102 (book p.88)
+PV0047,31,33,60800.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,60800.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.108 (book p.94)
+PV0048,31,34,3160.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,3160.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.114 (book p.100)
+PV0049,31,35,75050.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,75050.0,,,,,,Image/visualization (VLM transcription),High,pdf p.98 (book p.84); pdf p.120 (book p.106)
+PV0050,31,36,20290.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,20290.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.126 (book p.112)
+PV0051,31,51,6820.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,6820.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.132 (book p.118)
+PV0052,31,53,2050.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,2050.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.144 (book p.130)
+PV0053,31,61,9650.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,9650.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.150 (book p.136)
+PV0054,31,64,24010.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,24010.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.168 (book p.154)
+PV0055,31,65,319.95,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,319.95,,,,,,Image/visualization (VLM transcription),Medium,pdf p.174 (book p.160)
+PV0056,31,71,1320.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1320.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.180 (book p.166)
+PV0057,31,72,3810.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,3810.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.186 (book p.172)
+PV0058,31,73,12890.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,12890.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.192 (book p.178)
+PV0059,31,75,170.77,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,170.77,,,,,,Image/visualization (VLM transcription),Medium,pdf p.204 (book p.190)
+PV0060,31,81,1050.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1050.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.216 (book p.202)
+PV0061,31,82,1290.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1290.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.222 (book p.208)
+PV0062,31,91,730.43,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,730.43,,,,,,Image/visualization (VLM transcription),Medium,pdf p.240 (book p.226)
+PV0063,31,92,518.88,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,518.88,,,,,,Image/visualization (VLM transcription),Medium,pdf p.228 (book p.214)
+PV0064,31,93,155.85,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,155.85,,,,,,Image/visualization (VLM transcription),Medium,pdf p.246 (book p.232)
+PV0065,31,94,64.61,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,64.61,,,,,,Image/visualization (VLM transcription),Medium,pdf p.252 (book p.238)
+PV0066,31,96,180.39,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,180.39,,,,,,Image/visualization (VLM transcription),Medium,pdf p.234 (book p.220)
+PV0067,32,16,2120.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,2120.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.66 (book p.52)
+PV0068,32,31,63540.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,63540.0,,,,,,Image/visualization (VLM transcription),High,pdf p.96 (book p.82); pdf p.104 (book p.90)
+PV0069,32,33,18880.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,18880.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.104 (book p.90)
+PV0070,32,35,13970.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,13970.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.104 (book p.90)
+PV0071,32,36,12760.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,12760.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.126 (book p.112)
+PV0072,33,18,4900.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,4900.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.78 (book p.64)
+PV0073,33,31,14310.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,14310.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.110 (book p.96)
+PV0074,33,32,14390.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,14390.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.110 (book p.96)
+PV0075,33,34,5920.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,5920.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.114 (book p.100)
+PV0076,33,35,26210.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,26210.0,,,,,,Image/visualization (VLM transcription),High,pdf p.110 (book p.96); pdf p.120 (book p.106)
+PV0077,33,64,3020.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,3020.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.168 (book p.154)
+PV0078,34,31,440.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,440.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.116 (book p.102)
+PV0079,34,32,390.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,390.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.116 (book p.102)
+PV0080,34,33,9310.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,9310.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.116 (book p.102)
+PV0081,35,11,506.27,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,506.27,,,,,,Image/visualization (VLM transcription),Medium,pdf p.36 (book p.22)
+PV0082,35,15,1790.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1790.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.60 (book p.46)
+PV0083,35,31,14160.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,14160.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.122 (book p.108)
+PV0084,35,32,18510.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,18510.0,,,,,,Image/visualization (VLM transcription),High,pdf p.102 (book p.88); pdf p.122 (book p.108)
+PV0085,35,33,21830.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,21830.0,,,,,,Image/visualization (VLM transcription),High,pdf p.108 (book p.94); pdf p.122 (book p.108)
+PV0086,35,34,1710.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1710.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.114 (book p.100)
+PV0087,35,36,3740.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,3740.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.126 (book p.112)
+PV0088,35,51,5090.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,5090.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.132 (book p.118)
+PV0089,35,52,3710.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,3710.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.138 (book p.124)
+PV0090,35,53,5330.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,5330.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.144 (book p.130)
+PV0091,35,61,5090.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,5090.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.150 (book p.136)
+PV0092,35,62,2490.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,2490.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.156 (book p.142)
+PV0093,35,63,3310.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,3310.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.162 (book p.148)
+PV0094,35,65,550.72,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,550.72,,,,,,Image/visualization (VLM transcription),Medium,pdf p.174 (book p.160)
+PV0095,35,74,1670.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1670.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.198 (book p.184)
+PV0096,35,76,157.65,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,157.65,,,,,,Image/visualization (VLM transcription),Medium,pdf p.210 (book p.196)
+PV0097,35,81,981.77,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,981.77,,,,,,Image/visualization (VLM transcription),Medium,pdf p.216 (book p.202)
+PV0098,35,91,298.4,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,298.4,,,,,,Image/visualization (VLM transcription),Medium,pdf p.240 (book p.226)
+PV0099,35,92,187.56,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,187.56,,,,,,Image/visualization (VLM transcription),Medium,pdf p.228 (book p.214)
+PV0100,35,93,886.77,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,886.77,,,,,,Image/visualization (VLM transcription),Medium,pdf p.246 (book p.232)
+PV0101,35,94,208.26,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,208.26,,,,,,Image/visualization (VLM transcription),Medium,pdf p.252 (book p.238)
+PV0102,35,96,596.33,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,596.33,,,,,,Image/visualization (VLM transcription),Medium,pdf p.234 (book p.220)
+PV0103,36,31,46920.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,46920.0,,,,,,Image/visualization (VLM transcription),High,pdf p.96 (book p.82); pdf p.128 (book p.114)
+PV0104,36,32,78650.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,78650.0,,,,,,Image/visualization (VLM transcription),High,pdf p.102 (book p.88); pdf p.128 (book p.114)
+PV0105,36,33,7370.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,7370.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.128 (book p.114)
+PV0106,51,31,536.55,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,536.55,,,,,,Image/visualization (VLM transcription),Medium,pdf p.134 (book p.120)
+PV0107,51,35,1320.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1320.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.134 (book p.120)
+PV0108,51,52,543.8,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,543.8,,,,,,Image/visualization (VLM transcription),Medium,pdf p.134 (book p.120)
+PV0109,51,94,41.73,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,41.73,,,,,,Image/visualization (VLM transcription),Medium,pdf p.252 (book p.238)
+PV0110,52,35,5390.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,5390.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.140 (book p.126)
+PV0111,52,51,613.08,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,613.08,,,,,,Image/visualization (VLM transcription),Medium,pdf p.140 (book p.126)
+PV0112,52,64,408.41,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,408.41,,,,,,Image/visualization (VLM transcription),Medium,pdf p.140 (book p.126)
+PV0113,53,35,451.93,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,451.93,,,,,,Image/visualization (VLM transcription),Medium,pdf p.146 (book p.132)
+PV0114,53,63,111.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,111.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.146 (book p.132)
+PV0115,53,73,127.1,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,127.1,,,,,,Image/visualization (VLM transcription),Medium,pdf p.146 (book p.132)
+PV0116,61,21,2610.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,2610.0,,,,,,Image/visualization (VLM transcription),High,pdf p.90 (book p.76); pdf p.152 (book p.138)
+PV0117,61,31,4530.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,4530.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.152 (book p.138)
+PV0118,61,62,4320.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,4320.0,,,,,,Image/visualization (VLM transcription),High,pdf p.152 (book p.138); pdf p.156 (book p.142)
+PV0119,62,35,11700.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,11700.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.158 (book p.144)
+PV0120,62,63,4250.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,4250.0,,,,,,Image/visualization (VLM transcription),High,pdf p.158 (book p.144); pdf p.162 (book p.148)
+PV0121,62,64,4660.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,4660.0,,,,,,Image/visualization (VLM transcription),High,pdf p.158 (book p.144); pdf p.168 (book p.154)
+PV0122,63,31,6110.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,6110.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.164 (book p.150)
+PV0123,63,35,7670.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,7670.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.164 (book p.150)
+PV0124,63,52,1630.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1630.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.138 (book p.124)
+PV0125,63,62,6650.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,6650.0,,,,,,Image/visualization (VLM transcription),High,pdf p.156 (book p.142); pdf p.164 (book p.150)
+PV0126,64,31,27570.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,27570.0,,,,,,Image/visualization (VLM transcription),High,pdf p.96 (book p.82); pdf p.170 (book p.156)
+PV0127,64,33,44720.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,44720.0,,,,,,Image/visualization (VLM transcription),High,pdf p.108 (book p.94); pdf p.170 (book p.156)
+PV0128,64,35,17350.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,17350.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.170 (book p.156)
+PV0129,64,51,3360.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,3360.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.132 (book p.118)
+PV0130,64,52,9000.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,9000.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.138 (book p.124)
+PV0131,64,65,2090.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,2090.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.174 (book p.160)
+PV0132,64,71,1770.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1770.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.180 (book p.166)
+PV0133,64,73,1700.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1700.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.192 (book p.178)
+PV0134,64,74,1630.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1630.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.198 (book p.184)
+PV0135,65,35,10280.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,10280.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.176 (book p.162)
+PV0136,65,64,2220.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,2220.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.176 (book p.162)
+PV0137,65,82,2800.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,2800.0,,,,,,Image/visualization (VLM transcription),High,pdf p.176 (book p.162); pdf p.222 (book p.208)
+PV0138,71,31,9610.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,9610.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.182 (book p.168)
+PV0139,71,35,428.39,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,428.39,,,,,,Image/visualization (VLM transcription),Medium,pdf p.182 (book p.168)
+PV0140,71,75,667.16,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,667.16,,,,,,Image/visualization (VLM transcription),High,pdf p.182 (book p.168); pdf p.204 (book p.190)
+PV0141,72,53,4660.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,4660.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.144 (book p.130)
+PV0142,72,71,1540.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1540.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.180 (book p.166)
+PV0143,72,75,854.91,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,854.91,,,,,,Image/visualization (VLM transcription),Medium,pdf p.204 (book p.190)
+PV0144,72,76,1670.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1670.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.210 (book p.196)
+PV0145,73,31,2350.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,2350.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.194 (book p.180)
+PV0146,73,72,6510.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,6510.0,,,,,,Image/visualization (VLM transcription),High,pdf p.186 (book p.172); pdf p.194 (book p.180)
+PV0147,73,74,2180.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,2180.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.198 (book p.184)
+PV0148,73,76,2970.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,2970.0,,,,,,Image/visualization (VLM transcription),High,pdf p.194 (book p.180); pdf p.210 (book p.196)
+PV0149,73,81,74.79,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,74.79,,,,,,Image/visualization (VLM transcription),Medium,pdf p.216 (book p.202)
+PV0150,73,93,33.77,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,33.77,,,,,,Image/visualization (VLM transcription),Medium,pdf p.246 (book p.232)
+PV0151,74,35,36510.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,36510.0,,,,,,Image/visualization (VLM transcription),High,pdf p.120 (book p.106); pdf p.200 (book p.186)
+PV0152,74,72,3800.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,3800.0,,,,,,Image/visualization (VLM transcription),High,pdf p.186 (book p.172); pdf p.200 (book p.186)
+PV0153,74,82,1670.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1670.0,,,,,,Image/visualization (VLM transcription),High,pdf p.200 (book p.186); pdf p.222 (book p.208)
+PV0154,75,13,184.03,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,184.03,,,,,,Image/visualization (VLM transcription),Medium,pdf p.206 (book p.192)
+PV0155,75,71,325.8,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,325.8,,,,,,Image/visualization (VLM transcription),Medium,pdf p.206 (book p.192)
+PV0156,75,73,361.16,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,361.16,,,,,,Image/visualization (VLM transcription),Medium,pdf p.206 (book p.192)
+PV0157,76,63,162.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,162.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.212 (book p.198)
+PV0158,76,72,3280.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,3280.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.212 (book p.198)
+PV0159,76,73,1700.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1700.0,,,,,,Image/visualization (VLM transcription),High,pdf p.192 (book p.178); pdf p.212 (book p.198)
+PV0160,81,31,55.51,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,55.51,,,,,,Image/visualization (VLM transcription),Medium,pdf p.218 (book p.204)
+PV0161,81,35,1380.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1380.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.218 (book p.204)
+PV0162,81,92,54.67,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,54.67,,,,,,Image/visualization (VLM transcription),Medium,pdf p.218 (book p.204)
+PV0163,82,64,1450.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1450.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.224 (book p.210)
+PV0164,82,71,641.18,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,641.18,,,,,,Image/visualization (VLM transcription),Medium,pdf p.224 (book p.210)
+PV0165,82,74,792.74,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,792.74,,,,,,Image/visualization (VLM transcription),Medium,pdf p.224 (book p.210)
+PV0166,91,31,162.99,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,162.99,,,,,,Image/visualization (VLM transcription),Medium,pdf p.242 (book p.228)
+PV0167,91,63,40.5,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,40.5,,,,,,Image/visualization (VLM transcription),Medium,pdf p.242 (book p.228)
+PV0168,91,95,28.13,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,28.13,,,,,,Image/visualization (VLM transcription),High,pdf p.242 (book p.228); pdf p.258 (book p.244)
+PV0169,92,35,493.59,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,493.59,,,,,,Image/visualization (VLM transcription),Medium,pdf p.230 (book p.216)
+PV0170,92,73,34.81,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,34.81,,,,,,Image/visualization (VLM transcription),Medium,pdf p.230 (book p.216)
+PV0171,92,96,227.56,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,227.56,,,,,,Image/visualization (VLM transcription),High,pdf p.230 (book p.216); pdf p.234 (book p.220)
+PV0172,93,16,1040.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,1040.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.248 (book p.234)
+PV0173,93,35,2980.0,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,2980.0,,,,,,Image/visualization (VLM transcription),Medium,pdf p.248 (book p.234)
+PV0174,93,63,556.76,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,556.76,,,,,,Image/visualization (VLM transcription),Medium,pdf p.248 (book p.234)
+PV0175,93,95,7.2,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,7.2,,,,,,Image/visualization (VLM transcription),Medium,pdf p.258 (book p.244)
+PV0176,94,92,0.27,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,0.27,,,,,,Image/visualization (VLM transcription),Medium,pdf p.254 (book p.240)
+PV0177,94,93,0.037,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,0.037,,,,,,Image/visualization (VLM transcription),Medium,pdf p.254 (book p.240)
+PV0178,94,95,36.81,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,36.81,,,,,,Image/visualization (VLM transcription),High,pdf p.254 (book p.240); pdf p.258 (book p.244)
+PV0179,95,91,0.072,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,0.072,,,,,,Image/visualization (VLM transcription),Medium,pdf p.260 (book p.246)
+PV0180,95,94,0.0048,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,0.0048,,,,,,Image/visualization (VLM transcription),Medium,pdf p.260 (book p.246)
+PV0181,96,35,100.17,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,100.17,,,,,,Image/visualization (VLM transcription),Medium,pdf p.236 (book p.222)
+PV0182,96,91,276.48,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,276.48,,,,,,Image/visualization (VLM transcription),Medium,pdf p.236 (book p.222)
+PV0183,96,92,79.08,IDR billion,2024,trade_province,True,sells_to,ALL,All commodities (total interregional trade),,,79.08,,,,,,Image/visualization (VLM transcription),High,pdf p.228 (book p.214); pdf p.236 (book p.222)
+H0001,3175,31,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0002,3210,32,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0003,3212,32,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0004,3307,33,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0005,3309,33,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0006,3321,33,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0007,3323,33,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0008,3324,33,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0009,3329,33,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0010,3404,34,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0011,3508,35,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0012,3509,35,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0013,3510,35,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0014,3515,35,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0015,3517,35,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0016,3518,35,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0017,3522,35,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0018,3524,35,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0019,3525,35,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0020,3529,35,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0021,3578,35,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0022,6310,63,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0023,7103,71,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0024,7104,71,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0025,7109,71,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0026,7171,71,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0027,7371,73,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0028,1105,11,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0029,1109,11,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0030,1110,11,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0031,1114,11,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0032,1201,12,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0033,1202,12,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0034,1206,12,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0035,1211,12,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0036,1212,12,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0037,1214,12,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0038,1216,12,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0039,1217,12,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0040,1278,12,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0041,1403,14,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0042,1404,14,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0043,1408,14,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0044,1410,14,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0045,1472,14,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0046,1506,15,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0047,1801,18,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0048,1903,19,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0049,1906,19,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0050,2101,21,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0051,2102,21,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0052,2103,21,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0053,2104,21,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0054,2105,21,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0055,2171,21,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0056,2172,21,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0057,3101,31,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0058,3172,31,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0059,3512,35,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0060,3526,35,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0061,3672,36,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0062,5101,51,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0063,5105,51,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0064,5107,51,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0065,5108,51,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0066,5171,51,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0067,5201,52,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0068,5203,52,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0069,5207,52,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0070,5301,53,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0071,5303,53,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0072,5304,53,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0073,5305,53,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0074,5306,53,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0075,5307,53,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0076,5308,53,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0077,5310,53,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0078,5311,53,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0079,5313,53,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0080,5314,53,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0081,5315,53,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0082,5316,53,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0083,5318,53,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0084,5320,53,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0085,5371,53,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0086,6101,61,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0087,6104,61,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0088,6111,61,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0089,6112,61,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0090,6171,61,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0091,6207,62,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0092,6302,63,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0093,6401,64,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0094,6471,64,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0095,6472,64,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0096,6474,64,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0097,6501,65,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0098,6503,65,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0099,6571,65,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0100,7105,71,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0101,7106,71,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0102,7172,71,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0103,7201,72,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0104,7202,72,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0105,7203,72,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0106,7204,72,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0107,7206,72,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0108,7207,72,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0109,7208,72,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0110,7209,72,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0111,7211,72,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0112,7212,72,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0113,7271,72,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0114,7301,73,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0115,7302,73,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0116,7303,73,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0117,7308,73,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0118,7311,73,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0119,7313,73,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0120,7401,74,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0121,7403,74,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0122,7404,74,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0123,7406,74,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0124,7407,74,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0125,7408,74,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0126,7410,74,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0127,7412,74,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0128,7414,74,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0129,7415,74,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0130,7471,74,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0131,7472,74,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0132,7502,75,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0133,7504,75,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0134,7505,75,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0135,7571,75,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0136,7602,76,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0137,7604,76,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0138,7605,76,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0139,7606,76,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0140,8101,81,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0141,8102,81,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0142,8103,81,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0143,8104,81,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0144,8105,81,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0145,8106,81,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0146,8107,81,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0147,8108,81,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0148,8109,81,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0149,8171,81,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0150,8172,81,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0151,8201,82,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0152,8202,82,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0153,8203,82,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0154,8204,82,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0155,8205,82,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0156,8206,82,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0157,8207,82,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0158,8208,82,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0159,8271,82,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0160,8272,82,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0161,9105,91,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0162,9106,91,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0163,9119,91,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0164,9202,92,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0165,9203,92,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0166,9207,92,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0167,9208,92,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0168,9301,93,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0169,9303,93,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0170,9304,93,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0171,9401,94,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0172,9404,94,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0173,9602,96,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0174,9603,96,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv
+H0175,9671,96,1,membership,,part_of,True,part_of,,,,,,,,,,,Derived (Kemendagri code prefix),High,all_regions_reference.csv

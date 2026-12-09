@@ -1,0 +1,186 @@
+{
+ "name": "Indonesia Interregional Trade and Logistics Network (multilayer)",
+ "name_id": "Jaringan Perdagangan dan Logistik Antarwilayah Indonesia (multilapis)",
+ "version": "1.1.0",
+ "date_published": "2026-12-09",
+ "domain": "Domain 9: Perdagangan dan logistik antarwilayah (interregional trade and logistics)",
+ "course": "Analisis Jejaring Sosial 2026-1 (S1 Informatika / S1 Data Science)",
+ "description": "Multilayer network of Indonesian regions built from public official documents that are not published as networks: documented kab/kota commodity flows, ferry, pioneer-shipping and toll-sea connectivity, and BPS province-level trade for 2024. All layers share one node table keyed by Kemendagri region codes.",
+ "creators": [
+  "[Nama 1]",
+  "[Nama 2]",
+  "[Nama 3]"
+ ],
+ "node_definition": "One administrative region: a kabupaten/kota (level=kabupaten_kota, 4-digit Kemendagri code) or a province (level=province, 2-digit code).",
+ "edge_definition": {
+  "trade_kabkota": {
+   "description": "kab/kota commodity trade (observed flows)",
+   "weight_unit": "documented_flow",
+   "weight_meaning": "1 = one documented origin->destination record for one commodity and one year"
+  },
+  "logistics_ferry": {
+   "description": "ferry crossings between kab/kota (PDDA 2023)",
+   "weight_unit": "trips/year",
+   "weight_meaning": "trips per year of all ferry services on the crossing"
+  },
+  "logistics_pioneer": {
+   "description": "scheduled pioneer shipping legs (Hubla decrees TA 2023 and TA 2025)",
+   "weight_unit": "voyages/year",
+   "weight_meaning": "scheduled round voyages per year using the leg (max over the decree years; not summed across years)"
+  },
+  "logistics_tollsea": {
+   "description": "toll-sea (tol laut) public-service cargo legs (Hubla decree TA 2024)",
+   "weight_unit": "routes",
+   "weight_meaning": "number of distinct decreed routes that use the leg (the decree gives no frequency)"
+  },
+  "trade_province": {
+   "description": "province-level trade 2024 (BPS PAW, top-3 partners)",
+   "weight_unit": "IDR billion",
+   "weight_meaning": "trade value of the printed partner relation"
+  },
+  "part_of": {
+   "description": "administrative hierarchy kab/kota -> province",
+   "weight_unit": "membership",
+   "weight_meaning": "1 = membership (derived from the Kemendagri code prefix)"
+  }
+ },
+ "directed": "mixed: see the per-edge column 'directed'. trade_*, pioneer, toll-sea edges and part_of are directed source->target; ferry crossings are undirected (False).",
+ "weighted": true,
+ "weight_note": "weight is NOT comparable across layers (see weight_unit). Never sum or compare weights across layers; analyse per layer. 10 ferry crossings are listed in PDDA 2023 with 0 trips in 2023 (weight 0 = crossing exists but no trips reported); structural analyses treat them as present, unweighted.",
+ "multigraph": "Yes. layer trade_kabkota has one edge per (origin, destination, commodity, year): 57 edges, 25 distinct directed pairs. Collapse before computing structural metrics.",
+ "counts": {
+  "nodes": 213,
+  "nodes_kabupaten_kota": 175,
+  "nodes_province": 38,
+  "edges_total": 750,
+  "edges_observed_relations": 575,
+  "edges_by_layer": {
+   "logistics_pioneer": 210,
+   "trade_province": 183,
+   "part_of": 175,
+   "logistics_ferry": 87,
+   "trade_kabkota": 57,
+   "logistics_tollsea": 38
+  },
+  "nodes_by_layer": {
+   "trade_kabkota": 27,
+   "logistics": 157,
+   "trade_province": 38
+  },
+  "distinct_directed_pairs_trade_kabkota": 25
+ },
+ "size_note": "Total 213 nodes and 750 edges (575 observed relations plus 175 derived hierarchy edges). The combined multilayer graph meets the 200-node / 500-edge target; no single observed layer does on its own (largest layer: logistics, 157 nodes). Weights are never comparable across layers; see datasheet.pdf.",
+ "time_range": {
+  "start": 2016,
+  "end": 2026,
+  "by_layer": {
+   "trade_kabkota": "2016-2026 (mixed: 2016, 2021, 2023, 2025, 2026)",
+   "logistics_ferry": "2023",
+   "logistics_pioneer": "2023 and 2025 (decrees)",
+   "logistics_tollsea": "2024 (decree)",
+   "trade_province": "2024"
+  },
+  "timestamp_column": "edges.csv:timestamp = year of observation; blank for part_of (time-invariant, Kemendagri 2025 codes)"
+ },
+ "collection_period": "2026-11-12 to 2026-11-15 (documents retrieved); analysis completed December 2026",
+ "geography": "Indonesia; 175 kab/kota and 38 provinces; coordinates in nodes.csv (WGS84, lon/lat) with coord_source",
+ "id_scheme": "Kemendagri kode wilayah (Kepmendagri 300.2.2-2138/2025) PP.KK with the dot removed; region_code keeps the dotted official code. Kemendagri codes are used because the BPS code service is protected by an anti-bot challenge; they coincide with BPS codes for almost all kab/kota but equivalence is not asserted.",
+ "commodity_code_scheme": "HS 2022 (prefix 'HS2022:'), chapter/heading level where the product is generic",
+ "sources": [
+  {
+   "id": "S00",
+   "name": "Kode dan Data Wilayah Administrasi Pemerintahan (Kepmendagri No. 300.2.2-2138 Tahun 2025)",
+   "publisher": "Kementerian Dalam Negeri (transcribed by github.com/cahyadsn/wilayah)",
+   "url": "https://raw.githubusercontent.com/cahyadsn/wilayah/master/db/wilayah.sql",
+   "observation_year": "2025"
+  },
+  {
+   "id": "S01",
+   "name": "Jumlah komoditas bahan pangan yang diperoleh OD / yang harus dicari OD-nya",
+   "publisher": "Pemkot Surabaya - Dinas Ketahanan Pangan dan Pertanian (Open Data Surabaya)",
+   "url": "https://opendata.surabaya.go.id/dataset/1300-6161-234 ; https://opendata.surabaya.go.id/dataset/1300-6162-234",
+   "observation_year": "2021"
+  },
+  {
+   "id": "S06",
+   "name": "Perhubungan Darat Dalam Angka (PDDA) 2016/2017/2022/2023",
+   "publisher": "Kementerian Perhubungan - Ditjen Perhubungan Darat",
+   "url": "https://hubdat.kemenhub.go.id/media/documents/Perhubungan_Darat_Dalam_Angka_PDDA_Tahun_2023_TJUIbJQ.pdf",
+   "observation_year": "2023"
+  },
+  {
+   "id": "S08",
+   "name": "SK Dirjen Hubla Jaringan Trayek Tol Laut TA 2024",
+   "publisher": "Kementerian Perhubungan (copy on PPID Kemendagri)",
+   "url": "https://ppid.kemendagri.go.id/storage/dokumen/9I7J7j271BCk2Bn3olm22IDwXTE6d30swLRlIx6h.pdf",
+   "observation_year": "2024"
+  },
+  {
+   "id": "S09",
+   "name": "Keputusan Dirjen Hubla: Jaringan Trayek Angkutan Laut Perintis TA 2023",
+   "publisher": "Kementerian Perhubungan - Ditjen Perhubungan Laut",
+   "url": "https://ppid.kemenhub.go.id/fileupload/informasi-berkala/20230512152206.SK_Jaringan_Trayek_Kapal_Perintis_Tahun_2023.pdf",
+   "observation_year": "2023"
+  },
+  {
+   "id": "S09b",
+   "name": "KP-DJPL 693 Tahun 2024: Jaringan Trayek Pelayaran Perintis TA 2025",
+   "publisher": "Kementerian Perhubungan (copy on PPID Kemendagri)",
+   "url": "https://ppid.kemendagri.go.id/storage/dokumen/qhDRpPHGBemTunAVFAuX3rrlS8qMX2ko5YGFKNrQ.pdf",
+   "observation_year": "2025"
+  },
+  {
+   "id": "S11",
+   "name": "Official government news / press releases documenting named shipments",
+   "publisher": "Badan Pangan Nasional; Pemprov DKI Jakarta (Berita Jakarta, BPKD); Badan Karantina Indonesia",
+   "url": "data/raw/narrative/fetch_log.csv (44 URLs; 20 retrieved)",
+   "observation_year": "2023-2026"
+  },
+  {
+   "id": "S12",
+   "name": "OpenStreetMap Nominatim geocoder",
+   "publisher": "OpenStreetMap Foundation (ODbL)",
+   "url": "https://nominatim.openstreetmap.org/",
+   "observation_year": "2026"
+  },
+  {
+   "id": "S21",
+   "name": "Perdagangan Antarwilayah Indonesia 2024 (Volume 7, 2025)",
+   "publisher": "Badan Pusat Statistik (BPS)",
+   "url": "https://www.bps.go.id/id/publication (ISSN 2745-6706); local copy docs/BPS0000-perdagangan_antar_wilayah_indonesia_2024.pdf (user-supplied)",
+   "observation_year": "2024"
+  }
+ ],
+ "license": {
+  "dataset": "CC BY 4.0 (compiled tables and annotations)",
+  "source_documents": "Public official documents and open data of Indonesian government bodies (BPS, Kemenhub, Bapanas, Pemkot Surabaya, Pemprov DKI Jakarta, Barantin); facts and relations extracted, not the documents themselves",
+  "coordinates": "OpenStreetMap contributors, ODbL 1.0 (Nominatim geocoding)",
+  "code": "MIT"
+ },
+ "personal_data": "None. Nodes are administrative regions; no individuals are represented.",
+ "files": {
+  "nodes.csv": "unified node table",
+  "edges.csv": "unified edge table (layer column)",
+  "metadata.json": "this file",
+  "datasheet.pdf": "datasheet following Gebru et al. (2021): 7 sections",
+  "notebook.ipynb": "executable analysis from nodes.csv/edges.csv",
+  "README.md": "bilingual (ID/EN) summary, usage and citation",
+  "layers/": "per-layer tables, evidence and review files",
+  "graphs/": "GEXF/GraphML (per layer, analysis-annotated, and all_layers.graphml)",
+  "analysis/": "node metrics and community assignments",
+  "code/": "pipeline scripts",
+  "requirements.txt": "library versions"
+ },
+ "known_limitations": [
+  "Layer trade_kabkota is a pool of documented flows (27 nodes), concentrated on Jakarta and Surabaya supply sheds; not nationally representative.",
+  "Layer trade_province contains only each province's top-3 partners (VLM-transcribed from map PDFs).",
+  "Layers use different years and weight units.",
+  "Port-to-kab/kota mapping depends on OSM geocoding; 2,029 candidate logistics legs were excluded."
+ ],
+ "software": {
+  "python": "3.14",
+  "networkx": "3.7",
+  "pandas": "3.1.1"
+ },
+ "cite_as": "[Authors] (2026). Indonesia Interregional Trade and Logistics Network (multilayer), version 1.1.0. Analisis Jejaring Sosial 2026-1. [DOI to be assigned on deposit]."
+}

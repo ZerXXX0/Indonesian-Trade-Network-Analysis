@@ -1,0 +1,352 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d8" for="edge" attr.name="years" attr.type="string"/>
+<key id="d7" for="edge" attr.name="commodities" attr.type="string"/>
+<key id="d6" for="edge" attr.name="n_commodities" attr.type="long"/>
+<key id="d5" for="node" attr.name="province_name" attr.type="string"/>
+<key id="d4" for="node" attr.name="island_group" attr.type="string"/>
+<key id="d3" for="node" attr.name="region_type" attr.type="string"/>
+<key id="d2" for="node" attr.name="region_code" attr.type="string"/>
+<key id="d1" for="node" attr.name="region_name" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="directed"><node id="3175">
+  <data key="d0">Kota Administrasi Jakarta Timur</data>
+  <data key="d1">Kota Administrasi Jakarta Timur</data>
+  <data key="d2">31.75</data>
+  <data key="d3">City</data>
+  <data key="d4">Java</data>
+  <data key="d5">Daerah Khusus Ibukota Jakarta</data>
+</node>
+<node id="3210">
+  <data key="d0">Kabupaten Majalengka</data>
+  <data key="d1">Kabupaten Majalengka</data>
+  <data key="d2">32.10</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Barat</data>
+</node>
+<node id="3212">
+  <data key="d0">Kabupaten Indramayu</data>
+  <data key="d1">Kabupaten Indramayu</data>
+  <data key="d2">32.12</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Barat</data>
+</node>
+<node id="3307">
+  <data key="d0">Kabupaten Wonosobo</data>
+  <data key="d1">Kabupaten Wonosobo</data>
+  <data key="d2">33.07</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Tengah</data>
+</node>
+<node id="3309">
+  <data key="d0">Kabupaten Boyolali</data>
+  <data key="d1">Kabupaten Boyolali</data>
+  <data key="d2">33.09</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Tengah</data>
+</node>
+<node id="3321">
+  <data key="d0">Kabupaten Demak</data>
+  <data key="d1">Kabupaten Demak</data>
+  <data key="d2">33.21</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Tengah</data>
+</node>
+<node id="3323">
+  <data key="d0">Kabupaten Temanggung</data>
+  <data key="d1">Kabupaten Temanggung</data>
+  <data key="d2">33.23</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Tengah</data>
+</node>
+<node id="3324">
+  <data key="d0">Kabupaten Kendal</data>
+  <data key="d1">Kabupaten Kendal</data>
+  <data key="d2">33.24</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Tengah</data>
+</node>
+<node id="3329">
+  <data key="d0">Kabupaten Brebes</data>
+  <data key="d1">Kabupaten Brebes</data>
+  <data key="d2">33.29</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Tengah</data>
+</node>
+<node id="3404">
+  <data key="d0">Kabupaten Sleman</data>
+  <data key="d1">Kabupaten Sleman</data>
+  <data key="d2">34.04</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Daerah Istimewa Yogyakarta</data>
+</node>
+<node id="3508">
+  <data key="d0">Kabupaten Lumajang</data>
+  <data key="d1">Kabupaten Lumajang</data>
+  <data key="d2">35.08</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Timur</data>
+</node>
+<node id="3509">
+  <data key="d0">Kabupaten Jember</data>
+  <data key="d1">Kabupaten Jember</data>
+  <data key="d2">35.09</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Timur</data>
+</node>
+<node id="3510">
+  <data key="d0">Kabupaten Banyuwangi</data>
+  <data key="d1">Kabupaten Banyuwangi</data>
+  <data key="d2">35.10</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Timur</data>
+</node>
+<node id="3515">
+  <data key="d0">Kabupaten Sidoarjo</data>
+  <data key="d1">Kabupaten Sidoarjo</data>
+  <data key="d2">35.15</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Timur</data>
+</node>
+<node id="3517">
+  <data key="d0">Kabupaten Jombang</data>
+  <data key="d1">Kabupaten Jombang</data>
+  <data key="d2">35.17</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Timur</data>
+</node>
+<node id="3518">
+  <data key="d0">Kabupaten Nganjuk</data>
+  <data key="d1">Kabupaten Nganjuk</data>
+  <data key="d2">35.18</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Timur</data>
+</node>
+<node id="3522">
+  <data key="d0">Kabupaten Bojonegoro</data>
+  <data key="d1">Kabupaten Bojonegoro</data>
+  <data key="d2">35.22</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Timur</data>
+</node>
+<node id="3524">
+  <data key="d0">Kabupaten Lamongan</data>
+  <data key="d1">Kabupaten Lamongan</data>
+  <data key="d2">35.24</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Timur</data>
+</node>
+<node id="3525">
+  <data key="d0">Kabupaten Gresik</data>
+  <data key="d1">Kabupaten Gresik</data>
+  <data key="d2">35.25</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Timur</data>
+</node>
+<node id="3529">
+  <data key="d0">Kabupaten Sumenep</data>
+  <data key="d1">Kabupaten Sumenep</data>
+  <data key="d2">35.29</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Timur</data>
+</node>
+<node id="3578">
+  <data key="d0">Kota Surabaya</data>
+  <data key="d1">Kota Surabaya</data>
+  <data key="d2">35.78</data>
+  <data key="d3">City</data>
+  <data key="d4">Java</data>
+  <data key="d5">Jawa Timur</data>
+</node>
+<node id="6310">
+  <data key="d0">Kabupaten Tanah Bumbu</data>
+  <data key="d1">Kabupaten Tanah Bumbu</data>
+  <data key="d2">63.10</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Kalimantan</data>
+  <data key="d5">Kalimantan Selatan</data>
+</node>
+<node id="7103">
+  <data key="d0">Kabupaten Kepulauan Sangihe</data>
+  <data key="d1">Kabupaten Kepulauan Sangihe</data>
+  <data key="d2">71.03</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Sulawesi</data>
+  <data key="d5">Sulawesi Utara</data>
+</node>
+<node id="7104">
+  <data key="d0">Kabupaten Kepulauan Talaud</data>
+  <data key="d1">Kabupaten Kepulauan Talaud</data>
+  <data key="d2">71.04</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Sulawesi</data>
+  <data key="d5">Sulawesi Utara</data>
+</node>
+<node id="7109">
+  <data key="d0">Kabupaten Kep. Siau Tagulandang Biaro</data>
+  <data key="d1">Kabupaten Kep. Siau Tagulandang Biaro</data>
+  <data key="d2">71.09</data>
+  <data key="d3">Regency</data>
+  <data key="d4">Sulawesi</data>
+  <data key="d5">Sulawesi Utara</data>
+</node>
+<node id="7171">
+  <data key="d0">Kota Manado</data>
+  <data key="d1">Kota Manado</data>
+  <data key="d2">71.71</data>
+  <data key="d3">City</data>
+  <data key="d4">Sulawesi</data>
+  <data key="d5">Sulawesi Utara</data>
+</node>
+<node id="7371">
+  <data key="d0">Kota Makassar</data>
+  <data key="d1">Kota Makassar</data>
+  <data key="d2">73.71</data>
+  <data key="d3">City</data>
+  <data key="d4">Sulawesi</data>
+  <data key="d5">Sulawesi Selatan</data>
+</node>
+<edge source="3210" target="3175">
+  <data key="d6">1</data>
+  <data key="d7">Bawang merah</data>
+  <data key="d8">2016</data>
+</edge>
+<edge source="3212" target="3175">
+  <data key="d6">1</data>
+  <data key="d7">Bawang merah</data>
+  <data key="d8">2016</data>
+</edge>
+<edge source="3307" target="3175">
+  <data key="d6">1</data>
+  <data key="d7">Cabai</data>
+  <data key="d8">2025</data>
+</edge>
+<edge source="3309" target="3175">
+  <data key="d6">1</data>
+  <data key="d7">Cabai</data>
+  <data key="d8">2025</data>
+</edge>
+<edge source="3321" target="3175">
+  <data key="d6">1</data>
+  <data key="d7">Bawang merah</data>
+  <data key="d8">2016</data>
+</edge>
+<edge source="3323" target="3175">
+  <data key="d6">1</data>
+  <data key="d7">Cabai</data>
+  <data key="d8">2023; 2025</data>
+</edge>
+<edge source="3324" target="3175">
+  <data key="d6">1</data>
+  <data key="d7">Bawang merah</data>
+  <data key="d8">2016</data>
+</edge>
+<edge source="3329" target="3175">
+  <data key="d6">1</data>
+  <data key="d7">Bawang merah</data>
+  <data key="d8">2016</data>
+</edge>
+<edge source="3404" target="3175">
+  <data key="d6">1</data>
+  <data key="d7">Cabai</data>
+  <data key="d8">2025</data>
+</edge>
+<edge source="3508" target="3175">
+  <data key="d6">1</data>
+  <data key="d7">Bawang merah</data>
+  <data key="d8">2016</data>
+</edge>
+<edge source="3508" target="3578">
+  <data key="d6">2</data>
+  <data key="d7">Daging ayam ras; Ikan</data>
+  <data key="d8">2021</data>
+</edge>
+<edge source="3509" target="3578">
+  <data key="d6">2</data>
+  <data key="d7">Beras; Ikan</data>
+  <data key="d8">2021</data>
+</edge>
+<edge source="3510" target="3175">
+  <data key="d6">1</data>
+  <data key="d7">Cabai</data>
+  <data key="d8">2025</data>
+</edge>
+<edge source="3510" target="3578">
+  <data key="d6">2</data>
+  <data key="d7">Beras; Ikan</data>
+  <data key="d8">2021</data>
+</edge>
+<edge source="3515" target="3578">
+  <data key="d6">2</data>
+  <data key="d7">Beras; Ikan</data>
+  <data key="d8">2021</data>
+</edge>
+<edge source="3517" target="3175">
+  <data key="d6">1</data>
+  <data key="d7">Cabai</data>
+  <data key="d8">2025</data>
+</edge>
+<edge source="3518" target="3578">
+  <data key="d6">3</data>
+  <data key="d7">Bawang merah; Bawang putih; Daging sapi</data>
+  <data key="d8">2021; 2025</data>
+</edge>
+<edge source="3522" target="3578">
+  <data key="d6">2</data>
+  <data key="d7">Beras; Daging ayam ras</data>
+  <data key="d8">2021</data>
+</edge>
+<edge source="3524" target="3578">
+  <data key="d6">2</data>
+  <data key="d7">Beras; Daging ayam ras</data>
+  <data key="d8">2021</data>
+</edge>
+<edge source="3525" target="3578">
+  <data key="d6">2</data>
+  <data key="d7">Daging ayam ras; Ikan</data>
+  <data key="d8">2021</data>
+</edge>
+<edge source="3529" target="3578">
+  <data key="d6">1</data>
+  <data key="d7">Ikan</data>
+  <data key="d8">2021</data>
+</edge>
+<edge source="7171" target="7103">
+  <data key="d6">6</data>
+  <data key="d7">Bawang merah; Bawang putih; Beras; Gula pasir; Minyak goreng; Telur</data>
+  <data key="d8">2025</data>
+</edge>
+<edge source="7171" target="7104">
+  <data key="d6">6</data>
+  <data key="d7">Bawang merah; Bawang putih; Beras; Gula pasir; Minyak goreng; Telur</data>
+  <data key="d8">2025</data>
+</edge>
+<edge source="7171" target="7109">
+  <data key="d6">6</data>
+  <data key="d7">Bawang merah; Bawang putih; Beras; Gula pasir; Minyak goreng; Telur</data>
+  <data key="d8">2025</data>
+</edge>
+<edge source="7371" target="6310">
+  <data key="d6">7</data>
+  <data key="d7">Bawang merah; Cabai; Cabai merah; Kubis/kol; Labu siam; Mangga; Tomat</data>
+  <data key="d8">2026</data>
+</edge>
+</graph></graphml>

@@ -62,6 +62,17 @@ def dedup_logistics():
     per = pd.read_csv(INTERIM / "perintis_legs_2023.csv")
     ferry["ref"] = ferry.table.str.split().str[0] + "#" + ferry.row_no.astype(str)
     per["ref"] = per.route_code.astype(str) + "#" + per.leg_seq.astype(str)
+    extra = []
+    for fn in ("perintis_legs_2025.csv", "tollaut_legs_2024.csv"):  # later-added decrees (extract_tables_2425.py)
+        if (INTERIM / fn).exists():
+            x = pd.read_csv(INTERIM / fn)
+            x["ref"] = x.route_code.astype(str) + "#" + x.leg_seq.astype(str)
+            extra.append(x)
+    if extra:
+        per = pd.concat([per] + extra, ignore_index=True)
+    # five 2023 routes (R-60, R-62..64, R-66) are printed on two table rows with the same code, so their refs repeat;
+    # the per-route metadata is identical, and merging on a repeated key would duplicate legs (and double-count voyages)
+    per = per.drop_duplicates("ref")
     legs = legs.merge(ferry[["ref", "crossing_raw", "trips", "passengers", "vehicles", "service", "source_url", "year"]],
                       on="ref", how="left")
     legs = legs.merge(per[["ref", "route_code", "target_voyages_per_year", "source_url", "year"]], on="ref", how="left",
@@ -97,13 +108,26 @@ def dedup_logistics():
                      "source_pages": ";".join(sorted({str(int(p)) for p in g.source_page})),
                      "refs": ";".join(g.ref), "source_url": g.source_url.iloc[0]})
     p = acc[acc.layer == "pioneer_sea_route"].copy()
+    p["yr"] = p.year.astype(int)
     for (u, v), g in p.groupby(["kab_a", "kab_b"]):
+        # one edge per leg; the same leg listed in several annual decrees is NOT double counted:
+        # annual voyages = max over the decree years of that year's summed target frequency
+        per_year = g.groupby("yr").target_voyages_per_year.apply(lambda x: x.fillna(0).sum())
         rows.append({"layer": "pioneer_sea_route", "directed": True, "source": u, "target": v,
                      "n_services": g.route_code.nunique(), "services": "; ".join(sorted(g.route_code.astype(str).unique())),
                      "trips_per_year": None, "passengers_per_year": None, "vehicles_per_year": None,
-                     "scheduled_voyages_per_year": g.target_voyages_per_year.fillna(0).sum(),
-                     "stated_distance_nm": g.stated_nm.min(), "year": 2023,
+                     "scheduled_voyages_per_year": per_year.max(),
+                     "stated_distance_nm": g.stated_nm.min(), "year": int(g.yr.max()),
+                     "decree_years": ";".join(str(y) for y in sorted(g.yr.unique())),
                      "source_pages": ";".join(sorted({str(int(x)) for x in g.source_page})),
+                     "refs": ";".join(g.ref), "source_url": g.sort_values("yr").source_url.iloc[-1]})
+    t = acc[acc.layer == "toll_sea_route"].copy()
+    for (u, v), g in t.groupby(["kab_a", "kab_b"]):
+        rows.append({"layer": "toll_sea_route", "directed": True, "source": u, "target": v,
+                     "n_services": g.route_code.nunique(), "services": "; ".join(sorted(g.route_code.astype(str).unique())),
+                     "trips_per_year": None, "passengers_per_year": None, "vehicles_per_year": None,
+                     "scheduled_voyages_per_year": None, "stated_distance_nm": g.stated_nm.min(), "year": 2024,
+                     "decree_years": "2024", "source_pages": ";".join(sorted({str(int(x)) for x in g.source_page})),
                      "refs": ";".join(g.ref), "source_url": g.source_url.iloc[0]})
     le = pd.DataFrame(rows)
     le.insert(0, "edge_id", [f"L{i:04d}" for i in range(1, len(le) + 1)])
