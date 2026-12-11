@@ -13,6 +13,7 @@ id,region_name,region_code,region_type,island_group
 1217,Kabupaten Samosir,12.17,Regency,Sumatra
 1278,Kota Gunungsitoli,12.78,City,Sumatra
 1403,Kabupaten Bengkalis,14.03,Regency,Sumatra
+1404,Kabupaten Indragiri Hilir,14.04,Regency,Sumatra
 1408,Kabupaten Siak,14.08,Regency,Sumatra
 1410,Kabupaten Kepulauan Meranti,14.10,Regency,Sumatra
 1472,Kota Dumai,14.72,City,Sumatra
@@ -27,6 +28,8 @@ id,region_name,region_code,region_type,island_group
 2105,Kabupaten Kepulauan Anambas,21.05,Regency,Sumatra
 2171,Kota Batam,21.71,City,Sumatra
 2172,Kota Tanjung Pinang,21.72,City,Sumatra
+3101,Kabupaten Administrasi Kepulauan Seribu,31.01,Regency,Java
+3172,Kota Administrasi Jakarta Utara,31.72,City,Java
 3510,Kabupaten Banyuwangi,35.10,Regency,Java
 3512,Kabupaten Situbondo,35.12,Regency,Java
 3524,Kabupaten Lamongan,35.24,Regency,Java
@@ -34,6 +37,14 @@ id,region_name,region_code,region_type,island_group
 3529,Kabupaten Sumenep,35.29,Regency,Java
 3578,Kota Surabaya,35.78,City,Java
 3672,Kota Cilegon,36.72,City,Java
+5101,Kabupaten Jembrana,51.01,Regency,Bali-Nusa Tenggara
+5105,Kabupaten Klungkung,51.05,Regency,Bali-Nusa Tenggara
+5107,Kabupaten Karangasem,51.07,Regency,Bali-Nusa Tenggara
+5108,Kabupaten Buleleng,51.08,Regency,Bali-Nusa Tenggara
+5171,Kota Denpasar,51.71,City,Bali-Nusa Tenggara
+5201,Kabupaten Lombok Barat,52.01,Regency,Bali-Nusa Tenggara
+5203,Kabupaten Lombok Timur,52.03,Regency,Bali-Nusa Tenggara
+5207,Kabupaten Sumbawa Barat,52.07,Regency,Bali-Nusa Tenggara
 5301,Kabupaten Kupang,53.01,Regency,Bali-Nusa Tenggara
 5303,Kabupaten Timor Tengah Utara,53.03,Regency,Bali-Nusa Tenggara
 5304,Kabupaten Belu,53.04,Regency,Bali-Nusa Tenggara
@@ -42,6 +53,7 @@ id,region_name,region_code,region_type,island_group
 5307,Kabupaten Sikka,53.07,Regency,Bali-Nusa Tenggara
 5308,Kabupaten Ende,53.08,Regency,Bali-Nusa Tenggara
 5310,Kabupaten Manggarai,53.10,Regency,Bali-Nusa Tenggara
+5311,Kabupaten Sumba Timur,53.11,Regency,Bali-Nusa Tenggara
 5313,Kabupaten Lembata,53.13,Regency,Bali-Nusa Tenggara
 5314,Kabupaten Rote Ndao,53.14,Regency,Bali-Nusa Tenggara
 5315,Kabupaten Manggarai Barat,53.15,Regency,Bali-Nusa Tenggara
@@ -61,22 +73,29 @@ id,region_name,region_code,region_type,island_group
 6471,Kota Balikpapan,64.71,City,Kalimantan
 6472,Kota Samarinda,64.72,City,Kalimantan
 6474,Kota Bontang,64.74,City,Kalimantan
+6501,Kabupaten Bulungan,65.01,Regency,Kalimantan
 6503,Kabupaten Nunukan,65.03,Regency,Kalimantan
 6571,Kota Tarakan,65.71,City,Kalimantan
 7103,Kabupaten Kepulauan Sangihe,71.03,Regency,Sulawesi
+7104,Kabupaten Kepulauan Talaud,71.04,Regency,Sulawesi
 7105,Kabupaten Minahasa Selatan,71.05,Regency,Sulawesi
+7106,Kabupaten Minahasa Utara,71.06,Regency,Sulawesi
 7109,Kabupaten Kep. Siau Tagulandang Biaro,71.09,Regency,Sulawesi
-7171,Kota Manado,71.71,City,Sulawesi
 7172,Kota Bitung,71.72,City,Sulawesi
+7201,Kabupaten Banggai,72.01,Regency,Sulawesi
+7202,Kabupaten Poso,72.02,Regency,Sulawesi
 7203,Kabupaten Donggala,72.03,Regency,Sulawesi
 7204,Kabupaten Toli-Toli,72.04,Regency,Sulawesi
 7206,Kabupaten Morowali,72.06,Regency,Sulawesi
+7207,Kabupaten Banggai Kepulauan,72.07,Regency,Sulawesi
 7208,Kabupaten Parigi Moutong,72.08,Regency,Sulawesi
 7209,Kabupaten Tojo Una Una,72.09,Regency,Sulawesi
 7211,Kabupaten Banggai Laut,72.11,Regency,Sulawesi
 7212,Kabupaten Morowali Utara,72.12,Regency,Sulawesi
+7271,Kota Palu,72.71,City,Sulawesi
 7301,Kabupaten Kepulauan Selayar,73.01,Regency,Sulawesi
 7302,Kabupaten Bulukumba,73.02,Regency,Sulawesi
+7303,Kabupaten Bantaeng,73.03,Regency,Sulawesi
 7308,Kabupaten Bone,73.08,Regency,Sulawesi
 7311,Kabupaten Barru,73.11,Regency,Sulawesi
 7313,Kabupaten Wajo,73.13,Regency,Sulawesi
@@ -87,6 +106,7 @@ id,region_name,region_code,region_type,island_group
 7406,Kabupaten Bombana,74.06,Regency,Sulawesi
 7407,Kabupaten Wakatobi,74.07,Regency,Sulawesi
 7408,Kabupaten Kolaka Utara,74.08,Regency,Sulawesi
+7410,Kabupaten Buton Utara,74.10,Regency,Sulawesi
 7412,Kabupaten Konawe Kepulauan,74.12,Regency,Sulawesi
 7414,Kabupaten Buton Tengah,74.14,Regency,Sulawesi
 7415,Kabupaten Buton Selatan,74.15,Regency,Sulawesi
@@ -112,6 +132,7 @@ id,region_name,region_code,region_type,island_group
 8171,Kota Ambon,81.71,City,Maluku
 8172,Kota Tual,81.72,City,Maluku
 8201,Kabupaten Halmahera Barat,82.01,Regency,Maluku
+8202,Kabupaten Halmahera Tengah,82.02,Regency,Maluku
 8203,Kabupaten Halmahera Utara,82.03,Regency,Maluku
 8204,Kabupaten Halmahera Selatan,82.04,Regency,Maluku
 8205,Kabupaten Kepulauan Sula,82.05,Regency,Maluku
@@ -122,9 +143,7 @@ id,region_name,region_code,region_type,island_group
 8272,Kota Tidore Kepulauan,82.72,City,Maluku
 9105,Kabupaten Kepulauan Yapen,91.05,Regency,Papua
 9106,Kabupaten Biak Numfor,91.06,Regency,Papua
-9115,Kabupaten Waropen,91.15,Regency,Papua
 9119,Kabupaten Supiori,91.19,Regency,Papua
-9120,Kabupaten Mamberamo Raya,91.20,Regency,Papua
 9202,Kabupaten Manokwari,92.02,Regency,Papua
 9203,Kabupaten Fak Fak,92.03,Regency,Papua
 9207,Kabupaten Teluk Wondama,92.07,Regency,Papua
@@ -136,3 +155,4 @@ id,region_name,region_code,region_type,island_group
 9404,Kabupaten Mimika,94.04,Regency,Papua
 9602,Kabupaten Sorong Selatan,96.02,Regency,Papua
 9603,Kabupaten Raja Ampat,96.03,Regency,Papua
+9671,Kota Sorong,96.71,City,Papua

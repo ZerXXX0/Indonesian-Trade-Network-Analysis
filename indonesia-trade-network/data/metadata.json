@@ -1,6 +1,6 @@
 {
  "dataset": "Indonesia Kabupaten/Kota Interregional Trade and Logistics Network",
- "generated": "2026-11-12T22:58:38",
+ "generated": "2026-12-09T22:26:08",
  "node_id_scheme": "Kemendagri kode wilayah (Kepmendagri 300.2.2-2138/2025) PP.KK with the dot removed; region_code keeps the dotted official code. Kemendagri codes are used because the BPS code service is protected by an anti-bot challenge; they coincide with BPS codes for almost all kab/kota but equivalence is not asserted.",
  "reference_regions": 514,
  "trade_network": {
@@ -22,15 +22,16 @@
   }
  },
  "logistics_network": {
-  "nodes": 137,
-  "edges": 233,
+  "nodes": 157,
+  "edges": 335,
   "by_layer": {
-   "pioneer_sea_route": 153,
-   "ferry_crossing": 80
+   "pioneer_sea_route": 210,
+   "ferry_crossing": 87,
+   "toll_sea_route": 38
   },
   "note": "Transport connectivity (ferry crossings, scheduled pioneer shipping legs). NOT commodity trade."
  },
- "review_records": 2093,
+ "review_records": 3588,
  "source_type_values": {
   "Table": "structured table/dataset row",
   "Narrative text": "official narrative web page (no table); excerpt stored in edge_evidence.csv"
@@ -42,19 +43,6 @@
   "scheduled_voyages_per_year": "sum over routes of target round voyages per year using the leg"
  },
  "licenses_and_terms": "Government open data / public documents; OSM geocoding results (c) OpenStreetMap contributors, ODbL.",
- "province_network": {
-  "source": "S21 BPS Perdagangan Antarwilayah Indonesia 2024 (VLM transcription of top-3 partner boxes)",
-  "nodes": 38,
-  "edges": 183,
-  "by_confidence": {
-   "Medium": 146,
-   "High": 37
-  },
-  "review_records": 5,
-  "year": 2024,
-  "weight": "trade_value, IDR billion (all commodities)",
-  "note": "Province x province top-3 backbone. Not kabupaten/kota; never merged into edges.csv."
- },
  "multilevel_network": {
   "nodes_total": 65,
   "kab_nodes": 27,

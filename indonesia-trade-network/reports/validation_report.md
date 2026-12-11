@@ -79,24 +79,24 @@ Top nodes by degree (in+out, distinct partners):
 
 ## Network readiness - logistics network (undirected projection)
 
-- Nodes: **137**; undirected kab-pairs: **143**; rows in logistics_edges.csv: **233** ({'pioneer_sea_route': 153, 'ferry_crossing': 80})
-- Connected components: **16**; largest: 64 nodes; sizes (top 10): [64, 16, 14, 8, 7, 4, 3, 3, 3, 3]
-- Density: 0.0153
+- Nodes: **157**; undirected kab-pairs: **198**; rows in logistics_edges.csv: **335** ({'pioneer_sea_route': 210, 'ferry_crossing': 87, 'toll_sea_route': 38})
+- Connected components: **13**; largest: 104 nodes; sizes (top 10): [104, 17, 7, 4, 4, 4, 3, 3, 3, 2]
+- Density: 0.0162
 
 Top nodes by degree:
 
-- Kabupaten Bintan (2101): degree 6
-- Kabupaten Kepulauan Selayar (7301): degree 6
+- Kota Makassar (7371): degree 12
+- Kabupaten Bintan (2101): degree 7
+- Kota Bitung (7172): degree 7
+- Kabupaten Kepulauan Selayar (7301): degree 7
+- Kabupaten Banggai (7201): degree 6
+- Kabupaten Banggai Laut (7211): degree 6
+- Kabupaten Muna (7403): degree 6
+- Kabupaten Bombana (7406): degree 6
 - Kota Tanjung Pinang (2172): degree 5
 - Kabupaten Kupang (5301): degree 5
-- Kabupaten Kotabaru (6302): degree 5
-- Kabupaten Banggai Laut (7211): degree 5
-- Kota Bau Bau (7472): degree 5
-- Kota Ambon (8171): degree 5
-- Kabupaten Biak Numfor (9106): degree 5
-- Kabupaten Natuna (2103): degree 4
 
 ## Assignment thresholds (200 nodes / 500 edges)
 
 - Trade network: 27 nodes / 57 edges -> **NOT MET**
-- Logistics network (separate, not trade): 137 nodes / 233 edges -> **NOT MET**
+- Logistics network (separate, not trade): 157 nodes / 335 edges -> **NOT MET**

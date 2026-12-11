@@ -1,0 +1,442 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-09">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="5" title="n_commodities" type="long" />
+      <attribute id="6" title="commodities" type="string" />
+      <attribute id="7" title="years" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="region_name" type="string" />
+      <attribute id="1" title="region_code" type="string" />
+      <attribute id="2" title="region_type" type="string" />
+      <attribute id="3" title="island_group" type="string" />
+      <attribute id="4" title="province_name" type="string" />
+    </attributes>
+    <nodes>
+      <node id="3175" label="Kota Administrasi Jakarta Timur">
+        <attvalues>
+          <attvalue for="0" value="Kota Administrasi Jakarta Timur" />
+          <attvalue for="1" value="31.75" />
+          <attvalue for="2" value="City" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Daerah Khusus Ibukota Jakarta" />
+        </attvalues>
+      </node>
+      <node id="3210" label="Kabupaten Majalengka">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Majalengka" />
+          <attvalue for="1" value="32.10" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Barat" />
+        </attvalues>
+      </node>
+      <node id="3212" label="Kabupaten Indramayu">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Indramayu" />
+          <attvalue for="1" value="32.12" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Barat" />
+        </attvalues>
+      </node>
+      <node id="3307" label="Kabupaten Wonosobo">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Wonosobo" />
+          <attvalue for="1" value="33.07" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Tengah" />
+        </attvalues>
+      </node>
+      <node id="3309" label="Kabupaten Boyolali">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Boyolali" />
+          <attvalue for="1" value="33.09" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Tengah" />
+        </attvalues>
+      </node>
+      <node id="3321" label="Kabupaten Demak">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Demak" />
+          <attvalue for="1" value="33.21" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Tengah" />
+        </attvalues>
+      </node>
+      <node id="3323" label="Kabupaten Temanggung">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Temanggung" />
+          <attvalue for="1" value="33.23" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Tengah" />
+        </attvalues>
+      </node>
+      <node id="3324" label="Kabupaten Kendal">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kendal" />
+          <attvalue for="1" value="33.24" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Tengah" />
+        </attvalues>
+      </node>
+      <node id="3329" label="Kabupaten Brebes">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Brebes" />
+          <attvalue for="1" value="33.29" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Tengah" />
+        </attvalues>
+      </node>
+      <node id="3404" label="Kabupaten Sleman">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Sleman" />
+          <attvalue for="1" value="34.04" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Daerah Istimewa Yogyakarta" />
+        </attvalues>
+      </node>
+      <node id="3508" label="Kabupaten Lumajang">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Lumajang" />
+          <attvalue for="1" value="35.08" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Timur" />
+        </attvalues>
+      </node>
+      <node id="3509" label="Kabupaten Jember">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Jember" />
+          <attvalue for="1" value="35.09" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Timur" />
+        </attvalues>
+      </node>
+      <node id="3510" label="Kabupaten Banyuwangi">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Banyuwangi" />
+          <attvalue for="1" value="35.10" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Timur" />
+        </attvalues>
+      </node>
+      <node id="3515" label="Kabupaten Sidoarjo">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Sidoarjo" />
+          <attvalue for="1" value="35.15" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Timur" />
+        </attvalues>
+      </node>
+      <node id="3517" label="Kabupaten Jombang">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Jombang" />
+          <attvalue for="1" value="35.17" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Timur" />
+        </attvalues>
+      </node>
+      <node id="3518" label="Kabupaten Nganjuk">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Nganjuk" />
+          <attvalue for="1" value="35.18" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Timur" />
+        </attvalues>
+      </node>
+      <node id="3522" label="Kabupaten Bojonegoro">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Bojonegoro" />
+          <attvalue for="1" value="35.22" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Timur" />
+        </attvalues>
+      </node>
+      <node id="3524" label="Kabupaten Lamongan">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Lamongan" />
+          <attvalue for="1" value="35.24" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Timur" />
+        </attvalues>
+      </node>
+      <node id="3525" label="Kabupaten Gresik">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Gresik" />
+          <attvalue for="1" value="35.25" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Timur" />
+        </attvalues>
+      </node>
+      <node id="3529" label="Kabupaten Sumenep">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Sumenep" />
+          <attvalue for="1" value="35.29" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Timur" />
+        </attvalues>
+      </node>
+      <node id="3578" label="Kota Surabaya">
+        <attvalues>
+          <attvalue for="0" value="Kota Surabaya" />
+          <attvalue for="1" value="35.78" />
+          <attvalue for="2" value="City" />
+          <attvalue for="3" value="Java" />
+          <attvalue for="4" value="Jawa Timur" />
+        </attvalues>
+      </node>
+      <node id="6310" label="Kabupaten Tanah Bumbu">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Tanah Bumbu" />
+          <attvalue for="1" value="63.10" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Kalimantan" />
+          <attvalue for="4" value="Kalimantan Selatan" />
+        </attvalues>
+      </node>
+      <node id="7103" label="Kabupaten Kepulauan Sangihe">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kepulauan Sangihe" />
+          <attvalue for="1" value="71.03" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Sulawesi" />
+          <attvalue for="4" value="Sulawesi Utara" />
+        </attvalues>
+      </node>
+      <node id="7104" label="Kabupaten Kepulauan Talaud">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kepulauan Talaud" />
+          <attvalue for="1" value="71.04" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Sulawesi" />
+          <attvalue for="4" value="Sulawesi Utara" />
+        </attvalues>
+      </node>
+      <node id="7109" label="Kabupaten Kep. Siau Tagulandang Biaro">
+        <attvalues>
+          <attvalue for="0" value="Kabupaten Kep. Siau Tagulandang Biaro" />
+          <attvalue for="1" value="71.09" />
+          <attvalue for="2" value="Regency" />
+          <attvalue for="3" value="Sulawesi" />
+          <attvalue for="4" value="Sulawesi Utara" />
+        </attvalues>
+      </node>
+      <node id="7171" label="Kota Manado">
+        <attvalues>
+          <attvalue for="0" value="Kota Manado" />
+          <attvalue for="1" value="71.71" />
+          <attvalue for="2" value="City" />
+          <attvalue for="3" value="Sulawesi" />
+          <attvalue for="4" value="Sulawesi Utara" />
+        </attvalues>
+      </node>
+      <node id="7371" label="Kota Makassar">
+        <attvalues>
+          <attvalue for="0" value="Kota Makassar" />
+          <attvalue for="1" value="73.71" />
+          <attvalue for="2" value="City" />
+          <attvalue for="3" value="Sulawesi" />
+          <attvalue for="4" value="Sulawesi Selatan" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="3210" target="3175" id="0">
+        <attvalues>
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="Bawang merah" />
+          <attvalue for="7" value="2016" />
+        </attvalues>
+      </edge>
+      <edge source="3212" target="3175" id="1">
+        <attvalues>
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="Bawang merah" />
+          <attvalue for="7" value="2016" />
+        </attvalues>
+      </edge>
+      <edge source="3307" target="3175" id="2">
+        <attvalues>
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="Cabai" />
+          <attvalue for="7" value="2025" />
+        </attvalues>
+      </edge>
+      <edge source="3309" target="3175" id="3">
+        <attvalues>
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="Cabai" />
+          <attvalue for="7" value="2025" />
+        </attvalues>
+      </edge>
+      <edge source="3321" target="3175" id="4">
+        <attvalues>
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="Bawang merah" />
+          <attvalue for="7" value="2016" />
+        </attvalues>
+      </edge>
+      <edge source="3323" target="3175" id="5">
+        <attvalues>
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="Cabai" />
+          <attvalue for="7" value="2023; 2025" />
+        </attvalues>
+      </edge>
+      <edge source="3324" target="3175" id="6">
+        <attvalues>
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="Bawang merah" />
+          <attvalue for="7" value="2016" />
+        </attvalues>
+      </edge>
+      <edge source="3329" target="3175" id="7">
+        <attvalues>
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="Bawang merah" />
+          <attvalue for="7" value="2016" />
+        </attvalues>
+      </edge>
+      <edge source="3404" target="3175" id="8">
+        <attvalues>
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="Cabai" />
+          <attvalue for="7" value="2025" />
+        </attvalues>
+      </edge>
+      <edge source="3508" target="3175" id="9">
+        <attvalues>
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="Bawang merah" />
+          <attvalue for="7" value="2016" />
+        </attvalues>
+      </edge>
+      <edge source="3508" target="3578" id="10">
+        <attvalues>
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="Daging ayam ras; Ikan" />
+          <attvalue for="7" value="2021" />
+        </attvalues>
+      </edge>
+      <edge source="3509" target="3578" id="11">
+        <attvalues>
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="Beras; Ikan" />
+          <attvalue for="7" value="2021" />
+        </attvalues>
+      </edge>
+      <edge source="3510" target="3175" id="12">
+        <attvalues>
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="Cabai" />
+          <attvalue for="7" value="2025" />
+        </attvalues>
+      </edge>
+      <edge source="3510" target="3578" id="13">
+        <attvalues>
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="Beras; Ikan" />
+          <attvalue for="7" value="2021" />
+        </attvalues>
+      </edge>
+      <edge source="3515" target="3578" id="14">
+        <attvalues>
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="Beras; Ikan" />
+          <attvalue for="7" value="2021" />
+        </attvalues>
+      </edge>
+      <edge source="3517" target="3175" id="15">
+        <attvalues>
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="Cabai" />
+          <attvalue for="7" value="2025" />
+        </attvalues>
+      </edge>
+      <edge source="3518" target="3578" id="16">
+        <attvalues>
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="Bawang merah; Bawang putih; Daging sapi" />
+          <attvalue for="7" value="2021; 2025" />
+        </attvalues>
+      </edge>
+      <edge source="3522" target="3578" id="17">
+        <attvalues>
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="Beras; Daging ayam ras" />
+          <attvalue for="7" value="2021" />
+        </attvalues>
+      </edge>
+      <edge source="3524" target="3578" id="18">
+        <attvalues>
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="Beras; Daging ayam ras" />
+          <attvalue for="7" value="2021" />
+        </attvalues>
+      </edge>
+      <edge source="3525" target="3578" id="19">
+        <attvalues>
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="Daging ayam ras; Ikan" />
+          <attvalue for="7" value="2021" />
+        </attvalues>
+      </edge>
+      <edge source="3529" target="3578" id="20">
+        <attvalues>
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="Ikan" />
+          <attvalue for="7" value="2021" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7103" id="21">
+        <attvalues>
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="Bawang merah; Bawang putih; Beras; Gula pasir; Minyak goreng; Telur" />
+          <attvalue for="7" value="2025" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7104" id="22">
+        <attvalues>
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="Bawang merah; Bawang putih; Beras; Gula pasir; Minyak goreng; Telur" />
+          <attvalue for="7" value="2025" />
+        </attvalues>
+      </edge>
+      <edge source="7171" target="7109" id="23">
+        <attvalues>
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="Bawang merah; Bawang putih; Beras; Gula pasir; Minyak goreng; Telur" />
+          <attvalue for="7" value="2025" />
+        </attvalues>
+      </edge>
+      <edge source="7371" target="6310" id="24">
+        <attvalues>
+          <attvalue for="5" value="7" />
+          <attvalue for="6" value="Bawang merah; Cabai; Cabai merah; Kubis/kol; Labu siam; Mangga; Tomat" />
+          <attvalue for="7" value="2026" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

@@ -1,0 +1,658 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns:viz="http://www.gexf.net/1.2draft/viz" xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-09">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="island" type="string" />
+      <attribute id="1" title="community_louvain" type="long" />
+      <attribute id="2" title="degree" type="double" />
+      <attribute id="3" title="betweenness" type="double" />
+      <attribute id="4" title="pagerank" type="double" />
+    </attributes>
+    <nodes>
+      <node id="11" label="Aceh">
+        <viz:color r="0" g="158" b="115" a="1.0" />
+        <viz:size value="10.884810614870574" />
+        <viz:position x="95.32" y="5.55" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.10810810810810811" />
+          <attvalue for="3" value="0.0009676343009676345" />
+          <attvalue for="4" value="0.021620309332260106" />
+        </attvalues>
+      </node>
+      <node id="12" label="Sumatera Utara">
+        <viz:color r="0" g="158" b="115" a="1.0" />
+        <viz:size value="11.911000535464863" />
+        <viz:position x="98.67" y="3.59" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.1891891891891892" />
+          <attvalue for="3" value="0.00797225797225797" />
+          <attvalue for="4" value="0.029311123905157593" />
+        </attvalues>
+      </node>
+      <node id="13" label="Sumatera Barat">
+        <viz:color r="213" g="94" b="0" a="1.0" />
+        <viz:size value="9.481287095106088" />
+        <viz:position x="100.35" y="-0.95" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.16216216216216217" />
+          <attvalue for="3" value="0.005005005005005004" />
+          <attvalue for="4" value="0.011101555520141295" />
+        </attvalues>
+      </node>
+      <node id="14" label="Riau">
+        <viz:color r="0" g="158" b="115" a="1.0" />
+        <viz:size value="10.936092739294828" />
+        <viz:position x="101.45" y="0.51" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.16216216216216217" />
+          <attvalue for="3" value="0.0045045045045045045" />
+          <attvalue for="4" value="0.022004644923495305" />
+        </attvalues>
+      </node>
+      <node id="15" label="Jambi">
+        <viz:color r="213" g="94" b="0" a="1.0" />
+        <viz:size value="9.299070782596237" />
+        <viz:position x="103.61" y="-1.61" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.16216216216216217" />
+          <attvalue for="3" value="0.006793698460365127" />
+          <attvalue for="4" value="0.009735929290974258" />
+        </attvalues>
+      </node>
+      <node id="16" label="Sumatera Selatan">
+        <viz:color r="213" g="94" b="0" a="1.0" />
+        <viz:size value="10.282976373063375" />
+        <viz:position x="104.76" y="-2.98" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.1891891891891892" />
+          <attvalue for="3" value="0.008508508508508508" />
+          <attvalue for="4" value="0.017109842541981182" />
+        </attvalues>
+      </node>
+      <node id="17" label="Bengkulu">
+        <viz:color r="213" g="94" b="0" a="1.0" />
+        <viz:size value="8.898519507514205" />
+        <viz:position x="102.26" y="-3.8" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.10810810810810811" />
+          <attvalue for="3" value="0.001251251251251251" />
+          <attvalue for="4" value="0.0067339844055581775" />
+        </attvalues>
+      </node>
+      <node id="18" label="Lampung">
+        <viz:color r="213" g="94" b="0" a="1.0" />
+        <viz:size value="11.453811757719905" />
+        <viz:position x="105.26" y="-5.43" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.16216216216216217" />
+          <attvalue for="3" value="0.0031281281281281275" />
+          <attvalue for="4" value="0.025884707367749164" />
+        </attvalues>
+      </node>
+      <node id="19" label="Kepulauan Bangka Belitung">
+        <viz:color r="213" g="94" b="0" a="1.0" />
+        <viz:size value="8.837069861413456" />
+        <viz:position x="106.11" y="-2.13" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.13513513513513514" />
+          <attvalue for="3" value="0.0031072739406072737" />
+          <attvalue for="4" value="0.006273447984134983" />
+        </attvalues>
+      </node>
+      <node id="21" label="Kepulauan Riau">
+        <viz:color r="0" g="158" b="115" a="1.0" />
+        <viz:size value="9.86343485996766" />
+        <viz:position x="104.45" y="0.92" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.13513513513513514" />
+          <attvalue for="3" value="0.003989108155774823" />
+          <attvalue for="4" value="0.01396557468464012" />
+        </attvalues>
+      </node>
+      <node id="31" label="DKI Jakarta">
+        <viz:color r="213" g="94" b="0" a="1.0" />
+        <viz:size value="32.0" />
+        <viz:position x="106.85" y="-6.05" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Java" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.8648648648648649" />
+          <attvalue for="3" value="0.4613135571468905" />
+          <attvalue for="4" value="0.17986880015606235" />
+        </attvalues>
+      </node>
+      <node id="32" label="Jawa Barat">
+        <viz:color r="213" g="94" b="0" a="1.0" />
+        <viz:size value="22.825384603292186" />
+        <viz:position x="107.75" y="-7.05" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Java" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.24324324324324326" />
+          <attvalue for="3" value="0.012631083464416796" />
+          <attvalue for="4" value="0.11110933918526358" />
+        </attvalues>
+      </node>
+      <node id="33" label="Jawa Tengah">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="20.83634409180482" />
+        <viz:position x="110.42" y="-6.99" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Java" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.21621621621621623" />
+          <attvalue for="3" value="0.01048667715334382" />
+          <attvalue for="4" value="0.09620240875763716" />
+        </attvalues>
+      </node>
+      <node id="34" label="DI Yogyakarta">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="9.915063486652704" />
+        <viz:position x="110.37" y="-7.8" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Java" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.10810810810810811" />
+          <attvalue for="3" value="0.0" />
+          <attvalue for="4" value="0.014352507148621133" />
+        </attvalues>
+      </node>
+      <node id="35" label="Jawa Timur">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="26.91511919641943" />
+        <viz:position x="112.75" y="-7.25" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Java" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.6486486486486487" />
+          <attvalue for="3" value="0.21626058292724962" />
+          <attvalue for="4" value="0.14175999144453605" />
+        </attvalues>
+      </node>
+      <node id="36" label="Banten">
+        <viz:color r="213" g="94" b="0" a="1.0" />
+        <viz:size value="11.994970382833628" />
+        <viz:position x="105.8" y="-6.4" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Java" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.16216216216216217" />
+          <attvalue for="3" value="0.0044061919061919065" />
+          <attvalue for="4" value="0.029940438725803736" />
+        </attvalues>
+      </node>
+      <node id="51" label="Bali">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="9.975460741910663" />
+        <viz:position x="115.22" y="-8.65" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Bali-Nusa Tenggara" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.13513513513513514" />
+          <attvalue for="3" value="0.004077199910533244" />
+          <attvalue for="4" value="0.014805156391786489" />
+        </attvalues>
+      </node>
+      <node id="52" label="Nusa Tenggara Barat">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="9.918040749724117" />
+        <viz:position x="116.12" y="-8.58" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Bali-Nusa Tenggara" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.10810810810810811" />
+          <attvalue for="3" value="0.0008758758758758758" />
+          <attvalue for="4" value="0.014374820345971293" />
+        </attvalues>
+      </node>
+      <node id="53" label="Nusa Tenggara Timur">
+        <viz:color r="204" g="121" b="167" a="1.0" />
+        <viz:size value="10.6651752201021" />
+        <viz:position x="123.61" y="-10.18" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Bali-Nusa Tenggara" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.13513513513513514" />
+          <attvalue for="3" value="0.0018258643258643257" />
+          <attvalue for="4" value="0.019974244543559744" />
+        </attvalues>
+      </node>
+      <node id="61" label="Kalimantan Barat">
+        <viz:color r="213" g="94" b="0" a="1.0" />
+        <viz:size value="10.395095979320459" />
+        <viz:position x="109.33" y="-0.03" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Kalimantan" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.13513513513513514" />
+          <attvalue for="3" value="0.007121911288577953" />
+          <attvalue for="4" value="0.017950126669124166" />
+        </attvalues>
+      </node>
+      <node id="62" label="Kalimantan Tengah">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="10.361044215066245" />
+        <viz:position x="113.92" y="-2.21" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Kalimantan" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.10810810810810811" />
+          <attvalue for="3" value="0.001251251251251251" />
+          <attvalue for="4" value="0.01769492458664073" />
+        </attvalues>
+      </node>
+      <node id="63" label="Kalimantan Selatan">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="10.480276619061263" />
+        <viz:position x="114.83" y="-3.44" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Kalimantan" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.24324324324324326" />
+          <attvalue for="3" value="0.027138493805160473" />
+          <attvalue for="4" value="0.018588515813570176" />
+        </attvalues>
+      </node>
+      <node id="64" label="Kalimantan Timur">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="11.124596792667043" />
+        <viz:position x="117.15" y="-0.5" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Kalimantan" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.2972972972972973" />
+          <attvalue for="3" value="0.032926241259574586" />
+          <attvalue for="4" value="0.02341739483618758" />
+        </attvalues>
+      </node>
+      <node id="65" label="Kalimantan Utara">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="8.688395558207686" />
+        <viz:position x="117.36" y="2.84" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Kalimantan" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.10810810810810811" />
+          <attvalue for="3" value="0.0004254254254254254" />
+          <attvalue for="4" value="0.005159203461982474" />
+        </attvalues>
+      </node>
+      <node id="71" label="Sulawesi Utara">
+        <viz:color r="213" g="94" b="0" a="1.0" />
+        <viz:size value="9.401165637112216" />
+        <viz:position x="124.84" y="1.47" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sulawesi" />
+          <attvalue for="1" value="1" />
+          <attvalue for="2" value="0.16216216216216217" />
+          <attvalue for="3" value="0.005048730048730049" />
+          <attvalue for="4" value="0.010501082581969957" />
+        </attvalues>
+      </node>
+      <node id="72" label="Sulawesi Tengah">
+        <viz:color r="204" g="121" b="167" a="1.0" />
+        <viz:size value="10.458410478660504" />
+        <viz:position x="119.87" y="-0.9" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sulawesi" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.1891891891891892" />
+          <attvalue for="3" value="0.010071380904714237" />
+          <attvalue for="4" value="0.018424639295323158" />
+        </attvalues>
+      </node>
+      <node id="73" label="Sulawesi Selatan">
+        <viz:color r="204" g="121" b="167" a="1.0" />
+        <viz:size value="10.307367902749933" />
+        <viz:position x="119.43" y="-5.15" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sulawesi" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.2702702702702703" />
+          <attvalue for="3" value="0.025621271454604785" />
+          <attvalue for="4" value="0.01729264567442668" />
+        </attvalues>
+      </node>
+      <node id="74" label="Sulawesi Tenggara">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="9.331658552615751" />
+        <viz:position x="122.51" y="-3.97" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sulawesi" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.13513513513513514" />
+          <attvalue for="3" value="0.003002040502040502" />
+          <attvalue for="4" value="0.009980159419856414" />
+        </attvalues>
+      </node>
+      <node id="75" label="Gorontalo">
+        <viz:color r="204" g="121" b="167" a="1.0" />
+        <viz:size value="8.813921267020955" />
+        <viz:position x="123.06" y="0.54" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sulawesi" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.13513513513513514" />
+          <attvalue for="3" value="0.0034320034320034316" />
+          <attvalue for="4" value="0.006099960071690058" />
+        </attvalues>
+      </node>
+      <node id="76" label="Sulawesi Barat">
+        <viz:color r="204" g="121" b="167" a="1.0" />
+        <viz:size value="9.366557159704227" />
+        <viz:position x="118.89" y="-2.68" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Sulawesi" />
+          <attvalue for="1" value="3" />
+          <attvalue for="2" value="0.10810810810810811" />
+          <attvalue for="3" value="0.0018258643258643257" />
+          <attvalue for="4" value="0.010241708194194827" />
+        </attvalues>
+      </node>
+      <node id="81" label="Maluku">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="8.757877754452814" />
+        <viz:position x="128.18" y="-3.7" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Maluku" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.10810810810810811" />
+          <attvalue for="3" value="0.00018768768768768769" />
+          <attvalue for="4" value="0.005679940098266607" />
+        </attvalues>
+      </node>
+      <node id="82" label="Maluku Utara">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="8.741101851980083" />
+        <viz:position x="127.57" y="0.73" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Maluku" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.13513513513513514" />
+          <attvalue for="3" value="0.0031507698174364834" />
+          <attvalue for="4" value="0.0055542125378788875" />
+        </attvalues>
+      </node>
+      <node id="91" label="Papua">
+        <viz:color r="0" g="158" b="115" a="1.0" />
+        <viz:size value="10.089301251533506" />
+        <viz:position x="140.72" y="-2.53" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Papua" />
+          <attvalue for="1" value="2" />
+          <attvalue for="2" value="0.16216216216216217" />
+          <attvalue for="3" value="0.02070522903856237" />
+          <attvalue for="4" value="0.0156583378865788" />
+        </attvalues>
+      </node>
+      <node id="92" label="Papua Barat">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="8.733891694006402" />
+        <viz:position x="134.06" y="-0.86" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Papua" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.16216216216216217" />
+          <attvalue for="3" value="0.0031281281281281275" />
+          <attvalue for="4" value="0.00550017576855965" />
+        </attvalues>
+      </node>
+      <node id="93" label="Papua Selatan">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="8.693107910641716" />
+        <viz:position x="140.4" y="-8.49" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Papua" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.1891891891891892" />
+          <attvalue for="3" value="0.025049454216120887" />
+          <attvalue for="4" value="0.005194520344408367" />
+        </attvalues>
+      </node>
+      <node id="94" label="Papua Tengah">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="8.663807992523427" />
+        <viz:position x="135.5" y="-3.37" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Papua" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.16216216216216217" />
+          <attvalue for="3" value="0.015877782544449215" />
+          <attvalue for="4" value="0.004974931131216389" />
+        </attvalues>
+      </node>
+      <node id="95" label="Papua Pegunungan">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="9.302876849088445" />
+        <viz:position x="138.95" y="-4.1" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Papua" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.08108108108108109" />
+          <attvalue for="3" value="0.0008758758758758758" />
+          <attvalue for="4" value="0.009764453983193748" />
+        </attvalues>
+      </node>
+      <node id="96" label="Papua Barat Daya">
+        <viz:color r="0" g="114" b="178" a="1.0" />
+        <viz:size value="8.82650122545633" />
+        <viz:position x="131.25" y="-0.88" z="0.0" />
+        <attvalues>
+          <attvalue for="0" value="Papua" />
+          <attvalue for="1" value="0" />
+          <attvalue for="2" value="0.10810810810810811" />
+          <attvalue for="3" value="0.0005005005005005005" />
+          <attvalue for="4" value="0.00619424098959772" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="11" target="12" id="0" weight="17580.0" />
+      <edge source="11" target="31" id="1" weight="3.8" />
+      <edge source="11" target="32" id="2" weight="5.4" />
+      <edge source="12" target="11" id="3" weight="137990.0" />
+      <edge source="12" target="14" id="4" weight="63620.0" />
+      <edge source="12" target="32" id="5" weight="3160.0" />
+      <edge source="12" target="91" id="6" weight="692.21" />
+      <edge source="13" target="12" id="7" weight="1760.0" />
+      <edge source="13" target="14" id="8" weight="4520.0" />
+      <edge source="13" target="17" id="9" weight="1610.0" />
+      <edge source="13" target="31" id="10" weight="2880.0" />
+      <edge source="14" target="12" id="11" weight="4050.0" />
+      <edge source="14" target="21" id="12" weight="9670.0" />
+      <edge source="14" target="31" id="13" weight="16080.0" />
+      <edge source="14" target="33" id="14" weight="11230.0" />
+      <edge source="15" target="12" id="15" weight="1060.0" />
+      <edge source="15" target="13" id="16" weight="4000.0" />
+      <edge source="15" target="14" id="17" weight="1750.0" />
+      <edge source="16" target="15" id="18" weight="6980.0" />
+      <edge source="16" target="17" id="19" weight="2800.0" />
+      <edge source="16" target="18" id="20" weight="21090.0" />
+      <edge source="16" target="19" id="21" weight="1620.0" />
+      <edge source="16" target="32" id="22" weight="6490.0" />
+      <edge source="17" target="18" id="23" weight="3350.0" />
+      <edge source="17" target="31" id="24" weight="7140.0" />
+      <edge source="18" target="16" id="25" weight="1990.0" />
+      <edge source="18" target="19" id="26" weight="542.67" />
+      <edge source="18" target="31" id="27" weight="13040.0" />
+      <edge source="18" target="32" id="28" weight="2190.0" />
+      <edge source="19" target="31" id="29" weight="1550.0" />
+      <edge source="19" target="36" id="30" weight="983.84" />
+      <edge source="19" target="61" id="31" weight="6910.0" />
+      <edge source="21" target="31" id="32" weight="4870.0" />
+      <edge source="21" target="36" id="33" weight="1450.0" />
+      <edge source="21" target="63" id="34" weight="826.57" />
+      <edge source="31" target="11" id="35" weight="781.63" />
+      <edge source="31" target="12" id="36" weight="6410.0" />
+      <edge source="31" target="13" id="37" weight="3310.0" />
+      <edge source="31" target="14" id="38" weight="11760.0" />
+      <edge source="31" target="15" id="39" weight="2377.0" />
+      <edge source="31" target="16" id="40" weight="21820.0" />
+      <edge source="31" target="17" id="41" weight="915.51" />
+      <edge source="31" target="18" id="42" weight="17720.0" />
+      <edge source="31" target="19" id="43" weight="2900.0" />
+      <edge source="31" target="21" id="44" weight="5900.0" />
+      <edge source="31" target="32" id="45" weight="124250.0" />
+      <edge source="31" target="33" id="46" weight="60800.0" />
+      <edge source="31" target="34" id="47" weight="3160.0" />
+      <edge source="31" target="35" id="48" weight="75050.0" />
+      <edge source="31" target="36" id="49" weight="20290.0" />
+      <edge source="31" target="51" id="50" weight="6820.0" />
+      <edge source="31" target="53" id="51" weight="2050.0" />
+      <edge source="31" target="61" id="52" weight="9650.0" />
+      <edge source="31" target="64" id="53" weight="24010.0" />
+      <edge source="31" target="65" id="54" weight="319.95" />
+      <edge source="31" target="71" id="55" weight="1320.0" />
+      <edge source="31" target="72" id="56" weight="3810.0" />
+      <edge source="31" target="73" id="57" weight="12890.0" />
+      <edge source="31" target="75" id="58" weight="170.77" />
+      <edge source="31" target="81" id="59" weight="1050.0" />
+      <edge source="31" target="82" id="60" weight="1290.0" />
+      <edge source="31" target="91" id="61" weight="730.43" />
+      <edge source="31" target="92" id="62" weight="518.88" />
+      <edge source="31" target="93" id="63" weight="155.85" />
+      <edge source="31" target="94" id="64" weight="64.61" />
+      <edge source="31" target="96" id="65" weight="180.39" />
+      <edge source="32" target="16" id="66" weight="2120.0" />
+      <edge source="32" target="31" id="67" weight="63540.0" />
+      <edge source="32" target="33" id="68" weight="18880.0" />
+      <edge source="32" target="35" id="69" weight="13970.0" />
+      <edge source="32" target="36" id="70" weight="12760.0" />
+      <edge source="33" target="18" id="71" weight="4900.0" />
+      <edge source="33" target="31" id="72" weight="14310.0" />
+      <edge source="33" target="32" id="73" weight="14390.0" />
+      <edge source="33" target="34" id="74" weight="5920.0" />
+      <edge source="33" target="35" id="75" weight="26210.0" />
+      <edge source="33" target="64" id="76" weight="3020.0" />
+      <edge source="34" target="31" id="77" weight="440.0" />
+      <edge source="34" target="32" id="78" weight="390.0" />
+      <edge source="34" target="33" id="79" weight="9310.0" />
+      <edge source="35" target="11" id="80" weight="506.27" />
+      <edge source="35" target="15" id="81" weight="1790.0" />
+      <edge source="35" target="31" id="82" weight="14160.0" />
+      <edge source="35" target="32" id="83" weight="18510.0" />
+      <edge source="35" target="33" id="84" weight="21830.0" />
+      <edge source="35" target="34" id="85" weight="1710.0" />
+      <edge source="35" target="36" id="86" weight="3740.0" />
+      <edge source="35" target="51" id="87" weight="5090.0" />
+      <edge source="35" target="52" id="88" weight="3710.0" />
+      <edge source="35" target="53" id="89" weight="5330.0" />
+      <edge source="35" target="61" id="90" weight="5090.0" />
+      <edge source="35" target="62" id="91" weight="2490.0" />
+      <edge source="35" target="63" id="92" weight="3310.0" />
+      <edge source="35" target="65" id="93" weight="550.72" />
+      <edge source="35" target="74" id="94" weight="1670.0" />
+      <edge source="35" target="76" id="95" weight="157.65" />
+      <edge source="35" target="81" id="96" weight="981.77" />
+      <edge source="35" target="91" id="97" weight="298.4" />
+      <edge source="35" target="92" id="98" weight="187.56" />
+      <edge source="35" target="93" id="99" weight="886.77" />
+      <edge source="35" target="94" id="100" weight="208.26" />
+      <edge source="35" target="96" id="101" weight="596.33" />
+      <edge source="36" target="31" id="102" weight="46920.0" />
+      <edge source="36" target="32" id="103" weight="78650.0" />
+      <edge source="36" target="33" id="104" weight="7370.0" />
+      <edge source="51" target="31" id="105" weight="536.55" />
+      <edge source="51" target="35" id="106" weight="1320.0" />
+      <edge source="51" target="52" id="107" weight="543.8" />
+      <edge source="51" target="94" id="108" weight="41.73" />
+      <edge source="52" target="35" id="109" weight="5390.0" />
+      <edge source="52" target="51" id="110" weight="613.08" />
+      <edge source="52" target="64" id="111" weight="408.41" />
+      <edge source="53" target="35" id="112" weight="451.93" />
+      <edge source="53" target="63" id="113" weight="111.0" />
+      <edge source="53" target="73" id="114" weight="127.1" />
+      <edge source="61" target="21" id="115" weight="2610.0" />
+      <edge source="61" target="31" id="116" weight="4530.0" />
+      <edge source="61" target="62" id="117" weight="4320.0" />
+      <edge source="62" target="35" id="118" weight="11700.0" />
+      <edge source="62" target="63" id="119" weight="4250.0" />
+      <edge source="62" target="64" id="120" weight="4660.0" />
+      <edge source="63" target="31" id="121" weight="6110.0" />
+      <edge source="63" target="35" id="122" weight="7670.0" />
+      <edge source="63" target="52" id="123" weight="1630.0" />
+      <edge source="63" target="62" id="124" weight="6650.0" />
+      <edge source="64" target="31" id="125" weight="27570.0" />
+      <edge source="64" target="33" id="126" weight="44720.0" />
+      <edge source="64" target="35" id="127" weight="17350.0" />
+      <edge source="64" target="51" id="128" weight="3360.0" />
+      <edge source="64" target="52" id="129" weight="9000.0" />
+      <edge source="64" target="65" id="130" weight="2090.0" />
+      <edge source="64" target="71" id="131" weight="1770.0" />
+      <edge source="64" target="73" id="132" weight="1700.0" />
+      <edge source="64" target="74" id="133" weight="1630.0" />
+      <edge source="65" target="35" id="134" weight="10280.0" />
+      <edge source="65" target="64" id="135" weight="2220.0" />
+      <edge source="65" target="82" id="136" weight="2800.0" />
+      <edge source="71" target="31" id="137" weight="9610.0" />
+      <edge source="71" target="35" id="138" weight="428.39" />
+      <edge source="71" target="75" id="139" weight="667.16" />
+      <edge source="72" target="53" id="140" weight="4660.0" />
+      <edge source="72" target="71" id="141" weight="1540.0" />
+      <edge source="72" target="75" id="142" weight="854.91" />
+      <edge source="72" target="76" id="143" weight="1670.0" />
+      <edge source="73" target="31" id="144" weight="2350.0" />
+      <edge source="73" target="72" id="145" weight="6510.0" />
+      <edge source="73" target="74" id="146" weight="2180.0" />
+      <edge source="73" target="76" id="147" weight="2970.0" />
+      <edge source="73" target="81" id="148" weight="74.79" />
+      <edge source="73" target="93" id="149" weight="33.77" />
+      <edge source="74" target="35" id="150" weight="36510.0" />
+      <edge source="74" target="72" id="151" weight="3800.0" />
+      <edge source="74" target="82" id="152" weight="1670.0" />
+      <edge source="75" target="13" id="153" weight="184.03" />
+      <edge source="75" target="71" id="154" weight="325.8" />
+      <edge source="75" target="73" id="155" weight="361.16" />
+      <edge source="76" target="63" id="156" weight="162.0" />
+      <edge source="76" target="72" id="157" weight="3280.0" />
+      <edge source="76" target="73" id="158" weight="1700.0" />
+      <edge source="81" target="31" id="159" weight="55.51" />
+      <edge source="81" target="35" id="160" weight="1380.0" />
+      <edge source="81" target="92" id="161" weight="54.67" />
+      <edge source="82" target="64" id="162" weight="1450.0" />
+      <edge source="82" target="71" id="163" weight="641.18" />
+      <edge source="82" target="74" id="164" weight="792.74" />
+      <edge source="91" target="31" id="165" weight="162.99" />
+      <edge source="91" target="63" id="166" weight="40.5" />
+      <edge source="91" target="95" id="167" weight="28.13" />
+      <edge source="92" target="35" id="168" weight="493.59" />
+      <edge source="92" target="73" id="169" weight="34.81" />
+      <edge source="92" target="96" id="170" weight="227.56" />
+      <edge source="93" target="16" id="171" weight="1040.0" />
+      <edge source="93" target="35" id="172" weight="2980.0" />
+      <edge source="93" target="63" id="173" weight="556.76" />
+      <edge source="93" target="95" id="174" weight="7.2" />
+      <edge source="94" target="92" id="175" weight="0.27" />
+      <edge source="94" target="93" id="176" weight="0.037" />
+      <edge source="94" target="95" id="177" weight="36.81" />
+      <edge source="95" target="91" id="178" weight="0.072" />
+      <edge source="95" target="94" id="179" weight="0.0048" />
+      <edge source="96" target="35" id="180" weight="100.17" />
+      <edge source="96" target="91" id="181" weight="276.48" />
+      <edge source="96" target="92" id="182" weight="79.08" />
+    </edges>
+  </graph>
+</gexf>

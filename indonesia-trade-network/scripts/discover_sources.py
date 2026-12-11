@@ -8,8 +8,8 @@ Output: data/raw/discovery/ckan_hits.csv  (+ raw JSON per portal/query)
 Web-search discovery (search-engine queries) was done interactively; its
 results are recorded in data/processed/source_inventory.csv.
 """
+
 import csv
-import json
 import re
 import time
 from pathlib import Path
@@ -18,6 +18,7 @@ import requests
 
 try:
     import truststore  # use OS certificate store (some .go.id hosts ship incomplete chains)
+
     truststore.inject_into_ssl()
 except Exception:  # noqa: BLE001
     pass
@@ -82,11 +83,24 @@ PORTALS = [
 ]
 
 QUERIES = [
-    "asal", "daerah asal", "tujuan", "pemasaran", "pengiriman", "pasokan",
-    "distribusi", "antar daerah", "antar pulau", "lalu lintas ternak", "pemasukan ternak",
-    "pengeluaran ternak", "perdagangan antar",
+    "asal",
+    "daerah asal",
+    "tujuan",
+    "pemasaran",
+    "pengiriman",
+    "pasokan",
+    "distribusi",
+    "antar daerah",
+    "antar pulau",
+    "lalu lintas ternak",
+    "pemasukan ternak",
+    "pengeluaran ternak",
+    "perdagangan antar",
 ]
-OD_PATTERN = re.compile(r"(asal|tujuan|pemasaran|pengiriman|pasokan|antar ?pulau|antar ?daerah|pemasukan|pengeluaran|distribusi)", re.I)
+OD_PATTERN = re.compile(
+    r"(asal|tujuan|pemasaran|pengiriman|pasokan|antar ?pulau|antar ?daerah|pemasukan|pengeluaran|distribusi)",
+    re.I,
+)
 
 
 def search(portal, q, rows=100):
@@ -124,14 +138,20 @@ def main():
                     "modified": p.get("metadata_modified", ""),
                     "n_resources": p.get("num_resources"),
                     "resource_ids": ";".join(r["id"] for r in p.get("resources", [])),
-                    "resource_formats": ";".join((r.get("format") or "") for r in p.get("resources", [])),
-                    "datastore_active": ";".join(str(r.get("datastore_active")) for r in p.get("resources", [])),
+                    "resource_formats": ";".join(
+                        (r.get("format") or "") for r in p.get("resources", [])
+                    ),
+                    "datastore_active": ";".join(
+                        str(r.get("datastore_active")) for r in p.get("resources", [])
+                    ),
                     "query": q,
                 }
             time.sleep(0.4)
         print(portal, "OK" if ok else "unreachable/non-CKAN")
     with open(OUT / "ckan_hits.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=list(next(iter(hits.values())).keys()) if hits else ["portal"])
+        w = csv.DictWriter(
+            f, fieldnames=list(next(iter(hits.values())).keys()) if hits else ["portal"]
+        )
         w.writeheader()
         for v in hits.values():
             w.writerow(v)

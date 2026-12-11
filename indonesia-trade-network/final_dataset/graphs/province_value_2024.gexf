@@ -1,0 +1,1307 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-11-15">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="1" title="confidence" type="string" />
+      <attribute id="2" title="edge_id" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="island_group" type="string" />
+    </attributes>
+    <nodes>
+      <node id="11" label="Aceh">
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+        </attvalues>
+      </node>
+      <node id="12" label="Sumatera Utara">
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+        </attvalues>
+      </node>
+      <node id="13" label="Sumatera Barat">
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+        </attvalues>
+      </node>
+      <node id="14" label="Riau">
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+        </attvalues>
+      </node>
+      <node id="15" label="Jambi">
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+        </attvalues>
+      </node>
+      <node id="16" label="Sumatera Selatan">
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+        </attvalues>
+      </node>
+      <node id="17" label="Bengkulu">
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+        </attvalues>
+      </node>
+      <node id="18" label="Lampung">
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+        </attvalues>
+      </node>
+      <node id="19" label="Kepulauan Bangka Belitung">
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+        </attvalues>
+      </node>
+      <node id="21" label="Kepulauan Riau">
+        <attvalues>
+          <attvalue for="0" value="Sumatra" />
+        </attvalues>
+      </node>
+      <node id="31" label="Daerah Khusus Ibukota Jakarta">
+        <attvalues>
+          <attvalue for="0" value="Java" />
+        </attvalues>
+      </node>
+      <node id="32" label="Jawa Barat">
+        <attvalues>
+          <attvalue for="0" value="Java" />
+        </attvalues>
+      </node>
+      <node id="33" label="Jawa Tengah">
+        <attvalues>
+          <attvalue for="0" value="Java" />
+        </attvalues>
+      </node>
+      <node id="34" label="Daerah Istimewa Yogyakarta">
+        <attvalues>
+          <attvalue for="0" value="Java" />
+        </attvalues>
+      </node>
+      <node id="35" label="Jawa Timur">
+        <attvalues>
+          <attvalue for="0" value="Java" />
+        </attvalues>
+      </node>
+      <node id="36" label="Banten">
+        <attvalues>
+          <attvalue for="0" value="Java" />
+        </attvalues>
+      </node>
+      <node id="51" label="Bali">
+        <attvalues>
+          <attvalue for="0" value="Bali-Nusa Tenggara" />
+        </attvalues>
+      </node>
+      <node id="52" label="Nusa Tenggara Barat">
+        <attvalues>
+          <attvalue for="0" value="Bali-Nusa Tenggara" />
+        </attvalues>
+      </node>
+      <node id="53" label="Nusa Tenggara Timur">
+        <attvalues>
+          <attvalue for="0" value="Bali-Nusa Tenggara" />
+        </attvalues>
+      </node>
+      <node id="61" label="Kalimantan Barat">
+        <attvalues>
+          <attvalue for="0" value="Kalimantan" />
+        </attvalues>
+      </node>
+      <node id="62" label="Kalimantan Tengah">
+        <attvalues>
+          <attvalue for="0" value="Kalimantan" />
+        </attvalues>
+      </node>
+      <node id="63" label="Kalimantan Selatan">
+        <attvalues>
+          <attvalue for="0" value="Kalimantan" />
+        </attvalues>
+      </node>
+      <node id="64" label="Kalimantan Timur">
+        <attvalues>
+          <attvalue for="0" value="Kalimantan" />
+        </attvalues>
+      </node>
+      <node id="65" label="Kalimantan Utara">
+        <attvalues>
+          <attvalue for="0" value="Kalimantan" />
+        </attvalues>
+      </node>
+      <node id="71" label="Sulawesi Utara">
+        <attvalues>
+          <attvalue for="0" value="Sulawesi" />
+        </attvalues>
+      </node>
+      <node id="72" label="Sulawesi Tengah">
+        <attvalues>
+          <attvalue for="0" value="Sulawesi" />
+        </attvalues>
+      </node>
+      <node id="73" label="Sulawesi Selatan">
+        <attvalues>
+          <attvalue for="0" value="Sulawesi" />
+        </attvalues>
+      </node>
+      <node id="74" label="Sulawesi Tenggara">
+        <attvalues>
+          <attvalue for="0" value="Sulawesi" />
+        </attvalues>
+      </node>
+      <node id="75" label="Gorontalo">
+        <attvalues>
+          <attvalue for="0" value="Sulawesi" />
+        </attvalues>
+      </node>
+      <node id="76" label="Sulawesi Barat">
+        <attvalues>
+          <attvalue for="0" value="Sulawesi" />
+        </attvalues>
+      </node>
+      <node id="81" label="Maluku">
+        <attvalues>
+          <attvalue for="0" value="Maluku" />
+        </attvalues>
+      </node>
+      <node id="82" label="Maluku Utara">
+        <attvalues>
+          <attvalue for="0" value="Maluku" />
+        </attvalues>
+      </node>
+      <node id="91" label="Papua">
+        <attvalues>
+          <attvalue for="0" value="Papua" />
+        </attvalues>
+      </node>
+      <node id="92" label="Papua Barat">
+        <attvalues>
+          <attvalue for="0" value="Papua" />
+        </attvalues>
+      </node>
+      <node id="93" label="Papua Selatan">
+        <attvalues>
+          <attvalue for="0" value="Papua" />
+        </attvalues>
+      </node>
+      <node id="94" label="Papua Tengah">
+        <attvalues>
+          <attvalue for="0" value="Papua" />
+        </attvalues>
+      </node>
+      <node id="95" label="Papua Pegunungan">
+        <attvalues>
+          <attvalue for="0" value="Papua" />
+        </attvalues>
+      </node>
+      <node id="96" label="Papua Barat Daya">
+        <attvalues>
+          <attvalue for="0" value="Papua" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="11" target="12" id="0" weight="17580.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0001" />
+        </attvalues>
+      </edge>
+      <edge source="11" target="31" id="1" weight="3.8">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0002" />
+        </attvalues>
+      </edge>
+      <edge source="11" target="32" id="2" weight="5.4">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0003" />
+        </attvalues>
+      </edge>
+      <edge source="12" target="11" id="3" weight="137990.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0004" />
+        </attvalues>
+      </edge>
+      <edge source="12" target="14" id="4" weight="63620.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0005" />
+        </attvalues>
+      </edge>
+      <edge source="12" target="32" id="5" weight="3160.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0006" />
+        </attvalues>
+      </edge>
+      <edge source="12" target="91" id="6" weight="692.21">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0007" />
+        </attvalues>
+      </edge>
+      <edge source="13" target="12" id="7" weight="1760.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0008" />
+        </attvalues>
+      </edge>
+      <edge source="13" target="14" id="8" weight="4520.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0009" />
+        </attvalues>
+      </edge>
+      <edge source="13" target="17" id="9" weight="1610.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0010" />
+        </attvalues>
+      </edge>
+      <edge source="13" target="31" id="10" weight="2880.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0011" />
+        </attvalues>
+      </edge>
+      <edge source="14" target="12" id="11" weight="4050.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0012" />
+        </attvalues>
+      </edge>
+      <edge source="14" target="21" id="12" weight="9670.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0013" />
+        </attvalues>
+      </edge>
+      <edge source="14" target="31" id="13" weight="16080.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0014" />
+        </attvalues>
+      </edge>
+      <edge source="14" target="33" id="14" weight="11230.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0015" />
+        </attvalues>
+      </edge>
+      <edge source="15" target="12" id="15" weight="1060.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0016" />
+        </attvalues>
+      </edge>
+      <edge source="15" target="13" id="16" weight="4000.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0017" />
+        </attvalues>
+      </edge>
+      <edge source="15" target="14" id="17" weight="1750.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0018" />
+        </attvalues>
+      </edge>
+      <edge source="16" target="15" id="18" weight="6980.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0019" />
+        </attvalues>
+      </edge>
+      <edge source="16" target="17" id="19" weight="2800.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0020" />
+        </attvalues>
+      </edge>
+      <edge source="16" target="18" id="20" weight="21090.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0021" />
+        </attvalues>
+      </edge>
+      <edge source="16" target="19" id="21" weight="1620.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0022" />
+        </attvalues>
+      </edge>
+      <edge source="16" target="32" id="22" weight="6490.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0023" />
+        </attvalues>
+      </edge>
+      <edge source="17" target="18" id="23" weight="3350.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0024" />
+        </attvalues>
+      </edge>
+      <edge source="17" target="31" id="24" weight="7140.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0025" />
+        </attvalues>
+      </edge>
+      <edge source="18" target="16" id="25" weight="1990.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0026" />
+        </attvalues>
+      </edge>
+      <edge source="18" target="19" id="26" weight="542.67">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0027" />
+        </attvalues>
+      </edge>
+      <edge source="18" target="31" id="27" weight="13040.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0028" />
+        </attvalues>
+      </edge>
+      <edge source="18" target="32" id="28" weight="2190.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0029" />
+        </attvalues>
+      </edge>
+      <edge source="19" target="31" id="29" weight="1550.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0030" />
+        </attvalues>
+      </edge>
+      <edge source="19" target="36" id="30" weight="983.84">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0031" />
+        </attvalues>
+      </edge>
+      <edge source="19" target="61" id="31" weight="6910.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0032" />
+        </attvalues>
+      </edge>
+      <edge source="21" target="31" id="32" weight="4870.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0033" />
+        </attvalues>
+      </edge>
+      <edge source="21" target="36" id="33" weight="1450.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0034" />
+        </attvalues>
+      </edge>
+      <edge source="21" target="63" id="34" weight="826.57">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0035" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="11" id="35" weight="781.63">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0036" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="12" id="36" weight="6410.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0037" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="13" id="37" weight="3310.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0038" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="14" id="38" weight="11760.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0039" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="15" id="39" weight="2377.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0040" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="16" id="40" weight="21820.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0041" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="17" id="41" weight="915.51">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0042" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="18" id="42" weight="17720.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0043" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="19" id="43" weight="2900.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0044" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="21" id="44" weight="5900.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0045" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="32" id="45" weight="124250.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0046" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="33" id="46" weight="60800.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0047" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="34" id="47" weight="3160.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0048" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="35" id="48" weight="75050.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0049" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="36" id="49" weight="20290.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0050" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="51" id="50" weight="6820.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0051" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="53" id="51" weight="2050.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0052" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="61" id="52" weight="9650.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0053" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="64" id="53" weight="24010.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0054" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="65" id="54" weight="319.95">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0055" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="71" id="55" weight="1320.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0056" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="72" id="56" weight="3810.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0057" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="73" id="57" weight="12890.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0058" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="75" id="58" weight="170.77">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0059" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="81" id="59" weight="1050.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0060" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="82" id="60" weight="1290.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0061" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="91" id="61" weight="730.43">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0062" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="92" id="62" weight="518.88">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0063" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="93" id="63" weight="155.85">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0064" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="94" id="64" weight="64.61">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0065" />
+        </attvalues>
+      </edge>
+      <edge source="31" target="96" id="65" weight="180.39">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0066" />
+        </attvalues>
+      </edge>
+      <edge source="32" target="16" id="66" weight="2120.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0067" />
+        </attvalues>
+      </edge>
+      <edge source="32" target="31" id="67" weight="63540.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0068" />
+        </attvalues>
+      </edge>
+      <edge source="32" target="33" id="68" weight="18880.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0069" />
+        </attvalues>
+      </edge>
+      <edge source="32" target="35" id="69" weight="13970.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0070" />
+        </attvalues>
+      </edge>
+      <edge source="32" target="36" id="70" weight="12760.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0071" />
+        </attvalues>
+      </edge>
+      <edge source="33" target="18" id="71" weight="4900.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0072" />
+        </attvalues>
+      </edge>
+      <edge source="33" target="31" id="72" weight="14310.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0073" />
+        </attvalues>
+      </edge>
+      <edge source="33" target="32" id="73" weight="14390.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0074" />
+        </attvalues>
+      </edge>
+      <edge source="33" target="34" id="74" weight="5920.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0075" />
+        </attvalues>
+      </edge>
+      <edge source="33" target="35" id="75" weight="26210.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0076" />
+        </attvalues>
+      </edge>
+      <edge source="33" target="64" id="76" weight="3020.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0077" />
+        </attvalues>
+      </edge>
+      <edge source="34" target="31" id="77" weight="440.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0078" />
+        </attvalues>
+      </edge>
+      <edge source="34" target="32" id="78" weight="390.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0079" />
+        </attvalues>
+      </edge>
+      <edge source="34" target="33" id="79" weight="9310.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0080" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="11" id="80" weight="506.27">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0081" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="15" id="81" weight="1790.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0082" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="31" id="82" weight="14160.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0083" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="32" id="83" weight="18510.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0084" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="33" id="84" weight="21830.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0085" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="34" id="85" weight="1710.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0086" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="36" id="86" weight="3740.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0087" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="51" id="87" weight="5090.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0088" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="52" id="88" weight="3710.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0089" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="53" id="89" weight="5330.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0090" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="61" id="90" weight="5090.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0091" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="62" id="91" weight="2490.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0092" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="63" id="92" weight="3310.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0093" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="65" id="93" weight="550.72">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0094" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="74" id="94" weight="1670.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0095" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="76" id="95" weight="157.65">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0096" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="81" id="96" weight="981.77">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0097" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="91" id="97" weight="298.4">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0098" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="92" id="98" weight="187.56">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0099" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="93" id="99" weight="886.77">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0100" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="94" id="100" weight="208.26">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0101" />
+        </attvalues>
+      </edge>
+      <edge source="35" target="96" id="101" weight="596.33">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0102" />
+        </attvalues>
+      </edge>
+      <edge source="36" target="31" id="102" weight="46920.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0103" />
+        </attvalues>
+      </edge>
+      <edge source="36" target="32" id="103" weight="78650.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0104" />
+        </attvalues>
+      </edge>
+      <edge source="36" target="33" id="104" weight="7370.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0105" />
+        </attvalues>
+      </edge>
+      <edge source="51" target="31" id="105" weight="536.55">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0106" />
+        </attvalues>
+      </edge>
+      <edge source="51" target="35" id="106" weight="1320.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0107" />
+        </attvalues>
+      </edge>
+      <edge source="51" target="52" id="107" weight="543.8">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0108" />
+        </attvalues>
+      </edge>
+      <edge source="51" target="94" id="108" weight="41.73">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0109" />
+        </attvalues>
+      </edge>
+      <edge source="52" target="35" id="109" weight="5390.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0110" />
+        </attvalues>
+      </edge>
+      <edge source="52" target="51" id="110" weight="613.08">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0111" />
+        </attvalues>
+      </edge>
+      <edge source="52" target="64" id="111" weight="408.41">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0112" />
+        </attvalues>
+      </edge>
+      <edge source="53" target="35" id="112" weight="451.93">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0113" />
+        </attvalues>
+      </edge>
+      <edge source="53" target="63" id="113" weight="111.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0114" />
+        </attvalues>
+      </edge>
+      <edge source="53" target="73" id="114" weight="127.1">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0115" />
+        </attvalues>
+      </edge>
+      <edge source="61" target="21" id="115" weight="2610.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0116" />
+        </attvalues>
+      </edge>
+      <edge source="61" target="31" id="116" weight="4530.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0117" />
+        </attvalues>
+      </edge>
+      <edge source="61" target="62" id="117" weight="4320.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0118" />
+        </attvalues>
+      </edge>
+      <edge source="62" target="35" id="118" weight="11700.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0119" />
+        </attvalues>
+      </edge>
+      <edge source="62" target="63" id="119" weight="4250.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0120" />
+        </attvalues>
+      </edge>
+      <edge source="62" target="64" id="120" weight="4660.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0121" />
+        </attvalues>
+      </edge>
+      <edge source="63" target="31" id="121" weight="6110.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0122" />
+        </attvalues>
+      </edge>
+      <edge source="63" target="35" id="122" weight="7670.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0123" />
+        </attvalues>
+      </edge>
+      <edge source="63" target="52" id="123" weight="1630.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0124" />
+        </attvalues>
+      </edge>
+      <edge source="63" target="62" id="124" weight="6650.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0125" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="31" id="125" weight="27570.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0126" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="33" id="126" weight="44720.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0127" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="35" id="127" weight="17350.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0128" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="51" id="128" weight="3360.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0129" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="52" id="129" weight="9000.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0130" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="65" id="130" weight="2090.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0131" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="71" id="131" weight="1770.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0132" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="73" id="132" weight="1700.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0133" />
+        </attvalues>
+      </edge>
+      <edge source="64" target="74" id="133" weight="1630.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0134" />
+        </attvalues>
+      </edge>
+      <edge source="65" target="35" id="134" weight="10280.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0135" />
+        </attvalues>
+      </edge>
+      <edge source="65" target="64" id="135" weight="2220.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0136" />
+        </attvalues>
+      </edge>
+      <edge source="65" target="82" id="136" weight="2800.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0137" />
+        </attvalues>
+      </edge>
+      <edge source="71" target="31" id="137" weight="9610.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0138" />
+        </attvalues>
+      </edge>
+      <edge source="71" target="35" id="138" weight="428.39">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0139" />
+        </attvalues>
+      </edge>
+      <edge source="71" target="75" id="139" weight="667.16">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0140" />
+        </attvalues>
+      </edge>
+      <edge source="72" target="53" id="140" weight="4660.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0141" />
+        </attvalues>
+      </edge>
+      <edge source="72" target="71" id="141" weight="1540.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0142" />
+        </attvalues>
+      </edge>
+      <edge source="72" target="75" id="142" weight="854.91">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0143" />
+        </attvalues>
+      </edge>
+      <edge source="72" target="76" id="143" weight="1670.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0144" />
+        </attvalues>
+      </edge>
+      <edge source="73" target="31" id="144" weight="2350.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0145" />
+        </attvalues>
+      </edge>
+      <edge source="73" target="72" id="145" weight="6510.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0146" />
+        </attvalues>
+      </edge>
+      <edge source="73" target="74" id="146" weight="2180.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0147" />
+        </attvalues>
+      </edge>
+      <edge source="73" target="76" id="147" weight="2970.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0148" />
+        </attvalues>
+      </edge>
+      <edge source="73" target="81" id="148" weight="74.79">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0149" />
+        </attvalues>
+      </edge>
+      <edge source="73" target="93" id="149" weight="33.77">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0150" />
+        </attvalues>
+      </edge>
+      <edge source="74" target="35" id="150" weight="36510.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0151" />
+        </attvalues>
+      </edge>
+      <edge source="74" target="72" id="151" weight="3800.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0152" />
+        </attvalues>
+      </edge>
+      <edge source="74" target="82" id="152" weight="1670.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0153" />
+        </attvalues>
+      </edge>
+      <edge source="75" target="13" id="153" weight="184.03">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0154" />
+        </attvalues>
+      </edge>
+      <edge source="75" target="71" id="154" weight="325.8">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0155" />
+        </attvalues>
+      </edge>
+      <edge source="75" target="73" id="155" weight="361.16">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0156" />
+        </attvalues>
+      </edge>
+      <edge source="76" target="63" id="156" weight="162.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0157" />
+        </attvalues>
+      </edge>
+      <edge source="76" target="72" id="157" weight="3280.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0158" />
+        </attvalues>
+      </edge>
+      <edge source="76" target="73" id="158" weight="1700.0">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0159" />
+        </attvalues>
+      </edge>
+      <edge source="81" target="31" id="159" weight="55.51">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0160" />
+        </attvalues>
+      </edge>
+      <edge source="81" target="35" id="160" weight="1380.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0161" />
+        </attvalues>
+      </edge>
+      <edge source="81" target="92" id="161" weight="54.67">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0162" />
+        </attvalues>
+      </edge>
+      <edge source="82" target="64" id="162" weight="1450.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0163" />
+        </attvalues>
+      </edge>
+      <edge source="82" target="71" id="163" weight="641.18">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0164" />
+        </attvalues>
+      </edge>
+      <edge source="82" target="74" id="164" weight="792.74">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0165" />
+        </attvalues>
+      </edge>
+      <edge source="91" target="31" id="165" weight="162.99">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0166" />
+        </attvalues>
+      </edge>
+      <edge source="91" target="63" id="166" weight="40.5">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0167" />
+        </attvalues>
+      </edge>
+      <edge source="91" target="95" id="167" weight="28.13">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0168" />
+        </attvalues>
+      </edge>
+      <edge source="92" target="35" id="168" weight="493.59">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0169" />
+        </attvalues>
+      </edge>
+      <edge source="92" target="73" id="169" weight="34.81">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0170" />
+        </attvalues>
+      </edge>
+      <edge source="92" target="96" id="170" weight="227.56">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0171" />
+        </attvalues>
+      </edge>
+      <edge source="93" target="16" id="171" weight="1040.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0172" />
+        </attvalues>
+      </edge>
+      <edge source="93" target="35" id="172" weight="2980.0">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0173" />
+        </attvalues>
+      </edge>
+      <edge source="93" target="63" id="173" weight="556.76">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0174" />
+        </attvalues>
+      </edge>
+      <edge source="93" target="95" id="174" weight="7.2">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0175" />
+        </attvalues>
+      </edge>
+      <edge source="94" target="92" id="175" weight="0.27">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0176" />
+        </attvalues>
+      </edge>
+      <edge source="94" target="93" id="176" weight="0.037">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0177" />
+        </attvalues>
+      </edge>
+      <edge source="94" target="95" id="177" weight="36.81">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0178" />
+        </attvalues>
+      </edge>
+      <edge source="95" target="91" id="178" weight="0.072">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0179" />
+        </attvalues>
+      </edge>
+      <edge source="95" target="94" id="179" weight="0.0048">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0180" />
+        </attvalues>
+      </edge>
+      <edge source="96" target="35" id="180" weight="100.17">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0181" />
+        </attvalues>
+      </edge>
+      <edge source="96" target="91" id="181" weight="276.48">
+        <attvalues>
+          <attvalue for="1" value="Medium" />
+          <attvalue for="2" value="PV0182" />
+        </attvalues>
+      </edge>
+      <edge source="96" target="92" id="182" weight="79.08">
+        <attvalues>
+          <attvalue for="1" value="High" />
+          <attvalue for="2" value="PV0183" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

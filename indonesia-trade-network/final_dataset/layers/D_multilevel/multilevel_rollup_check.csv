@@ -1,0 +1,6 @@
+source_province,source_name,target_province,target_name,kab_edges,kab_edge_ids,commodities,province_edge_id,province_value_idr_billion,province_confidence,in_province_layer
+32,Jawa Barat,31,Daerah Khusus Ibukota Jakarta,2,T0001;T0002,Bawang merah,PV0068,63540.0,High,True
+33,Jawa Tengah,31,Daerah Khusus Ibukota Jakarta,7,T0003;T0004;T0005;T0006;T0007;T0008;T0009,Bawang merah;Cabai,PV0073,14310.0,Medium,True
+34,Daerah Istimewa Yogyakarta,31,Daerah Khusus Ibukota Jakarta,1,T0010,Cabai,PV0078,440.0,Medium,True
+35,Jawa Timur,31,Daerah Khusus Ibukota Jakarta,3,T0011;T0016;T0021,Bawang merah;Cabai,PV0083,14160.0,Medium,True
+73,Sulawesi Selatan,63,Kalimantan Selatan,7,T0051;T0052;T0053;T0054;T0055;T0056;T0057,Bawang merah;Cabai;Cabai merah;Kubis/kol;Labu siam;Mangga;Tomat,,,,False

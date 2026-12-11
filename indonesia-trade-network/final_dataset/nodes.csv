@@ -1,0 +1,214 @@
+id,label,level,region_type,region_code,island_group,parent_province,lon,lat,coord_source,in_layer_trade_kabkota,in_layer_logistics,in_layer_trade_province
+3175,Kota Administrasi Jakarta Timur,kabupaten_kota,City,31.75,Java,31,106.9,-6.225,manual_seat_coordinates,1,0,0
+3210,Kabupaten Majalengka,kabupaten_kota,Regency,32.10,Java,32,108.27879,-6.80736,osm_nominatim_verified,1,0,0
+3212,Kabupaten Indramayu,kabupaten_kota,Regency,32.12,Java,32,108.17647,-6.44182,osm_nominatim_verified,1,0,0
+3307,Kabupaten Wonosobo,kabupaten_kota,Regency,33.07,Java,33,109.92096,-7.3998,osm_nominatim_verified,1,0,0
+3309,Kabupaten Boyolali,kabupaten_kota,Regency,33.09,Java,33,110.70387,-7.38721,osm_nominatim_verified,1,0,0
+3321,Kabupaten Demak,kabupaten_kota,Regency,33.21,Java,33,110.62767,-6.9231,osm_nominatim_verified,1,0,0
+3323,Kabupaten Temanggung,kabupaten_kota,Regency,33.23,Java,33,110.12166,-7.23976,osm_nominatim_verified,1,0,0
+3324,Kabupaten Kendal,kabupaten_kota,Regency,33.24,Java,33,110.13748,-7.0191,osm_nominatim_verified,1,0,0
+3329,Kabupaten Brebes,kabupaten_kota,Regency,33.29,Java,33,108.88814,-7.05207,osm_nominatim_verified,1,0,0
+3404,Kabupaten Sleman,kabupaten_kota,Regency,34.04,Java,34,110.38129,-7.68942,osm_nominatim_verified,1,0,0
+3508,Kabupaten Lumajang,kabupaten_kota,Regency,35.08,Java,35,113.14367,-8.12378,osm_nominatim_verified,1,0,0
+3509,Kabupaten Jember,kabupaten_kota,Regency,35.09,Java,35,113.62785,-8.26332,osm_nominatim_verified,1,0,0
+3510,Kabupaten Banyuwangi,kabupaten_kota,Regency,35.10,Java,35,114.14158,-8.33257,osm_nominatim_verified,1,1,0
+3515,Kabupaten Sidoarjo,kabupaten_kota,Regency,35.15,Java,35,112.65939,-7.45398,osm_nominatim_verified,1,0,0
+3517,Kabupaten Jombang,kabupaten_kota,Regency,35.17,Java,35,112.2413,-7.56146,osm_nominatim_verified,1,0,0
+3518,Kabupaten Nganjuk,kabupaten_kota,Regency,35.18,Java,35,111.94651,-7.61502,osm_nominatim_verified,1,0,0
+3522,Kabupaten Bojonegoro,kabupaten_kota,Regency,35.22,Java,35,111.81462,-7.22787,osm_nominatim_verified,1,0,0
+3524,Kabupaten Lamongan,kabupaten_kota,Regency,35.24,Java,35,112.32819,-7.12293,osm_nominatim_verified,1,1,0
+3525,Kabupaten Gresik,kabupaten_kota,Regency,35.25,Java,35,112.651,-7.157,manual_seat_coordinates,1,0,0
+3529,Kabupaten Sumenep,kabupaten_kota,Regency,35.29,Java,35,113.83767,-6.99918,osm_nominatim_verified,1,1,0
+3578,Kota Surabaya,kabupaten_kota,City,35.78,Java,35,112.73777,-7.24628,osm_nominatim_verified,1,1,0
+6310,Kabupaten Tanah Bumbu,kabupaten_kota,Regency,63.10,Kalimantan,63,115.70639,-3.44733,osm_nominatim_verified,1,1,0
+7103,Kabupaten Kepulauan Sangihe,kabupaten_kota,Regency,71.03,Sulawesi,71,125.54656,3.55271,osm_nominatim_verified,1,1,0
+7104,Kabupaten Kepulauan Talaud,kabupaten_kota,Regency,71.04,Sulawesi,71,126.81355,4.26949,osm_nominatim_province_match,1,1,0
+7109,Kabupaten Kep. Siau Tagulandang Biaro,kabupaten_kota,Regency,71.09,Sulawesi,71,125.36162,2.74447,osm_nominatim_verified,1,1,0
+7171,Kota Manado,kabupaten_kota,City,71.71,Sulawesi,71,124.84077,1.49004,osm_nominatim_verified,1,0,0
+7371,Kota Makassar,kabupaten_kota,City,73.71,Sulawesi,73,119.41243,-5.1343,osm_nominatim_verified,1,1,0
+1105,Kabupaten Aceh Barat,kabupaten_kota,Regency,11.05,Sumatra,11,96.12736,4.14370,osm_port_mean_medium,0,1,0
+1109,Kabupaten Simeulue,kabupaten_kota,Regency,11.09,Sumatra,11,96.38046,2.47935,osm_port_mean_medium,0,1,0
+1110,Kabupaten Aceh Singkil,kabupaten_kota,Regency,11.10,Sumatra,11,97.52535,2.31718,osm_port_mean_medium,0,1,0
+1114,Kabupaten Aceh Jaya,kabupaten_kota,Regency,11.14,Sumatra,11,95.57209,4.63115,osm_port_mean_medium,0,1,0
+1201,Kabupaten Tapanuli Tengah,kabupaten_kota,Regency,12.01,Sumatra,12,98.79098,1.72870,osm_port_mean_medium,0,1,0
+1202,Kabupaten Tapanuli Utara,kabupaten_kota,Regency,12.02,Sumatra,12,98.97181,2.31039,osm_port_mean_medium,0,1,0
+1206,Kabupaten Karo,kabupaten_kota,Regency,12.06,Sumatra,12,98.52623,2.89693,osm_port_mean_medium,0,1,0
+1211,Kabupaten Dairi,kabupaten_kota,Regency,12.11,Sumatra,12,98.52633,2.81064,osm_port_mean_medium,0,1,0
+1212,Kabupaten Toba,kabupaten_kota,Regency,12.12,Sumatra,12,99.00006,2.49325,osm_port_mean_medium,0,1,0
+1214,Kabupaten Nias Selatan,kabupaten_kota,Regency,12.14,Sumatra,12,97.96944,0.35192,osm_port_mean_medium,0,1,0
+1216,Kabupaten Humbang Hasundutan,kabupaten_kota,Regency,12.16,Sumatra,12,98.80753,2.36720,osm_port_mean_medium,0,1,0
+1217,Kabupaten Samosir,kabupaten_kota,Regency,12.17,Sumatra,12,98.90761,2.57546,osm_port_mean_medium,0,1,0
+1278,Kota Gunungsitoli,kabupaten_kota,City,12.78,Sumatra,12,97.61701,1.29079,osm_port_mean_medium,0,1,0
+1403,Kabupaten Bengkalis,kabupaten_kota,Regency,14.03,Sumatra,14,101.98641,1.52022,osm_port_mean_medium,0,1,0
+1404,Kabupaten Indragiri Hilir,kabupaten_kota,Regency,14.04,Sumatra,14,103.38592,-0.01238,osm_port_mean_medium,0,1,0
+1408,Kabupaten Siak,kabupaten_kota,Regency,14.08,Sumatra,14,102.24962,0.94529,osm_port_mean_medium,0,1,0
+1410,Kabupaten Kepulauan Meranti,kabupaten_kota,Regency,14.10,Sumatra,14,102.61029,0.97897,osm_port_mean_medium,0,1,0
+1472,Kota Dumai,kabupaten_kota,City,14.72,Sumatra,14,101.41614,1.69386,osm_port_mean_medium,0,1,0
+1506,Kabupaten Tanjung Jabung Barat,kabupaten_kota,Regency,15.06,Sumatra,15,103.46435,-0.81356,osm_port_mean_medium,0,1,0
+1801,Kabupaten Lampung Selatan,kabupaten_kota,Regency,18.01,Sumatra,18,105.75570,-5.86761,osm_port_mean_medium,0,1,0
+1903,Kabupaten Bangka Selatan,kabupaten_kota,Regency,19.03,Sumatra,19,106.44877,-3.01429,osm_port_mean_medium,0,1,0
+1906,Kabupaten Belitung Timur,kabupaten_kota,Regency,19.06,Sumatra,19,108.28830,-2.84913,osm_port_mean_medium,0,1,0
+2101,Kabupaten Bintan,kabupaten_kota,Regency,21.01,Sumatra,21,105.75748,0.96698,osm_port_mean_medium,0,1,0
+2102,Kabupaten Karimun,kabupaten_kota,Regency,21.02,Sumatra,21,103.47967,0.91500,osm_port_mean_medium,0,1,0
+2103,Kabupaten Natuna,kabupaten_kota,Regency,21.03,Sumatra,21,108.34138,3.38478,osm_port_mean_medium,0,1,0
+2104,Kabupaten Lingga,kabupaten_kota,Regency,21.04,Sumatra,21,104.50539,-0.36334,osm_port_mean_medium,0,1,0
+2105,Kabupaten Kepulauan Anambas,kabupaten_kota,Regency,21.05,Sumatra,21,106.01448,3.12302,osm_port_mean_medium,0,1,0
+2171,Kota Batam,kabupaten_kota,City,21.71,Sumatra,21,104.10194,1.02783,osm_port_mean_medium,0,1,0
+2172,Kota Tanjung Pinang,kabupaten_kota,City,21.72,Sumatra,21,104.47691,0.90306,osm_port_mean_medium,0,1,0
+3101,Kabupaten Administrasi Kepulauan Seribu,kabupaten_kota,Regency,31.01,Java,31,106.66054,-5.86300,osm_port_mean_medium,0,1,0
+3172,Kota Administrasi Jakarta Utara,kabupaten_kota,City,31.72,Java,31,106.82019,-6.10925,osm_port_mean_medium,0,1,0
+3512,Kabupaten Situbondo,kabupaten_kota,Regency,35.12,Java,35,114.21206,-7.71692,osm_port_mean_medium,0,1,0
+3526,Kabupaten Bangkalan,kabupaten_kota,Regency,35.26,Java,35,112.72246,-7.17318,osm_port_mean_medium,0,1,0
+3672,Kota Cilegon,kabupaten_kota,City,36.72,Java,36,105.99597,-5.92975,osm_port_mean_medium,0,1,0
+5101,Kabupaten Jembrana,kabupaten_kota,Regency,51.01,Bali-Nusa Tenggara,51,114.43740,-8.16200,osm_port_mean_medium,0,1,0
+5105,Kabupaten Klungkung,kabupaten_kota,Regency,51.05,Bali-Nusa Tenggara,51,115.55427,-8.67270,osm_port_mean_medium,0,1,0
+5107,Kabupaten Karangasem,kabupaten_kota,Regency,51.07,Bali-Nusa Tenggara,51,115.50274,-8.52427,osm_port_mean_medium,0,1,0
+5108,Kabupaten Buleleng,kabupaten_kota,Regency,51.08,Bali-Nusa Tenggara,51,114.95790,-8.20296,osm_port_mean_medium,0,1,0
+5171,Kota Denpasar,kabupaten_kota,City,51.71,Bali-Nusa Tenggara,51,115.21254,-8.74243,osm_port_mean_medium,0,1,0
+5201,Kabupaten Lombok Barat,kabupaten_kota,Regency,52.01,Bali-Nusa Tenggara,52,116.07292,-8.72951,osm_port_mean_medium,0,1,0
+5203,Kabupaten Lombok Timur,kabupaten_kota,Regency,52.03,Bali-Nusa Tenggara,52,116.62556,-8.56541,osm_port_mean_medium,0,1,0
+5207,Kabupaten Sumbawa Barat,kabupaten_kota,Regency,52.07,Bali-Nusa Tenggara,52,116.83274,-8.52149,osm_port_mean_medium,0,1,0
+5301,Kabupaten Kupang,kabupaten_kota,Regency,53.01,Bali-Nusa Tenggara,53,123.70485,-9.72487,osm_port_mean_medium,0,1,0
+5303,Kabupaten Timor Tengah Utara,kabupaten_kota,Regency,53.03,Bali-Nusa Tenggara,53,124.49211,-9.17826,osm_port_mean_medium,0,1,0
+5304,Kabupaten Belu,kabupaten_kota,Regency,53.04,Bali-Nusa Tenggara,53,124.81111,-9.01102,osm_port_mean_medium,0,1,0
+5305,Kabupaten Alor,kabupaten_kota,Regency,53.05,Bali-Nusa Tenggara,53,124.47715,-8.28246,osm_port_mean_medium,0,1,0
+5306,Kabupaten Flores Timur,kabupaten_kota,Regency,53.06,Bali-Nusa Tenggara,53,123.13276,-8.37920,osm_port_mean_medium,0,1,0
+5307,Kabupaten Sikka,kabupaten_kota,Regency,53.07,Bali-Nusa Tenggara,53,122.17497,-8.53775,osm_port_mean_medium,0,1,0
+5308,Kabupaten Ende,kabupaten_kota,Regency,53.08,Bali-Nusa Tenggara,53,121.67579,-8.77753,osm_port_mean_medium,0,1,0
+5310,Kabupaten Manggarai,kabupaten_kota,Regency,53.10,Bali-Nusa Tenggara,53,120.45416,-8.28578,osm_port_mean_medium,0,1,0
+5311,Kabupaten Sumba Timur,kabupaten_kota,Regency,53.11,Bali-Nusa Tenggara,53,120.22310,-9.97569,osm_port_mean_medium,0,1,0
+5313,Kabupaten Lembata,kabupaten_kota,Regency,53.13,Bali-Nusa Tenggara,53,123.40498,-8.37140,osm_port_mean_medium,0,1,0
+5314,Kabupaten Rote Ndao,kabupaten_kota,Regency,53.14,Bali-Nusa Tenggara,53,123.10296,-10.72918,osm_port_mean_medium,0,1,0
+5315,Kabupaten Manggarai Barat,kabupaten_kota,Regency,53.15,Bali-Nusa Tenggara,53,119.80322,-8.49994,osm_port_mean_medium,0,1,0
+5316,Kabupaten Nagekeo,kabupaten_kota,Regency,53.16,Bali-Nusa Tenggara,53,121.32740,-8.51534,osm_port_mean_medium,0,1,0
+5318,Kabupaten Sumba Barat Daya,kabupaten_kota,Regency,53.18,Bali-Nusa Tenggara,53,119.22146,-9.39270,osm_port_mean_medium,0,1,0
+5320,Kabupaten Sabu Raijua,kabupaten_kota,Regency,53.20,Bali-Nusa Tenggara,53,121.75157,-10.55351,osm_port_mean_medium,0,1,0
+5371,Kota Kupang,kabupaten_kota,City,53.71,Bali-Nusa Tenggara,53,123.52774,-10.19335,osm_port_mean_medium,0,1,0
+6101,Kabupaten Sambas,kabupaten_kota,Regency,61.01,Kalimantan,61,109.16863,1.39018,osm_port_mean_medium,0,1,0
+6104,Kabupaten Ketapang,kabupaten_kota,Regency,61.04,Kalimantan,61,109.95500,-1.79169,osm_port_mean_medium,0,1,0
+6111,Kabupaten Kayong Utara,kabupaten_kota,Regency,61.11,Kalimantan,61,109.28187,-1.29111,osm_port_mean_medium,0,1,0
+6112,Kabupaten Kubu Raya,kabupaten_kota,Regency,61.12,Kalimantan,61,109.33137,-0.41132,osm_port_mean_medium,0,1,0
+6171,Kota Pontianak,kabupaten_kota,City,61.71,Kalimantan,61,109.33711,-0.01996,osm_port_mean_medium,0,1,0
+6207,Kabupaten Seruyan,kabupaten_kota,Regency,62.07,Kalimantan,62,112.16110,-2.53712,osm_port_mean_medium,0,1,0
+6302,Kabupaten Kotabaru,kabupaten_kota,Regency,63.02,Kalimantan,63,115.97178,-3.86876,osm_port_mean_medium,0,1,0
+6401,Kabupaten Paser,kabupaten_kota,Regency,64.01,Kalimantan,64,116.19803,-1.91389,osm_port_mean_medium,0,1,0
+6471,Kota Balikpapan,kabupaten_kota,City,64.71,Kalimantan,64,116.83330,-1.20920,osm_port_mean_medium,0,1,0
+6472,Kota Samarinda,kabupaten_kota,City,64.72,Kalimantan,64,117.15353,-0.50654,osm_port_mean_medium,0,1,0
+6474,Kota Bontang,kabupaten_kota,City,64.74,Kalimantan,64,117.48621,0.16534,osm_port_mean_medium,0,1,0
+6501,Kabupaten Bulungan,kabupaten_kota,Regency,65.01,Kalimantan,65,117.83577,3.46025,osm_port_mean_medium,0,1,0
+6503,Kabupaten Nunukan,kabupaten_kota,Regency,65.03,Kalimantan,65,117.56436,4.17119,osm_port_mean_medium,0,1,0
+6571,Kota Tarakan,kabupaten_kota,City,65.71,Kalimantan,65,117.58308,3.29210,osm_port_mean_medium,0,1,0
+7105,Kabupaten Minahasa Selatan,kabupaten_kota,Regency,71.05,Sulawesi,71,124.54978,1.19889,osm_port_mean_medium,0,1,0
+7106,Kabupaten Minahasa Utara,kabupaten_kota,Regency,71.06,Sulawesi,71,125.03337,1.73915,osm_port_mean_medium,0,1,0
+7172,Kota Bitung,kabupaten_kota,City,71.72,Sulawesi,71,125.19146,1.44025,osm_port_mean_medium,0,1,0
+7201,Kabupaten Banggai,kabupaten_kota,Regency,72.01,Sulawesi,72,122.61505,-0.88016,osm_port_mean_medium,0,1,0
+7202,Kabupaten Poso,kabupaten_kota,Regency,72.02,Sulawesi,72,120.75730,-1.38916,osm_port_mean_medium,0,1,0
+7203,Kabupaten Donggala,kabupaten_kota,Regency,72.03,Sulawesi,72,119.90088,-0.21030,osm_port_mean_medium,0,1,0
+7204,Kabupaten Toli-Toli,kabupaten_kota,Regency,72.04,Sulawesi,72,120.77256,0.99387,osm_port_mean_medium,0,1,0
+7206,Kabupaten Morowali,kabupaten_kota,Regency,72.06,Sulawesi,72,122.54235,-3.07276,osm_port_mean_medium,0,1,0
+7207,Kabupaten Banggai Kepulauan,kabupaten_kota,Regency,72.07,Sulawesi,72,123.36705,-1.40879,osm_port_mean_medium,0,1,0
+7208,Kabupaten Parigi Moutong,kabupaten_kota,Regency,72.08,Sulawesi,72,120.15442,-0.50332,osm_port_mean_medium,0,1,0
+7209,Kabupaten Tojo Una Una,kabupaten_kota,Regency,72.09,Sulawesi,72,121.89682,-0.52997,osm_port_mean_medium,0,1,0
+7211,Kabupaten Banggai Laut,kabupaten_kota,Regency,72.11,Sulawesi,72,123.46908,-1.61429,osm_port_mean_medium,0,1,0
+7212,Kabupaten Morowali Utara,kabupaten_kota,Regency,72.12,Sulawesi,72,121.49283,-1.91657,osm_port_mean_medium,0,1,0
+7271,Kota Palu,kabupaten_kota,City,72.71,Sulawesi,72,119.85802,-0.77957,osm_port_mean_medium,0,1,0
+7301,Kabupaten Kepulauan Selayar,kabupaten_kota,Regency,73.01,Sulawesi,73,120.85193,-6.74303,osm_port_mean_medium,0,1,0
+7302,Kabupaten Bulukumba,kabupaten_kota,Regency,73.02,Sulawesi,73,120.46553,-5.60514,osm_port_mean_medium,0,1,0
+7303,Kabupaten Bantaeng,kabupaten_kota,Regency,73.03,Sulawesi,73,119.91998,-5.56641,osm_port_mean_medium,0,1,0
+7308,Kabupaten Bone,kabupaten_kota,Regency,73.08,Sulawesi,73,120.38515,-4.54954,osm_port_mean_medium,0,1,0
+7311,Kabupaten Barru,kabupaten_kota,Regency,73.11,Sulawesi,73,119.61076,-4.36645,osm_port_mean_medium,0,1,0
+7313,Kabupaten Wajo,kabupaten_kota,Regency,73.13,Sulawesi,73,120.41960,-3.68948,osm_port_mean_medium,0,1,0
+7401,Kabupaten Kolaka,kabupaten_kota,Regency,74.01,Sulawesi,74,121.60134,-4.09617,osm_port_mean_medium,0,1,0
+7403,Kabupaten Muna,kabupaten_kota,Regency,74.03,Sulawesi,74,122.76536,-4.88007,osm_port_mean_medium,0,1,0
+7404,Kabupaten Buton,kabupaten_kota,Regency,74.04,Sulawesi,74,122.95704,-5.35339,osm_port_mean_medium,0,1,0
+7406,Kabupaten Bombana,kabupaten_kota,Regency,74.06,Sulawesi,74,121.87968,-5.28114,osm_port_mean_medium,0,1,0
+7407,Kabupaten Wakatobi,kabupaten_kota,Regency,74.07,Sulawesi,74,123.77028,-5.57249,osm_port_mean_medium,0,1,0
+7408,Kabupaten Kolaka Utara,kabupaten_kota,Regency,74.08,Sulawesi,74,120.88157,-3.49394,osm_port_mean_medium,0,1,0
+7410,Kabupaten Buton Utara,kabupaten_kota,Regency,74.10,Sulawesi,74,123.17304,-4.72132,osm_port_mean_medium,0,1,0
+7412,Kabupaten Konawe Kepulauan,kabupaten_kota,Regency,74.12,Sulawesi,74,122.99087,-4.01989,osm_port_mean_medium,0,1,0
+7414,Kabupaten Buton Tengah,kabupaten_kota,Regency,74.14,Sulawesi,74,122.44987,-5.32360,osm_port_mean_medium,0,1,0
+7415,Kabupaten Buton Selatan,kabupaten_kota,Regency,74.15,Sulawesi,74,122.56976,-5.65458,osm_port_mean_medium,0,1,0
+7471,Kota Kendari,kabupaten_kota,City,74.71,Sulawesi,74,122.61100,-3.97406,osm_port_mean_medium,0,1,0
+7472,Kota Bau Bau,kabupaten_kota,City,74.72,Sulawesi,74,122.55656,-5.50353,osm_port_mean_medium,0,1,0
+7502,Kabupaten Boalemo,kabupaten_kota,Regency,75.02,Sulawesi,75,122.35373,0.50916,osm_port_mean_medium,0,1,0
+7504,Kabupaten Pohuwato,kabupaten_kota,Regency,75.04,Sulawesi,75,121.94782,0.45854,osm_port_mean_medium,0,1,0
+7505,Kabupaten Gorontalo Utara,kabupaten_kota,Regency,75.05,Sulawesi,75,122.62978,0.85530,osm_port_mean_medium,0,1,0
+7571,Kota Gorontalo,kabupaten_kota,City,75.71,Sulawesi,75,123.06324,0.50880,osm_port_mean_medium,0,1,0
+7602,Kabupaten Mamuju,kabupaten_kota,Regency,76.02,Sulawesi,76,118.89325,-2.66703,osm_port_mean_medium,0,1,0
+7604,Kabupaten Polewali Mandar,kabupaten_kota,Regency,76.04,Sulawesi,76,119.44758,-3.47555,osm_port_mean_medium,0,1,0
+7605,Kabupaten Majene,kabupaten_kota,Regency,76.05,Sulawesi,76,118.85589,-3.01130,osm_port_mean_medium,0,1,0
+7606,Kabupaten Mamuju Tengah,kabupaten_kota,Regency,76.06,Sulawesi,76,119.35181,-1.94449,osm_port_mean_medium,0,1,0
+8101,Kabupaten Maluku Tengah,kabupaten_kota,Regency,81.01,Maluku,81,129.12112,-4.29092,osm_port_mean_medium,0,1,0
+8102,Kabupaten Maluku Tenggara,kabupaten_kota,Regency,81.02,Maluku,81,133.06889,-5.53014,osm_port_mean_medium,0,1,0
+8103,Kabupaten Kepulauan Tanimbar,kabupaten_kota,Regency,81.03,Maluku,81,131.54760,-7.46989,osm_port_mean_medium,0,1,0
+8104,Kabupaten Buru,kabupaten_kota,Regency,81.04,Maluku,81,126.90929,-3.29218,osm_port_mean_medium,0,1,0
+8105,Kabupaten Seram Bagian Timur,kabupaten_kota,Regency,81.05,Maluku,81,131.06170,-3.98196,osm_port_mean_medium,0,1,0
+8106,Kabupaten Seram Bagian Barat,kabupaten_kota,Regency,81.06,Maluku,81,128.02939,-3.17007,osm_port_mean_medium,0,1,0
+8107,Kabupaten Kepulauan Aru,kabupaten_kota,Regency,81.07,Maluku,81,134.35041,-6.05384,osm_port_mean_medium,0,1,0
+8108,Kabupaten Maluku Barat Daya,kabupaten_kota,Regency,81.08,Maluku,81,128.59713,-7.98025,osm_port_mean_medium,0,1,0
+8109,Kabupaten Buru Selatan,kabupaten_kota,Regency,81.09,Maluku,81,126.82539,-3.80073,osm_port_mean_medium,0,1,0
+8171,Kota Ambon,kabupaten_kota,City,81.71,Maluku,81,128.18309,-3.68084,osm_port_mean_medium,0,1,0
+8172,Kota Tual,kabupaten_kota,City,81.72,Maluku,81,132.08177,-5.46967,osm_port_mean_medium,0,1,0
+8201,Kabupaten Halmahera Barat,kabupaten_kota,Regency,82.01,Maluku,82,127.49062,1.17948,osm_port_mean_medium,0,1,0
+8202,Kabupaten Halmahera Tengah,kabupaten_kota,Regency,82.02,Maluku,82,128.43866,0.31515,osm_port_mean_medium,0,1,0
+8203,Kabupaten Halmahera Utara,kabupaten_kota,Regency,82.03,Maluku,82,127.93788,1.84760,osm_port_mean_medium,0,1,0
+8204,Kabupaten Halmahera Selatan,kabupaten_kota,Regency,82.04,Maluku,82,127.56592,-0.72464,osm_port_mean_medium,0,1,0
+8205,Kabupaten Kepulauan Sula,kabupaten_kota,Regency,82.05,Maluku,82,125.74260,-1.91870,osm_port_mean_medium,0,1,0
+8206,Kabupaten Halmahera Timur,kabupaten_kota,Regency,82.06,Maluku,82,128.23588,0.82592,osm_port_mean_medium,0,1,0
+8207,Kabupaten Pulau Morotai,kabupaten_kota,Regency,82.07,Maluku,82,128.24675,2.05801,osm_port_mean_medium,0,1,0
+8208,Kabupaten Pulau Taliabu,kabupaten_kota,Regency,82.08,Maluku,82,124.50639,-1.82120,osm_port_mean_medium,0,1,0
+8271,Kota Ternate,kabupaten_kota,City,82.71,Maluku,82,127.38895,0.71115,osm_port_mean_medium,0,1,0
+8272,Kota Tidore Kepulauan,kabupaten_kota,City,82.72,Maluku,82,127.46816,0.64510,osm_port_mean_medium,0,1,0
+9105,Kabupaten Kepulauan Yapen,kabupaten_kota,Regency,91.05,Papua,91,136.09425,-1.75304,osm_port_mean_medium,0,1,0
+9106,Kabupaten Biak Numfor,kabupaten_kota,Regency,91.06,Papua,91,135.30485,-1.15809,osm_port_mean_medium,0,1,0
+9119,Kabupaten Supiori,kabupaten_kota,Regency,91.19,Papua,91,135.58561,-0.83560,osm_port_mean_medium,0,1,0
+9202,Kabupaten Manokwari,kabupaten_kota,Regency,92.02,Papua,92,134.07513,-0.86579,osm_port_mean_medium,0,1,0
+9203,Kabupaten Fak Fak,kabupaten_kota,Regency,92.03,Papua,92,132.39023,-2.93901,osm_port_mean_medium,0,1,0
+9207,Kabupaten Teluk Wondama,kabupaten_kota,Regency,92.07,Papua,92,134.50315,-2.72764,osm_port_mean_medium,0,1,0
+9208,Kabupaten Kaimana,kabupaten_kota,Regency,92.08,Papua,92,133.93020,-3.70985,osm_port_mean_medium,0,1,0
+9301,Kabupaten Merauke,kabupaten_kota,Regency,93.01,Papua,93,139.62621,-7.99742,osm_port_mean_medium,0,1,0
+9303,Kabupaten Mappi,kabupaten_kota,Regency,93.03,Papua,93,139.34970,-6.66542,osm_port_mean_medium,0,1,0
+9304,Kabupaten Asmat,kabupaten_kota,Regency,93.04,Papua,93,138.84334,-5.44257,osm_port_mean_medium,0,1,0
+9401,Kabupaten Nabire,kabupaten_kota,Regency,94.01,Papua,94,135.58143,-3.23090,osm_port_mean_medium,0,1,0
+9404,Kabupaten Mimika,kabupaten_kota,Regency,94.04,Papua,94,136.76904,-4.80284,osm_port_mean_medium,0,1,0
+9602,Kabupaten Sorong Selatan,kabupaten_kota,Regency,96.02,Papua,96,132.07631,-1.74979,osm_port_mean_medium,0,1,0
+9603,Kabupaten Raja Ampat,kabupaten_kota,Regency,96.03,Papua,96,130.48519,-0.83144,osm_port_mean_medium,0,1,0
+9671,Kota Sorong,kabupaten_kota,City,96.71,Papua,96,131.24451,-0.87705,osm_port_mean_medium,0,1,0
+11,Aceh,province,Province,11,Sumatra,,95.32,5.55,provincial_capital_approx,0,0,1
+12,Sumatera Utara,province,Province,12,Sumatra,,98.67,3.59,provincial_capital_approx,0,0,1
+13,Sumatera Barat,province,Province,13,Sumatra,,100.35,-0.95,provincial_capital_approx,0,0,1
+14,Riau,province,Province,14,Sumatra,,101.45,0.51,provincial_capital_approx,0,0,1
+15,Jambi,province,Province,15,Sumatra,,103.61,-1.61,provincial_capital_approx,0,0,1
+16,Sumatera Selatan,province,Province,16,Sumatra,,104.76,-2.98,provincial_capital_approx,0,0,1
+17,Bengkulu,province,Province,17,Sumatra,,102.26,-3.8,provincial_capital_approx,0,0,1
+18,Lampung,province,Province,18,Sumatra,,105.26,-5.43,provincial_capital_approx,0,0,1
+19,Kepulauan Bangka Belitung,province,Province,19,Sumatra,,106.11,-2.13,provincial_capital_approx,0,0,1
+21,Kepulauan Riau,province,Province,21,Sumatra,,104.45,0.92,provincial_capital_approx,0,0,1
+31,Daerah Khusus Ibukota Jakarta,province,Province,31,Java,,106.85,-6.05,provincial_capital_approx,0,0,1
+32,Jawa Barat,province,Province,32,Java,,107.75,-7.05,provincial_capital_approx,0,0,1
+33,Jawa Tengah,province,Province,33,Java,,110.42,-6.99,provincial_capital_approx,0,0,1
+34,Daerah Istimewa Yogyakarta,province,Province,34,Java,,110.37,-7.8,provincial_capital_approx,0,0,1
+35,Jawa Timur,province,Province,35,Java,,112.75,-7.25,provincial_capital_approx,0,0,1
+36,Banten,province,Province,36,Java,,105.8,-6.4,provincial_capital_approx,0,0,1
+51,Bali,province,Province,51,Bali-Nusa Tenggara,,115.22,-8.65,provincial_capital_approx,0,0,1
+52,Nusa Tenggara Barat,province,Province,52,Bali-Nusa Tenggara,,116.12,-8.58,provincial_capital_approx,0,0,1
+53,Nusa Tenggara Timur,province,Province,53,Bali-Nusa Tenggara,,123.61,-10.18,provincial_capital_approx,0,0,1
+61,Kalimantan Barat,province,Province,61,Kalimantan,,109.33,-0.03,provincial_capital_approx,0,0,1
+62,Kalimantan Tengah,province,Province,62,Kalimantan,,113.92,-2.21,provincial_capital_approx,0,0,1
+63,Kalimantan Selatan,province,Province,63,Kalimantan,,114.83,-3.44,provincial_capital_approx,0,0,1
+64,Kalimantan Timur,province,Province,64,Kalimantan,,117.15,-0.5,provincial_capital_approx,0,0,1
+65,Kalimantan Utara,province,Province,65,Kalimantan,,117.36,2.84,provincial_capital_approx,0,0,1
+71,Sulawesi Utara,province,Province,71,Sulawesi,,124.84,1.47,provincial_capital_approx,0,0,1
+72,Sulawesi Tengah,province,Province,72,Sulawesi,,119.87,-0.9,provincial_capital_approx,0,0,1
+73,Sulawesi Selatan,province,Province,73,Sulawesi,,119.43,-5.15,provincial_capital_approx,0,0,1
+74,Sulawesi Tenggara,province,Province,74,Sulawesi,,122.51,-3.97,provincial_capital_approx,0,0,1
+75,Gorontalo,province,Province,75,Sulawesi,,123.06,0.54,provincial_capital_approx,0,0,1
+76,Sulawesi Barat,province,Province,76,Sulawesi,,118.89,-2.68,provincial_capital_approx,0,0,1
+81,Maluku,province,Province,81,Maluku,,128.18,-3.7,provincial_capital_approx,0,0,1
+82,Maluku Utara,province,Province,82,Maluku,,127.57,0.73,provincial_capital_approx,0,0,1
+91,Papua,province,Province,91,Papua,,140.72,-2.53,provincial_capital_approx,0,0,1
+92,Papua Barat,province,Province,92,Papua,,134.06,-0.86,provincial_capital_approx,0,0,1
+93,Papua Selatan,province,Province,93,Papua,,140.4,-8.49,provincial_capital_approx,0,0,1
+94,Papua Tengah,province,Province,94,Papua,,135.5,-3.37,provincial_capital_approx,0,0,1
+95,Papua Pegunungan,province,Province,95,Papua,,138.95,-4.1,provincial_capital_approx,0,0,1
+96,Papua Barat Daya,province,Province,96,Papua,,131.25,-0.88,provincial_capital_approx,0,0,1

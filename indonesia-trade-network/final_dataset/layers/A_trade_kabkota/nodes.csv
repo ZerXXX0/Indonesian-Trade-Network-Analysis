@@ -1,0 +1,28 @@
+id,region_name,region_code,region_type,island_group
+3175,Kota Administrasi Jakarta Timur,31.75,City,Java
+3210,Kabupaten Majalengka,32.10,Regency,Java
+3212,Kabupaten Indramayu,32.12,Regency,Java
+3307,Kabupaten Wonosobo,33.07,Regency,Java
+3309,Kabupaten Boyolali,33.09,Regency,Java
+3321,Kabupaten Demak,33.21,Regency,Java
+3323,Kabupaten Temanggung,33.23,Regency,Java
+3324,Kabupaten Kendal,33.24,Regency,Java
+3329,Kabupaten Brebes,33.29,Regency,Java
+3404,Kabupaten Sleman,34.04,Regency,Java
+3508,Kabupaten Lumajang,35.08,Regency,Java
+3509,Kabupaten Jember,35.09,Regency,Java
+3510,Kabupaten Banyuwangi,35.10,Regency,Java
+3515,Kabupaten Sidoarjo,35.15,Regency,Java
+3517,Kabupaten Jombang,35.17,Regency,Java
+3518,Kabupaten Nganjuk,35.18,Regency,Java
+3522,Kabupaten Bojonegoro,35.22,Regency,Java
+3524,Kabupaten Lamongan,35.24,Regency,Java
+3525,Kabupaten Gresik,35.25,Regency,Java
+3529,Kabupaten Sumenep,35.29,Regency,Java
+3578,Kota Surabaya,35.78,City,Java
+6310,Kabupaten Tanah Bumbu,63.10,Regency,Kalimantan
+7103,Kabupaten Kepulauan Sangihe,71.03,Regency,Sulawesi
+7104,Kabupaten Kepulauan Talaud,71.04,Regency,Sulawesi
+7109,Kabupaten Kep. Siau Tagulandang Biaro,71.09,Regency,Sulawesi
+7171,Kota Manado,71.71,City,Sulawesi
+7371,Kota Makassar,73.71,City,Sulawesi

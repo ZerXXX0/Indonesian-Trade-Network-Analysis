@@ -1,0 +1,268 @@
+edge_id,layer,source,target,source_level,target_level,commodity_code,commodity_name,trade_volume,volume_unit,trade_value,value_currency,year,source_type,extraction_confidence
+T0001,kab_trade,3210,3175,kabupaten_kota,kabupaten_kota,HS2022:0703.10,Bawang merah,,,,,2016.0,Narrative text,Medium
+T0002,kab_trade,3212,3175,kabupaten_kota,kabupaten_kota,HS2022:0703.10,Bawang merah,,,,,2016.0,Narrative text,Medium
+T0003,kab_trade,3307,3175,kabupaten_kota,kabupaten_kota,HS2022:0709.60,Cabai,,,,,2025.0,Narrative text,Medium
+T0004,kab_trade,3309,3175,kabupaten_kota,kabupaten_kota,HS2022:0709.60,Cabai,,,,,2025.0,Narrative text,Medium
+T0005,kab_trade,3321,3175,kabupaten_kota,kabupaten_kota,HS2022:0703.10,Bawang merah,,,,,2016.0,Narrative text,Medium
+T0006,kab_trade,3323,3175,kabupaten_kota,kabupaten_kota,HS2022:0709.60,Cabai,,,,,2023.0,Narrative text,Medium
+T0007,kab_trade,3323,3175,kabupaten_kota,kabupaten_kota,HS2022:0709.60,Cabai,,,,,2025.0,Narrative text,Medium
+T0008,kab_trade,3324,3175,kabupaten_kota,kabupaten_kota,HS2022:0703.10,Bawang merah,,,,,2016.0,Narrative text,Medium
+T0009,kab_trade,3329,3175,kabupaten_kota,kabupaten_kota,HS2022:0703.10,Bawang merah,,,,,2016.0,Narrative text,Medium
+T0010,kab_trade,3404,3175,kabupaten_kota,kabupaten_kota,HS2022:0709.60,Cabai,,,,,2025.0,Narrative text,Medium
+T0011,kab_trade,3508,3175,kabupaten_kota,kabupaten_kota,HS2022:0703.10,Bawang merah,,,,,2016.0,Narrative text,Medium
+T0012,kab_trade,3508,3578,kabupaten_kota,kabupaten_kota,HS2022:0207.1,Daging ayam ras,,,,,2021.0,Table,High
+T0013,kab_trade,3508,3578,kabupaten_kota,kabupaten_kota,HS2022:03,Ikan,,,,,2021.0,Table,High
+T0014,kab_trade,3509,3578,kabupaten_kota,kabupaten_kota,HS2022:1006.30,Beras,,,,,2021.0,Table,High
+T0015,kab_trade,3509,3578,kabupaten_kota,kabupaten_kota,HS2022:03,Ikan,,,,,2021.0,Table,Medium
+T0016,kab_trade,3510,3175,kabupaten_kota,kabupaten_kota,HS2022:0709.60,Cabai,,,,,2025.0,Narrative text,Medium
+T0017,kab_trade,3510,3578,kabupaten_kota,kabupaten_kota,HS2022:1006.30,Beras,,,,,2021.0,Table,High
+T0018,kab_trade,3510,3578,kabupaten_kota,kabupaten_kota,HS2022:03,Ikan,,,,,2021.0,Table,High
+T0019,kab_trade,3515,3578,kabupaten_kota,kabupaten_kota,HS2022:1006.30,Beras,,,,,2021.0,Table,Medium
+T0020,kab_trade,3515,3578,kabupaten_kota,kabupaten_kota,HS2022:03,Ikan,,,,,2021.0,Table,High
+T0021,kab_trade,3517,3175,kabupaten_kota,kabupaten_kota,HS2022:0709.60,Cabai,,,,,2025.0,Narrative text,Medium
+T0022,kab_trade,3518,3578,kabupaten_kota,kabupaten_kota,HS2022:0703.10,Bawang merah,,,,,2021.0,Table,High
+T0023,kab_trade,3518,3578,kabupaten_kota,kabupaten_kota,HS2022:0703.10,Bawang merah,,,,,2025.0,Narrative text,Medium
+T0024,kab_trade,3518,3578,kabupaten_kota,kabupaten_kota,HS2022:0703.20,Bawang putih,,,,,2021.0,Table,High
+T0025,kab_trade,3518,3578,kabupaten_kota,kabupaten_kota,HS2022:0201,Daging sapi,,,,,2021.0,Table,High
+T0026,kab_trade,3522,3578,kabupaten_kota,kabupaten_kota,HS2022:1006.30,Beras,,,,,2021.0,Table,High
+T0027,kab_trade,3522,3578,kabupaten_kota,kabupaten_kota,HS2022:0207.1,Daging ayam ras,,,,,2021.0,Table,High
+T0028,kab_trade,3524,3578,kabupaten_kota,kabupaten_kota,HS2022:1006.30,Beras,,,,,2021.0,Table,High
+T0029,kab_trade,3524,3578,kabupaten_kota,kabupaten_kota,HS2022:0207.1,Daging ayam ras,,,,,2021.0,Table,High
+T0030,kab_trade,3525,3578,kabupaten_kota,kabupaten_kota,HS2022:0207.1,Daging ayam ras,,,,,2021.0,Table,High
+T0031,kab_trade,3525,3578,kabupaten_kota,kabupaten_kota,HS2022:03,Ikan,,,,,2021.0,Table,High
+T0032,kab_trade,3529,3578,kabupaten_kota,kabupaten_kota,HS2022:03,Ikan,,,,,2021.0,Table,High
+T0033,kab_trade,7171,7103,kabupaten_kota,kabupaten_kota,HS2022:0703.10,Bawang merah,,,,,2025.0,Narrative text,Medium
+T0034,kab_trade,7171,7103,kabupaten_kota,kabupaten_kota,HS2022:0703.20,Bawang putih,,,,,2025.0,Narrative text,Medium
+T0035,kab_trade,7171,7103,kabupaten_kota,kabupaten_kota,HS2022:1006.30,Beras,,,,,2025.0,Narrative text,Medium
+T0036,kab_trade,7171,7103,kabupaten_kota,kabupaten_kota,HS2022:1701.99,Gula pasir,,,,,2025.0,Narrative text,Medium
+T0037,kab_trade,7171,7103,kabupaten_kota,kabupaten_kota,HS2022:15,Minyak goreng,,,,,2025.0,Narrative text,Medium
+T0038,kab_trade,7171,7103,kabupaten_kota,kabupaten_kota,HS2022:0407,Telur,,,,,2025.0,Narrative text,Medium
+T0039,kab_trade,7171,7104,kabupaten_kota,kabupaten_kota,HS2022:0703.10,Bawang merah,,,,,2025.0,Narrative text,Medium
+T0040,kab_trade,7171,7104,kabupaten_kota,kabupaten_kota,HS2022:0703.20,Bawang putih,,,,,2025.0,Narrative text,Medium
+T0041,kab_trade,7171,7104,kabupaten_kota,kabupaten_kota,HS2022:1006.30,Beras,,,,,2025.0,Narrative text,Medium
+T0042,kab_trade,7171,7104,kabupaten_kota,kabupaten_kota,HS2022:1701.99,Gula pasir,,,,,2025.0,Narrative text,Medium
+T0043,kab_trade,7171,7104,kabupaten_kota,kabupaten_kota,HS2022:15,Minyak goreng,,,,,2025.0,Narrative text,Medium
+T0044,kab_trade,7171,7104,kabupaten_kota,kabupaten_kota,HS2022:0407,Telur,,,,,2025.0,Narrative text,Medium
+T0045,kab_trade,7171,7109,kabupaten_kota,kabupaten_kota,HS2022:0703.10,Bawang merah,,,,,2025.0,Narrative text,Medium
+T0046,kab_trade,7171,7109,kabupaten_kota,kabupaten_kota,HS2022:0703.20,Bawang putih,,,,,2025.0,Narrative text,Medium
+T0047,kab_trade,7171,7109,kabupaten_kota,kabupaten_kota,HS2022:1006.30,Beras,,,,,2025.0,Narrative text,Medium
+T0048,kab_trade,7171,7109,kabupaten_kota,kabupaten_kota,HS2022:1701.99,Gula pasir,,,,,2025.0,Narrative text,Medium
+T0049,kab_trade,7171,7109,kabupaten_kota,kabupaten_kota,HS2022:15,Minyak goreng,,,,,2025.0,Narrative text,Medium
+T0050,kab_trade,7171,7109,kabupaten_kota,kabupaten_kota,HS2022:0407,Telur,,,,,2025.0,Narrative text,Medium
+T0051,kab_trade,7371,6310,kabupaten_kota,kabupaten_kota,HS2022:0703.10,Bawang merah,165.0,tonnes,,,2026.0,Narrative text,Medium
+T0052,kab_trade,7371,6310,kabupaten_kota,kabupaten_kota,HS2022:0709.60,Cabai,5.0,tonnes,,,2026.0,Narrative text,Medium
+T0053,kab_trade,7371,6310,kabupaten_kota,kabupaten_kota,HS2022:0709.60,Cabai merah,6.5,tonnes,,,2026.0,Narrative text,Medium
+T0054,kab_trade,7371,6310,kabupaten_kota,kabupaten_kota,HS2022:0704.90,Kubis/kol,1.6,tonnes,,,2026.0,Narrative text,Medium
+T0055,kab_trade,7371,6310,kabupaten_kota,kabupaten_kota,HS2022:0709.99,Labu siam,1.5,tonnes,,,2026.0,Narrative text,Medium
+T0056,kab_trade,7371,6310,kabupaten_kota,kabupaten_kota,HS2022:0804.50,Mangga,5.0,tonnes,,,2026.0,Narrative text,Medium
+T0057,kab_trade,7371,6310,kabupaten_kota,kabupaten_kota,HS2022:0702.00,Tomat,2.5,tonnes,,,2026.0,Narrative text,Medium
+PV0001,province_trade,11,12,province,province,ALL,All commodities (total interregional trade),,,17580.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0002,province_trade,11,31,province,province,ALL,All commodities (total interregional trade),,,3.8,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0003,province_trade,11,32,province,province,ALL,All commodities (total interregional trade),,,5.4,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0004,province_trade,12,11,province,province,ALL,All commodities (total interregional trade),,,137990.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0005,province_trade,12,14,province,province,ALL,All commodities (total interregional trade),,,63620.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0006,province_trade,12,32,province,province,ALL,All commodities (total interregional trade),,,3160.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0007,province_trade,12,91,province,province,ALL,All commodities (total interregional trade),,,692.21,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0008,province_trade,13,12,province,province,ALL,All commodities (total interregional trade),,,1760.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0009,province_trade,13,14,province,province,ALL,All commodities (total interregional trade),,,4520.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0010,province_trade,13,17,province,province,ALL,All commodities (total interregional trade),,,1610.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0011,province_trade,13,31,province,province,ALL,All commodities (total interregional trade),,,2880.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0012,province_trade,14,12,province,province,ALL,All commodities (total interregional trade),,,4050.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0013,province_trade,14,21,province,province,ALL,All commodities (total interregional trade),,,9670.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0014,province_trade,14,31,province,province,ALL,All commodities (total interregional trade),,,16080.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0015,province_trade,14,33,province,province,ALL,All commodities (total interregional trade),,,11230.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0016,province_trade,15,12,province,province,ALL,All commodities (total interregional trade),,,1060.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0017,province_trade,15,13,province,province,ALL,All commodities (total interregional trade),,,4000.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0018,province_trade,15,14,province,province,ALL,All commodities (total interregional trade),,,1750.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0019,province_trade,16,15,province,province,ALL,All commodities (total interregional trade),,,6980.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0020,province_trade,16,17,province,province,ALL,All commodities (total interregional trade),,,2800.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0021,province_trade,16,18,province,province,ALL,All commodities (total interregional trade),,,21090.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0022,province_trade,16,19,province,province,ALL,All commodities (total interregional trade),,,1620.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0023,province_trade,16,32,province,province,ALL,All commodities (total interregional trade),,,6490.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0024,province_trade,17,18,province,province,ALL,All commodities (total interregional trade),,,3350.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0025,province_trade,17,31,province,province,ALL,All commodities (total interregional trade),,,7140.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0026,province_trade,18,16,province,province,ALL,All commodities (total interregional trade),,,1990.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0027,province_trade,18,19,province,province,ALL,All commodities (total interregional trade),,,542.67,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0028,province_trade,18,31,province,province,ALL,All commodities (total interregional trade),,,13040.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0029,province_trade,18,32,province,province,ALL,All commodities (total interregional trade),,,2190.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0030,province_trade,19,31,province,province,ALL,All commodities (total interregional trade),,,1550.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0031,province_trade,19,36,province,province,ALL,All commodities (total interregional trade),,,983.84,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0032,province_trade,19,61,province,province,ALL,All commodities (total interregional trade),,,6910.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0033,province_trade,21,31,province,province,ALL,All commodities (total interregional trade),,,4870.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0034,province_trade,21,36,province,province,ALL,All commodities (total interregional trade),,,1450.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0035,province_trade,21,63,province,province,ALL,All commodities (total interregional trade),,,826.57,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0036,province_trade,31,11,province,province,ALL,All commodities (total interregional trade),,,781.63,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0037,province_trade,31,12,province,province,ALL,All commodities (total interregional trade),,,6410.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0038,province_trade,31,13,province,province,ALL,All commodities (total interregional trade),,,3310.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0039,province_trade,31,14,province,province,ALL,All commodities (total interregional trade),,,11760.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0040,province_trade,31,15,province,province,ALL,All commodities (total interregional trade),,,2377.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0041,province_trade,31,16,province,province,ALL,All commodities (total interregional trade),,,21820.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0042,province_trade,31,17,province,province,ALL,All commodities (total interregional trade),,,915.51,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0043,province_trade,31,18,province,province,ALL,All commodities (total interregional trade),,,17720.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0044,province_trade,31,19,province,province,ALL,All commodities (total interregional trade),,,2900.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0045,province_trade,31,21,province,province,ALL,All commodities (total interregional trade),,,5900.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0046,province_trade,31,32,province,province,ALL,All commodities (total interregional trade),,,124250.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0047,province_trade,31,33,province,province,ALL,All commodities (total interregional trade),,,60800.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0048,province_trade,31,34,province,province,ALL,All commodities (total interregional trade),,,3160.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0049,province_trade,31,35,province,province,ALL,All commodities (total interregional trade),,,75050.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0050,province_trade,31,36,province,province,ALL,All commodities (total interregional trade),,,20290.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0051,province_trade,31,51,province,province,ALL,All commodities (total interregional trade),,,6820.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0052,province_trade,31,53,province,province,ALL,All commodities (total interregional trade),,,2050.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0053,province_trade,31,61,province,province,ALL,All commodities (total interregional trade),,,9650.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0054,province_trade,31,64,province,province,ALL,All commodities (total interregional trade),,,24010.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0055,province_trade,31,65,province,province,ALL,All commodities (total interregional trade),,,319.95,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0056,province_trade,31,71,province,province,ALL,All commodities (total interregional trade),,,1320.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0057,province_trade,31,72,province,province,ALL,All commodities (total interregional trade),,,3810.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0058,province_trade,31,73,province,province,ALL,All commodities (total interregional trade),,,12890.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0059,province_trade,31,75,province,province,ALL,All commodities (total interregional trade),,,170.77,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0060,province_trade,31,81,province,province,ALL,All commodities (total interregional trade),,,1050.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0061,province_trade,31,82,province,province,ALL,All commodities (total interregional trade),,,1290.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0062,province_trade,31,91,province,province,ALL,All commodities (total interregional trade),,,730.43,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0063,province_trade,31,92,province,province,ALL,All commodities (total interregional trade),,,518.88,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0064,province_trade,31,93,province,province,ALL,All commodities (total interregional trade),,,155.85,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0065,province_trade,31,94,province,province,ALL,All commodities (total interregional trade),,,64.61,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0066,province_trade,31,96,province,province,ALL,All commodities (total interregional trade),,,180.39,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0067,province_trade,32,16,province,province,ALL,All commodities (total interregional trade),,,2120.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0068,province_trade,32,31,province,province,ALL,All commodities (total interregional trade),,,63540.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0069,province_trade,32,33,province,province,ALL,All commodities (total interregional trade),,,18880.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0070,province_trade,32,35,province,province,ALL,All commodities (total interregional trade),,,13970.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0071,province_trade,32,36,province,province,ALL,All commodities (total interregional trade),,,12760.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0072,province_trade,33,18,province,province,ALL,All commodities (total interregional trade),,,4900.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0073,province_trade,33,31,province,province,ALL,All commodities (total interregional trade),,,14310.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0074,province_trade,33,32,province,province,ALL,All commodities (total interregional trade),,,14390.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0075,province_trade,33,34,province,province,ALL,All commodities (total interregional trade),,,5920.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0076,province_trade,33,35,province,province,ALL,All commodities (total interregional trade),,,26210.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0077,province_trade,33,64,province,province,ALL,All commodities (total interregional trade),,,3020.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0078,province_trade,34,31,province,province,ALL,All commodities (total interregional trade),,,440.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0079,province_trade,34,32,province,province,ALL,All commodities (total interregional trade),,,390.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0080,province_trade,34,33,province,province,ALL,All commodities (total interregional trade),,,9310.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0081,province_trade,35,11,province,province,ALL,All commodities (total interregional trade),,,506.27,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0082,province_trade,35,15,province,province,ALL,All commodities (total interregional trade),,,1790.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0083,province_trade,35,31,province,province,ALL,All commodities (total interregional trade),,,14160.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0084,province_trade,35,32,province,province,ALL,All commodities (total interregional trade),,,18510.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0085,province_trade,35,33,province,province,ALL,All commodities (total interregional trade),,,21830.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0086,province_trade,35,34,province,province,ALL,All commodities (total interregional trade),,,1710.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0087,province_trade,35,36,province,province,ALL,All commodities (total interregional trade),,,3740.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0088,province_trade,35,51,province,province,ALL,All commodities (total interregional trade),,,5090.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0089,province_trade,35,52,province,province,ALL,All commodities (total interregional trade),,,3710.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0090,province_trade,35,53,province,province,ALL,All commodities (total interregional trade),,,5330.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0091,province_trade,35,61,province,province,ALL,All commodities (total interregional trade),,,5090.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0092,province_trade,35,62,province,province,ALL,All commodities (total interregional trade),,,2490.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0093,province_trade,35,63,province,province,ALL,All commodities (total interregional trade),,,3310.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0094,province_trade,35,65,province,province,ALL,All commodities (total interregional trade),,,550.72,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0095,province_trade,35,74,province,province,ALL,All commodities (total interregional trade),,,1670.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0096,province_trade,35,76,province,province,ALL,All commodities (total interregional trade),,,157.65,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0097,province_trade,35,81,province,province,ALL,All commodities (total interregional trade),,,981.77,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0098,province_trade,35,91,province,province,ALL,All commodities (total interregional trade),,,298.4,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0099,province_trade,35,92,province,province,ALL,All commodities (total interregional trade),,,187.56,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0100,province_trade,35,93,province,province,ALL,All commodities (total interregional trade),,,886.77,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0101,province_trade,35,94,province,province,ALL,All commodities (total interregional trade),,,208.26,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0102,province_trade,35,96,province,province,ALL,All commodities (total interregional trade),,,596.33,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0103,province_trade,36,31,province,province,ALL,All commodities (total interregional trade),,,46920.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0104,province_trade,36,32,province,province,ALL,All commodities (total interregional trade),,,78650.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0105,province_trade,36,33,province,province,ALL,All commodities (total interregional trade),,,7370.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0106,province_trade,51,31,province,province,ALL,All commodities (total interregional trade),,,536.55,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0107,province_trade,51,35,province,province,ALL,All commodities (total interregional trade),,,1320.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0108,province_trade,51,52,province,province,ALL,All commodities (total interregional trade),,,543.8,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0109,province_trade,51,94,province,province,ALL,All commodities (total interregional trade),,,41.73,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0110,province_trade,52,35,province,province,ALL,All commodities (total interregional trade),,,5390.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0111,province_trade,52,51,province,province,ALL,All commodities (total interregional trade),,,613.08,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0112,province_trade,52,64,province,province,ALL,All commodities (total interregional trade),,,408.41,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0113,province_trade,53,35,province,province,ALL,All commodities (total interregional trade),,,451.93,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0114,province_trade,53,63,province,province,ALL,All commodities (total interregional trade),,,111.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0115,province_trade,53,73,province,province,ALL,All commodities (total interregional trade),,,127.1,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0116,province_trade,61,21,province,province,ALL,All commodities (total interregional trade),,,2610.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0117,province_trade,61,31,province,province,ALL,All commodities (total interregional trade),,,4530.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0118,province_trade,61,62,province,province,ALL,All commodities (total interregional trade),,,4320.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0119,province_trade,62,35,province,province,ALL,All commodities (total interregional trade),,,11700.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0120,province_trade,62,63,province,province,ALL,All commodities (total interregional trade),,,4250.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0121,province_trade,62,64,province,province,ALL,All commodities (total interregional trade),,,4660.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0122,province_trade,63,31,province,province,ALL,All commodities (total interregional trade),,,6110.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0123,province_trade,63,35,province,province,ALL,All commodities (total interregional trade),,,7670.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0124,province_trade,63,52,province,province,ALL,All commodities (total interregional trade),,,1630.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0125,province_trade,63,62,province,province,ALL,All commodities (total interregional trade),,,6650.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0126,province_trade,64,31,province,province,ALL,All commodities (total interregional trade),,,27570.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0127,province_trade,64,33,province,province,ALL,All commodities (total interregional trade),,,44720.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0128,province_trade,64,35,province,province,ALL,All commodities (total interregional trade),,,17350.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0129,province_trade,64,51,province,province,ALL,All commodities (total interregional trade),,,3360.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0130,province_trade,64,52,province,province,ALL,All commodities (total interregional trade),,,9000.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0131,province_trade,64,65,province,province,ALL,All commodities (total interregional trade),,,2090.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0132,province_trade,64,71,province,province,ALL,All commodities (total interregional trade),,,1770.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0133,province_trade,64,73,province,province,ALL,All commodities (total interregional trade),,,1700.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0134,province_trade,64,74,province,province,ALL,All commodities (total interregional trade),,,1630.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0135,province_trade,65,35,province,province,ALL,All commodities (total interregional trade),,,10280.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0136,province_trade,65,64,province,province,ALL,All commodities (total interregional trade),,,2220.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0137,province_trade,65,82,province,province,ALL,All commodities (total interregional trade),,,2800.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0138,province_trade,71,31,province,province,ALL,All commodities (total interregional trade),,,9610.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0139,province_trade,71,35,province,province,ALL,All commodities (total interregional trade),,,428.39,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0140,province_trade,71,75,province,province,ALL,All commodities (total interregional trade),,,667.16,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0141,province_trade,72,53,province,province,ALL,All commodities (total interregional trade),,,4660.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0142,province_trade,72,71,province,province,ALL,All commodities (total interregional trade),,,1540.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0143,province_trade,72,75,province,province,ALL,All commodities (total interregional trade),,,854.91,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0144,province_trade,72,76,province,province,ALL,All commodities (total interregional trade),,,1670.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0145,province_trade,73,31,province,province,ALL,All commodities (total interregional trade),,,2350.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0146,province_trade,73,72,province,province,ALL,All commodities (total interregional trade),,,6510.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0147,province_trade,73,74,province,province,ALL,All commodities (total interregional trade),,,2180.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0148,province_trade,73,76,province,province,ALL,All commodities (total interregional trade),,,2970.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0149,province_trade,73,81,province,province,ALL,All commodities (total interregional trade),,,74.79,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0150,province_trade,73,93,province,province,ALL,All commodities (total interregional trade),,,33.77,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0151,province_trade,74,35,province,province,ALL,All commodities (total interregional trade),,,36510.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0152,province_trade,74,72,province,province,ALL,All commodities (total interregional trade),,,3800.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0153,province_trade,74,82,province,province,ALL,All commodities (total interregional trade),,,1670.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0154,province_trade,75,13,province,province,ALL,All commodities (total interregional trade),,,184.03,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0155,province_trade,75,71,province,province,ALL,All commodities (total interregional trade),,,325.8,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0156,province_trade,75,73,province,province,ALL,All commodities (total interregional trade),,,361.16,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0157,province_trade,76,63,province,province,ALL,All commodities (total interregional trade),,,162.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0158,province_trade,76,72,province,province,ALL,All commodities (total interregional trade),,,3280.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0159,province_trade,76,73,province,province,ALL,All commodities (total interregional trade),,,1700.0,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0160,province_trade,81,31,province,province,ALL,All commodities (total interregional trade),,,55.51,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0161,province_trade,81,35,province,province,ALL,All commodities (total interregional trade),,,1380.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0162,province_trade,81,92,province,province,ALL,All commodities (total interregional trade),,,54.67,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0163,province_trade,82,64,province,province,ALL,All commodities (total interregional trade),,,1450.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0164,province_trade,82,71,province,province,ALL,All commodities (total interregional trade),,,641.18,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0165,province_trade,82,74,province,province,ALL,All commodities (total interregional trade),,,792.74,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0166,province_trade,91,31,province,province,ALL,All commodities (total interregional trade),,,162.99,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0167,province_trade,91,63,province,province,ALL,All commodities (total interregional trade),,,40.5,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0168,province_trade,91,95,province,province,ALL,All commodities (total interregional trade),,,28.13,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0169,province_trade,92,35,province,province,ALL,All commodities (total interregional trade),,,493.59,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0170,province_trade,92,73,province,province,ALL,All commodities (total interregional trade),,,34.81,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0171,province_trade,92,96,province,province,ALL,All commodities (total interregional trade),,,227.56,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0172,province_trade,93,16,province,province,ALL,All commodities (total interregional trade),,,1040.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0173,province_trade,93,35,province,province,ALL,All commodities (total interregional trade),,,2980.0,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0174,province_trade,93,63,province,province,ALL,All commodities (total interregional trade),,,556.76,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0175,province_trade,93,95,province,province,ALL,All commodities (total interregional trade),,,7.2,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0176,province_trade,94,92,province,province,ALL,All commodities (total interregional trade),,,0.27,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0177,province_trade,94,93,province,province,ALL,All commodities (total interregional trade),,,0.037,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0178,province_trade,94,95,province,province,ALL,All commodities (total interregional trade),,,36.81,IDR billion,2024.0,Image/visualization (VLM transcription),High
+PV0179,province_trade,95,91,province,province,ALL,All commodities (total interregional trade),,,0.072,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0180,province_trade,95,94,province,province,ALL,All commodities (total interregional trade),,,0.0048,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0181,province_trade,96,35,province,province,ALL,All commodities (total interregional trade),,,100.17,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0182,province_trade,96,91,province,province,ALL,All commodities (total interregional trade),,,276.48,IDR billion,2024.0,Image/visualization (VLM transcription),Medium
+PV0183,province_trade,96,92,province,province,ALL,All commodities (total interregional trade),,,79.08,IDR billion,2024.0,Image/visualization (VLM transcription),High
+M0001,part_of,3175,31,kabupaten_kota,province,,,,,,,,,
+M0002,part_of,3210,32,kabupaten_kota,province,,,,,,,,,
+M0003,part_of,3212,32,kabupaten_kota,province,,,,,,,,,
+M0004,part_of,3307,33,kabupaten_kota,province,,,,,,,,,
+M0005,part_of,3309,33,kabupaten_kota,province,,,,,,,,,
+M0006,part_of,3321,33,kabupaten_kota,province,,,,,,,,,
+M0007,part_of,3323,33,kabupaten_kota,province,,,,,,,,,
+M0008,part_of,3324,33,kabupaten_kota,province,,,,,,,,,
+M0009,part_of,3329,33,kabupaten_kota,province,,,,,,,,,
+M0010,part_of,3404,34,kabupaten_kota,province,,,,,,,,,
+M0011,part_of,3508,35,kabupaten_kota,province,,,,,,,,,
+M0012,part_of,3509,35,kabupaten_kota,province,,,,,,,,,
+M0013,part_of,3510,35,kabupaten_kota,province,,,,,,,,,
+M0014,part_of,3515,35,kabupaten_kota,province,,,,,,,,,
+M0015,part_of,3517,35,kabupaten_kota,province,,,,,,,,,
+M0016,part_of,3518,35,kabupaten_kota,province,,,,,,,,,
+M0017,part_of,3522,35,kabupaten_kota,province,,,,,,,,,
+M0018,part_of,3524,35,kabupaten_kota,province,,,,,,,,,
+M0019,part_of,3525,35,kabupaten_kota,province,,,,,,,,,
+M0020,part_of,3529,35,kabupaten_kota,province,,,,,,,,,
+M0021,part_of,3578,35,kabupaten_kota,province,,,,,,,,,
+M0022,part_of,6310,63,kabupaten_kota,province,,,,,,,,,
+M0023,part_of,7103,71,kabupaten_kota,province,,,,,,,,,
+M0024,part_of,7104,71,kabupaten_kota,province,,,,,,,,,
+M0025,part_of,7109,71,kabupaten_kota,province,,,,,,,,,
+M0026,part_of,7171,71,kabupaten_kota,province,,,,,,,,,
+M0027,part_of,7371,73,kabupaten_kota,province,,,,,,,,,
