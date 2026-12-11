@@ -4,6 +4,7 @@ Codes are given as 'HS2022:<code>'.  Where the source names a generic product
 (e.g. 'Ikan', 'Minyak goreng') only the HS chapter/heading that unambiguously
 contains it is used, rather than guessing a subheading.
 """
+
 import re
 
 # canonical name, HS code, matching regex (applied to lower-cased raw name)
@@ -43,5 +44,16 @@ def normalize_commodity(raw):
 
 
 if __name__ == "__main__":
-    for t in ["Cabe Rawit", "Cabe Merah", "Telor ayam ras", "Daging Itik", "Ikan", "Bawang Merah", "Beras", "Cabai", "Kol", "Minyak goreng"]:
+    for t in [
+        "Cabe Rawit",
+        "Cabe Merah",
+        "Telor ayam ras",
+        "Daging Itik",
+        "Ikan",
+        "Bawang Merah",
+        "Beras",
+        "Cabai",
+        "Kol",
+        "Minyak goreng",
+    ]:
         print(t, "->", normalize_commodity(t))

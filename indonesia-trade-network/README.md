@@ -69,6 +69,21 @@ python -m venv .venv; .venv\Scripts\pip install -r requirements.txt
 * Of 1,389 port name-context pairs, 750 resolved with confidence (all legs consistent with officially stated distances), 402 Low, and 237 not resolved (OSM county is read from the display name when missing, accepted only inside the known province).
 * 3,524 of 4,107 candidate legs were not accepted, mostly because a port was not resolved with confidence or the leg failed the distance check. They are listed in `extraction_review.csv`, so manual port fixes can recover more edges.
 
+## Stage 3 results (dataset v1.1.0)
+
+| Layer | Nodes | Edges | Notes |
+|---|---|---|---|
+| A: kab/kota commodity trade | 27 | 57 | unchanged |
+| B: logistics (ferry, pioneer, toll sea) | 157 | 335 | was 137 / 233 in Tahap 2 |
+| C: province trade (BPS, 2024) | 38 | 183 | unchanged |
+| `part_of` hierarchy | | 175 | kab/kota to province |
+| **Unified multilayer** | **213** | **750** | 175 kab/kota + 38 provinces |
+
+* Layer B: 13 components, giant component 104 of 157 nodes (66%), Louvain modularity 0.805 (z = 12.0 against a configuration-model null). Makassar is the main hub (degree 12); removing it detaches 18 nodes from the giant component.
+* Layer C: one component, density 0.13, 67% of trade value stays within an island.
+* Toll-sea TA 2025 (KP-DJPL 702/2024) is an image-only scan and is not transcribed yet.
+* Full numbers: `final_dataset/analysis/results.json`, `docs/Laporan_Akhir_Tahap3.pdf`.
+
 ## Recommended ways to reach a defensible 200/500 network
 
 1. **Request ATTN Barang OD matrices** (Kemenhub BKT, 515 kab/kota zones, ~33 commodity groups) via PPID. This is the only known kab/kota freight OD source with national coverage, but its portal is offline.

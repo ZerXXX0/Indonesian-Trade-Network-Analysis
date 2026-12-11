@@ -6,6 +6,7 @@ Outputs (data/processed/interim/):
   perintis_legs_2023.csv     Consecutive port-call legs of every pioneer sea route
                              (SK Dirjen Hubla, Jaringan Trayek Angkutan Laut Perintis TA 2023)
 """
+
 import re
 from pathlib import Path
 
@@ -99,14 +100,25 @@ def extract_ferry():
                     continue
                 key = " - ".join(ports).lower()
                 d, cls, dpage = dist.get(key, (None, "", None))
-                rows.append({
-                    "table": table, "service": service, "row_no": int(no),
-                    "crossing_raw": re.sub(r"\s+", " ", str(lint)).strip(),
-                    "port_a_raw": ports[0], "port_b_raw": ports[1],
-                    "trips": num(vals[0]), "passengers": num(vals[1]), "vehicles": num(vals[2]),
-                    "distance_nm": d, "classification": cls, "distance_page": dpage,
-                    "source_page": pno, "year": 2023, "source_url": PDDA23_URL,
-                })
+                rows.append(
+                    {
+                        "table": table,
+                        "service": service,
+                        "row_no": int(no),
+                        "crossing_raw": re.sub(r"\s+", " ", str(lint)).strip(),
+                        "port_a_raw": ports[0],
+                        "port_b_raw": ports[1],
+                        "trips": num(vals[0]),
+                        "passengers": num(vals[1]),
+                        "vehicles": num(vals[2]),
+                        "distance_nm": d,
+                        "classification": cls,
+                        "distance_page": dpage,
+                        "source_page": pno,
+                        "year": 2023,
+                        "source_url": PDDA23_URL,
+                    }
+                )
     df = pd.DataFrame(rows).drop_duplicates(subset=["table", "row_no"])
     df.to_csv(INTERIM / "ferry_crossings_2023.csv", index=False)
     print("ferry crossings:", len(df), "| with distance:", df.distance_nm.notna().sum())
@@ -114,9 +126,18 @@ def extract_ferry():
 
 
 # ------------------------------------------------------ pioneer sea routes
-FIX = {"temate": "Ternate", "sarong": "Sorong", "sint ete": "Sintete", "dewa.kang lompo": "Dewakang Lompo",
-       "p, tello": "P. Tello", "p, laut": "P. Laut", "saganjotaweri": "Sagan/Otaweri", "pamaka": "Pomaka",
-       "teluk paptipi": "Teluk Patipi", "tapaktuan": "Tapak Tuan"}
+FIX = {
+    "temate": "Ternate",
+    "sarong": "Sorong",
+    "sint ete": "Sintete",
+    "dewa.kang lompo": "Dewakang Lompo",
+    "p, tello": "P. Tello",
+    "p, laut": "P. Laut",
+    "saganjotaweri": "Sagan/Otaweri",
+    "pamaka": "Pomaka",
+    "teluk paptipi": "Teluk Patipi",
+    "tapaktuan": "Tapak Tuan",
+}
 
 
 def norm_port(p):
@@ -174,15 +195,33 @@ def extract_perintis():
                 if not row[3]:
                     continue
                 for seq, (a, b, d) in enumerate(parse_route(row[3]), start=1):
-                    rows.append({"route_code": route_code, "province_section": prov, "home_port": base,
-                                 "target_voyages_per_year": freq, "round_voyage_days": rv_days,
-                                 "leg_seq": seq, "port_a_raw": a, "port_b_raw": b, "distance_nm": d,
-                                 "source_page": pno, "year": 2023, "source_url": PERINTIS23_URL,
-                                 "route_text": re.sub(r"\s+", " ", row[3])[:600]})
+                    rows.append(
+                        {
+                            "route_code": route_code,
+                            "province_section": prov,
+                            "home_port": base,
+                            "target_voyages_per_year": freq,
+                            "round_voyage_days": rv_days,
+                            "leg_seq": seq,
+                            "port_a_raw": a,
+                            "port_b_raw": b,
+                            "distance_nm": d,
+                            "source_page": pno,
+                            "year": 2023,
+                            "source_url": PERINTIS23_URL,
+                            "route_text": re.sub(r"\s+", " ", row[3])[:600],
+                        }
+                    )
     df = pd.DataFrame(rows)
     df.to_csv(INTERIM / "perintis_legs_2023.csv", index=False)
-    print("perintis legs:", len(df), "| routes:", df.route_code.nunique(),
-          "| unique ports:", pd.unique(df[["port_a_raw", "port_b_raw"]].values.ravel()).size)
+    print(
+        "perintis legs:",
+        len(df),
+        "| routes:",
+        df.route_code.nunique(),
+        "| unique ports:",
+        pd.unique(df[["port_a_raw", "port_b_raw"]].values.ravel()).size,
+    )
     return df
 
 

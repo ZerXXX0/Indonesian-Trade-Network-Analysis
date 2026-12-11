@@ -4,6 +4,7 @@ Outputs: final_dataset/datasheet.pdf and reports/datasheet.pdf. Numbers come fro
 final_dataset/analysis/results.json and the data files.
 Run: python scripts/build_datasheet.py
 """
+
 import html
 import json
 import shutil
@@ -27,7 +28,10 @@ def main():
     prev = pd.read_csv(FINAL / "layers" / "C_province_trade" / "province_review.csv", dtype=str)
     conf = ed[ed.layer == "trade_province"].confidence.value_counts().to_dict()
     confA = ed[ed.layer == "trade_kabkota"].confidence.value_counts().to_dict()
-    src_rows = "".join(f"<tr><td>{E(s['id'])}</td><td>{E(s['name'])}</td><td>{E(s['publisher'])}</td></tr>" for s in meta["sources"])
+    src_rows = "".join(
+        f"<tr><td>{E(s['id'])}</td><td>{E(s['name'])}</td><td>{E(s['publisher'])}</td></tr>"
+        for s in meta["sources"]
+    )
     isl = nd[nd.level == "kabupaten_kota"].island_group.value_counts().to_dict()
     L = c["edges_by_layer"]
     legs_scr = pd.read_csv(ROOT / "data" / "processed" / "interim" / "logistics_legs_screened.csv")
@@ -35,8 +39,8 @@ def main():
     gz = pd.read_csv(ROOT / "data" / "processed" / "interim" / "port_gazetteer.csv")
     ports_n, ports_ok = len(gz), int((gz.port_confidence == "Medium").sum())
     body = f"""
-<h1>Datasheet: {E(meta['name'])}</h1>
-<p>Version {E(meta['version'])} &middot; {E(meta['date_published'])} &middot; Course: {E(meta['course'])}<br/>
+<h1>Datasheet: {E(meta["name"])}</h1>
+<p>Version {E(meta["version"])} &middot; {E(meta["date_published"])} &middot; Course: {E(meta["course"])}<br/>
 Format follows Gebru et al. (2021), <i>Datasheets for datasets</i>, Communications of the ACM 64(12). Files are described in <i>metadata.json</i> and <i>README.md</i>.</p>
 
 <h2>1. Motivation</h2>
@@ -48,22 +52,22 @@ Ministry of Transport PDF tables, and government news items. The only national k
 Nothing was downloaded as a ready-made network. The dataset was compiled by the course group, [Nama 1], [Nama 2], [Nama 3], for the course project; no external funder.</p>
 
 <h2>2. Composition</h2>
-<p><b>Nodes.</b> {c['nodes']} administrative regions: {c['nodes_kabupaten_kota']} kabupaten/kota ({', '.join(f'{k} {v}' for k, v in isl.items())}) and {c['nodes_province']} provinces,
+<p><b>Nodes.</b> {c["nodes"]} administrative regions: {c["nodes_kabupaten_kota"]} kabupaten/kota ({", ".join(f"{k} {v}" for k, v in isl.items())}) and {c["nodes_province"]} provinces,
 identified by Kemendagri codes. Attributes: label, level, region type, region code, island group, parent province, longitude, latitude, coordinate source and layer membership flags.</p>
-<p><b>Edges.</b> {c['edges_total']} rows in <i>edges.csv</i>, in six layers identified by the column <i>layer</i>:</p>
+<p><b>Edges.</b> {c["edges_total"]} rows in <i>edges.csv</i>, in six layers identified by the column <i>layer</i>:</p>
 <table><tr><th>Layer</th><th>Edges</th><th>Nodes</th><th>Meaning, direction, weight</th><th>Year</th></tr>
-<tr><td>trade_kabkota (A)</td><td>{L['trade_kabkota']}</td><td>{c['nodes_by_layer']['trade_kabkota']}</td><td>origin&rarr;destination, one commodity (HS 2022), one year; {c['distinct_directed_pairs_trade_kabkota']} distinct pairs; weight = 1 record; volume (tonnes) on 7 rows</td><td>2016-2026, mixed</td></tr>
-<tr><td>logistics_ferry (B)</td><td>{L['logistics_ferry']}</td><td rowspan="3">{c['nodes_by_layer']['logistics']}</td><td>undirected crossing; weight = trips/year; passengers, vehicles, distance as attributes</td><td>2023</td></tr>
-<tr><td>logistics_pioneer (B)</td><td>{L['logistics_pioneer']}</td><td>directed shipping leg (pioneer routes); weight = scheduled voyages/year (maximum over the decree years, never summed across years)</td><td>2023, 2025</td></tr>
-<tr><td>logistics_tollsea (B)</td><td>{L['logistics_tollsea']}</td><td>directed shipping leg (toll-sea public-service cargo routes); the decree gives no frequency, so weight = number of decreed routes using the leg</td><td>2024</td></tr>
-<tr><td>trade_province (C)</td><td>{L['trade_province']}</td><td>{c['nodes_by_layer']['trade_province']}</td><td>seller&rarr;buyer; weight = value in IDR billion (each province's top-3 partners only)</td><td>2024</td></tr>
-<tr><td>part_of</td><td>{L['part_of']}</td><td>&ndash;</td><td>kab/kota&rarr;province membership, derived from the code prefix; weight 1</td><td>&ndash;</td></tr></table>
-<p><b>Size versus the course minimum (200 nodes, 500 edges).</b> Together the layers hold {c['nodes']} nodes and {c['edges_total']} edges
-({c['edges_observed_relations']} observed relations plus {L['part_of']} derived hierarchy edges). The combined multilayer graph therefore meets the minimum, but no single observed layer does
-(A: 27 nodes/57 edges; B: {c['nodes_by_layer']['logistics']}/{L['logistics_ferry'] + L['logistics_pioneer'] + L['logistics_tollsea']}; C: 38/183), and weights are not comparable across layers, so the total must not be read as one homogeneous network.
+<tr><td>trade_kabkota (A)</td><td>{L["trade_kabkota"]}</td><td>{c["nodes_by_layer"]["trade_kabkota"]}</td><td>origin&rarr;destination, one commodity (HS 2022), one year; {c["distinct_directed_pairs_trade_kabkota"]} distinct pairs; weight = 1 record; volume (tonnes) on 7 rows</td><td>2016-2026, mixed</td></tr>
+<tr><td>logistics_ferry (B)</td><td>{L["logistics_ferry"]}</td><td rowspan="3">{c["nodes_by_layer"]["logistics"]}</td><td>undirected crossing; weight = trips/year; passengers, vehicles, distance as attributes</td><td>2023</td></tr>
+<tr><td>logistics_pioneer (B)</td><td>{L["logistics_pioneer"]}</td><td>directed shipping leg (pioneer routes); weight = scheduled voyages/year (maximum over the decree years, never summed across years)</td><td>2023, 2025</td></tr>
+<tr><td>logistics_tollsea (B)</td><td>{L["logistics_tollsea"]}</td><td>directed shipping leg (toll-sea public-service cargo routes); the decree gives no frequency, so weight = number of decreed routes using the leg</td><td>2024</td></tr>
+<tr><td>trade_province (C)</td><td>{L["trade_province"]}</td><td>{c["nodes_by_layer"]["trade_province"]}</td><td>seller&rarr;buyer; weight = value in IDR billion (each province's top-3 partners only)</td><td>2024</td></tr>
+<tr><td>part_of</td><td>{L["part_of"]}</td><td>&ndash;</td><td>kab/kota&rarr;province membership, derived from the code prefix; weight 1</td><td>&ndash;</td></tr></table>
+<p><b>Size versus the course minimum (200 nodes, 500 edges).</b> Together the layers hold {c["nodes"]} nodes and {c["edges_total"]} edges
+({c["edges_observed_relations"]} observed relations plus {L["part_of"]} derived hierarchy edges). The combined multilayer graph therefore meets the minimum, but no single observed layer does
+(A: 27 nodes/57 edges; B: {c["nodes_by_layer"]["logistics"]}/{L["logistics_ferry"] + L["logistics_pioneer"] + L["logistics_tollsea"]}; C: 38/183), and weights are not comparable across layers, so the total must not be read as one homogeneous network.
 Layer B was enlarged in December 2026 with two further Ministry of Transport decrees (pioneer routes TA 2025, toll-sea routes TA 2024); no node was added without a documented source. The size is declared for lecturer confirmation.</p>
 <p><b>Missing data.</b> Volume exists on 7 of 57 layer-A edges (other sources give volumes aggregated over origins, kept in <i>edges_supplementary.csv</i> and never split); layer A has no
-monetary value; layer C holds only the three largest partners per province in each direction, so it is not a complete matrix; {int((pd.to_numeric(ed.weight)==0).sum())} ferry
+monetary value; layer C holds only the three largest partners per province in each direction, so it is not a complete matrix; {int((pd.to_numeric(ed.weight) == 0).sum())} ferry
 crossings have 0 trips in 2023. {len(rev)} candidate records were excluded and are listed with reasons in <i>review/extraction_review.csv</i> ({len(prev)} more in <i>province_review.csv</i>).
 Confidence labels: layer A {E(str(confA))}; layer C {E(str(conf))} (High = the same value is printed by both provinces).</p>
 <p><b>Sensitive data.</b> None. Nodes are administrative regions; no person is represented.</p>
@@ -95,18 +99,18 @@ Weights keep their source units and are <b>not comparable across layers</b>.</li
 <p><b>Known biases and limitations.</b></p>
 <ul>
 <li>Coverage bias: layer A concentrates on the Jakarta and Surabaya supply sheds and North Sulawesi islands; no layer-A node in Sumatra, Bali-Nusa Tenggara, Maluku or Papua. Regions with open-data portals and active press offices appear more often.</li>
-<li>Degree and density of layer C are partly created by the top-3 rule. Community structure is weak and algorithm-dependent (Louvain Q {R['C']['communities']['algos']['Louvain']['modularity']:.3f}, Girvan-Newman Q {R['C']['communities']['algos']['Girvan-Newman']['modularity']:.3f}).</li>
+<li>Degree and density of layer C are partly created by the top-3 rule. Community structure is weak and algorithm-dependent (Louvain Q {R["C"]["communities"]["algos"]["Louvain"]["modularity"]:.3f}, Girvan-Newman Q {R["C"]["communities"]["algos"]["Girvan-Newman"]["modularity"]:.3f}).</li>
 <li>Layer B includes only legs whose ports were resolved: {legs_ex} of {legs_n} candidate legs were excluded (unresolved or inconsistent ports, intra-region legs), so isolated pieces may be artefacts of missing ports; ferry data cover 2023 only; the toll-sea TA 2025 decree is an image-only scan that was not transcribed.</li>
-<li>VLM transcription can err: {conf.get('High', '?')} province edges are confirmed by both parties, {conf.get('Medium', '?')} by one.</li>
+<li>VLM transcription can err: {conf.get("High", "?")} province edges are confirmed by both parties, {conf.get("Medium", "?")} by one.</li>
 <li>Years differ across layers; Kemendagri rather than BPS codes are used.</li></ul>
 
 <h2>6. Distribution</h2>
-<p>Files: <i>nodes.csv, edges.csv, metadata.json, datasheet.pdf, notebook.ipynb, README.md</i> plus <i>layers/, graphs/, analysis/, code/</i>. Format: UTF-8 CSV, JSON, GEXF/GraphML. License: {E(meta['license']['dataset'])}; source documents are public official documents; coordinates &copy; OpenStreetMap contributors (ODbL);
+<p>Files: <i>nodes.csv, edges.csv, metadata.json, datasheet.pdf, notebook.ipynb, README.md</i> plus <i>layers/, graphs/, analysis/, code/</i>. Format: UTF-8 CSV, JSON, GEXF/GraphML. License: {E(meta["license"]["dataset"])}; source documents are public official documents; coordinates &copy; OpenStreetMap contributors (ODbL);
 code MIT. No export controls or personal data. Deposit to Zenodo or Mendeley Data (DOI) is planned if the dataset is selected by the lecturer; until then the repository copy is the reference. Citation: see <i>metadata.json</i> (cite_as).</p>
 
 <h2>7. Maintenance</h2>
 <p>Maintainers: the project group (contact via the course). Errata and additional records are welcome as issues or via <i>review/extraction_review.csv</i>, which lists exactly which excluded records need manual verification. Planned updates: transcribe the toll-sea TA 2025 decree, recover logistics legs by manual port fixes,
-add kab/kota flows if ATTN Barang or quarantine data are obtained, and add later BPS editions as new <i>timestamp</i> values. Versions follow semantic numbering (current {E(meta['version'])}); a changelog will be kept in README. The pipeline and logs let others reproduce or extend every table.</p>
+add kab/kota flows if ATTN Barang or quarantine data are obtained, and add later BPS editions as new <i>timestamp</i> values. Versions follow semantic numbering (current {E(meta["version"])}); a changelog will be kept in README. The pipeline and logs let others reproduce or extend every table.</p>
 """
     css = """body{font-family:sans-serif;font-size:9pt} h1{font-size:15pt} h2{font-size:12pt;margin-top:10pt;color:#13233A}
     table{border-collapse:collapse;width:100%} td,th{border:1px solid #999;padding:2px;font-size:7.5pt;text-align:left} li{margin-bottom:2pt}"""

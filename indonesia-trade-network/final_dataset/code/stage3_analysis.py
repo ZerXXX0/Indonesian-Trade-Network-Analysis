@@ -14,14 +14,16 @@ Builds on scripts/stage2_analysis.py (same graph construction, same weights, sam
 Outputs: reports/stage3/*.png|csv|json and final_dataset/analysis/*
 Run: python scripts/stage3_analysis.py
 """
+
 import json
 import math
 import random
 import sys
-from collections import Counter, defaultdict
+from collections import Counter
 from pathlib import Path
 
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import networkx as nx
@@ -46,18 +48,39 @@ FINAL = ROOT / "final_dataset"
 (FINAL / "graphs").mkdir(parents=True, exist_ok=True)
 
 # Okabe-Ito based categorical palette (colour-blind safe) + neutral for "other"
-CAT = ["#0072B2", "#D55E00", "#009E73", "#CC79A7", "#E69F00", "#56B4E9", "#7A5C8E", "#8C564B", "#17BECF", "#BCBD22"]
+CAT = [
+    "#0072B2",
+    "#D55E00",
+    "#009E73",
+    "#CC79A7",
+    "#E69F00",
+    "#56B4E9",
+    "#7A5C8E",
+    "#8C564B",
+    "#17BECF",
+    "#BCBD22",
+]
 OTHER = "#C9CED6"
 INK, MUTED, EDGE = "#13233A", "#6B7280", "#9AA3AF"
-plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.spines.top": False,
-                     "axes.spines.right": False, "axes.edgecolor": "#888", "axes.titleweight": "bold"})
+plt.rcParams.update(
+    {
+        "font.family": "DejaVu Sans",
+        "font.size": 9,
+        "axes.spines.top": False,
+        "axes.spines.right": False,
+        "axes.edgecolor": "#888",
+        "axes.titleweight": "bold",
+    }
+)
 
 
 # ------------------------------------------------------------------ loading
 def load_layers():
     L = {}
     # ---- A
-    nA = pd.read_csv(PROC / "nodes.csv", dtype=str).sort_values("id").reset_index(drop=True)  # canonical order (reproducible Louvain)
+    nA = (
+        pd.read_csv(PROC / "nodes.csv", dtype=str).sort_values("id").reset_index(drop=True)
+    )  # canonical order (reproducible Louvain)
     eA = pd.read_csv(PROC / "edges.csv", dtype=str)
     pair = eA.groupby(["source", "target"]).agg(n_comm=("commodity_code", "nunique")).reset_index()
     GA = nx.DiGraph()
@@ -66,41 +89,97 @@ def load_layers():
         GA.add_edge(r.source, r.target, weight=float(r.n_comm))
     GAu = GA.to_undirected()
     for u, v in GAu.edges():
-        GAu[u][v]["weight"] = (GA[u][v]["weight"] if GA.has_edge(u, v) else 0) + (GA[v][u]["weight"] if GA.has_edge(v, u) else 0)
-    L["A"] = dict(D=GA, U=GAu, lab={r.id: short(r.region_name) for r in nA.itertuples()}, isl=dict(zip(nA.id, nA.island_group)),
-                  prov={i: i[:2] for i in nA.id}, weight="weight", edges=eA, nodes=nA)
+        GAu[u][v]["weight"] = (GA[u][v]["weight"] if GA.has_edge(u, v) else 0) + (
+            GA[v][u]["weight"] if GA.has_edge(v, u) else 0
+        )
+    L["A"] = dict(
+        D=GA,
+        U=GAu,
+        lab={r.id: short(r.region_name) for r in nA.itertuples()},
+        isl=dict(zip(nA.id, nA.island_group)),
+        prov={i: i[:2] for i in nA.id},
+        weight="weight",
+        edges=eA,
+        nodes=nA,
+    )
     # ---- B
-    nB = pd.read_csv(PROC / "logistics_nodes.csv", dtype=str).sort_values("id").reset_index(drop=True)
-    eB = pd.read_csv(PROC / "logistics_edges.csv", dtype=str).sort_values(["source", "target", "edge_id"]).reset_index(drop=True)
-    eB["w"] = pd.to_numeric(eB.trips_per_year, errors="coerce").fillna(pd.to_numeric(eB.scheduled_voyages_per_year, errors="coerce")).fillna(1.0)
+    nB = (
+        pd.read_csv(PROC / "logistics_nodes.csv", dtype=str)
+        .sort_values("id")
+        .reset_index(drop=True)
+    )
+    eB = (
+        pd.read_csv(PROC / "logistics_edges.csv", dtype=str)
+        .sort_values(["source", "target", "edge_id"])
+        .reset_index(drop=True)
+    )
+    eB["w"] = (
+        pd.to_numeric(eB.trips_per_year, errors="coerce")
+        .fillna(pd.to_numeric(eB.scheduled_voyages_per_year, errors="coerce"))
+        .fillna(1.0)
+    )
     GB = nx.DiGraph()
     GB.add_nodes_from(nB.id)
     for r in eB.itertuples():
         w = float(r.w)
         if r.directed == "True":
-            GB.add_edge(r.source, r.target, weight=w + (GB[r.source][r.target]["weight"] if GB.has_edge(r.source, r.target) else 0))
+            GB.add_edge(
+                r.source,
+                r.target,
+                weight=w
+                + (GB[r.source][r.target]["weight"] if GB.has_edge(r.source, r.target) else 0),
+            )
         else:
             for a, b in ((r.source, r.target), (r.target, r.source)):
                 GB.add_edge(a, b, weight=w + (GB[a][b]["weight"] if GB.has_edge(a, b) else 0))
     GBu = GB.to_undirected()
     for u, v in GBu.edges():
         GBu[u][v]["weight"] = 1.0
-    L["B"] = dict(D=GB, U=GBu, lab={r.id: short(r.region_name) for r in nB.itertuples()}, isl=dict(zip(nB.id, nB.island_group)),
-                  prov={i: i[:2] for i in nB.id}, weight=None, edges=eB, nodes=nB)
+    L["B"] = dict(
+        D=GB,
+        U=GBu,
+        lab={r.id: short(r.region_name) for r in nB.itertuples()},
+        isl=dict(zip(nB.id, nB.island_group)),
+        prov={i: i[:2] for i in nB.id},
+        weight=None,
+        edges=eB,
+        nodes=nB,
+    )
     # ---- C
-    nC = pd.read_csv(PROC / "province_nodes.csv", dtype=str).sort_values("id").reset_index(drop=True)
-    eC = pd.read_csv(PROC / "province_edges.csv", dtype=str).sort_values(["source", "target", "edge_id"]).reset_index(drop=True)
+    nC = (
+        pd.read_csv(PROC / "province_nodes.csv", dtype=str).sort_values("id").reset_index(drop=True)
+    )
+    eC = (
+        pd.read_csv(PROC / "province_edges.csv", dtype=str)
+        .sort_values(["source", "target", "edge_id"])
+        .reset_index(drop=True)
+    )
     eC["v"] = pd.to_numeric(eC.trade_value)
-    labC = {k: v.replace("Daerah Khusus Ibukota Jakarta", "DKI Jakarta").replace("Daerah Istimewa Yogyakarta", "DI Yogyakarta")
-            for k, v in zip(nC.id, nC.region_name)}
+    labC = {
+        k: v.replace("Daerah Khusus Ibukota Jakarta", "DKI Jakarta").replace(
+            "Daerah Istimewa Yogyakarta", "DI Yogyakarta"
+        )
+        for k, v in zip(nC.id, nC.region_name)
+    }
     GC = nx.DiGraph()
     GC.add_nodes_from(nC.id)
     for r in eC.itertuples():
         GC.add_edge(r.source, r.target, weight=float(r.v))
     GCu = GC.to_undirected()
     for u, v in GCu.edges():
-        GCu[u][v]["weight"] = (GC[u][v]["weight"] if GC.has_edge(u, v) else 0) + (GC[v][u]["weight"] if GC.has_edge(v, u) else 0)
-    L["C"] = dict(D=GC, U=GCu, lab=labC, isl=dict(zip(nC.id, nC.island_group)), prov=None, weight="weight", edges=eC, nodes=nC)
+        GCu[u][v]["weight"] = (GC[u][v]["weight"] if GC.has_edge(u, v) else 0) + (
+            GC[v][u]["weight"] if GC.has_edge(v, u) else 0
+        )
+    L["C"] = dict(
+        D=GC,
+        U=GCu,
+        lab=labC,
+        isl=dict(zip(nC.id, nC.island_group)),
+        prov=None,
+        weight="weight",
+        edges=eC,
+        nodes=nC,
+    )
 
     # ---- coordinates (lon, lat)
     ml = pd.read_csv(PROC / "multilevel_nodes.csv", dtype=str)
@@ -189,14 +268,20 @@ def community_suite(L, key):
     gn_best, gn_q, gn_curve = girvan_newman_full(G, w)
     algos["Girvan-Newman"] = gn_best
     algos["Greedy modularity"] = nx.community.greedy_modularity_communities(G, weight=w)
-    algos["Label propagation"] = [set(c) for c in nx.community.asyn_lpa_communities(G, weight=w, seed=SEED)]
+    algos["Label propagation"] = [
+        set(c) for c in nx.community.asyn_lpa_communities(G, weight=w, seed=SEED)
+    ]
     ld = leiden(G, w)
     if ld is not None:
         algos["Leiden"] = ld
     table = {}
     for name, sets in algos.items():
-        table[name] = {"communities": len(sets), "modularity": Q(G, sets, w), "sizes": sorted([len(c) for c in sets], reverse=True)[:12],
-                       "singletons": int(sum(1 for c in sets if len(c) == 1))}
+        table[name] = {
+            "communities": len(sets),
+            "modularity": Q(G, sets, w),
+            "sizes": sorted([len(c) for c in sets], reverse=True)[:12],
+            "singletons": int(sum(1 for c in sets if len(c) == 1)),
+        }
     # baselines from geography
     base = {}
     isl_sets = [{n for n in G if isl[n] == g} for g in sorted(set(isl.values()))]
@@ -222,9 +307,15 @@ def community_suite(L, key):
     qs = [Q(G, r, w) for r in runs]
     ref = to_labels(runs[0])
     nm = [nmi(ref, to_labels(r)) for r in runs[1:]]
-    stab = {"Q_mean": float(np.mean(qs)), "Q_sd": float(np.std(qs)), "Q_max": float(max(qs)), "Q_min": float(min(qs)),
-            "NMI_vs_seed0_mean": float(np.mean(nm)), "NMI_vs_seed0_min": float(np.min(nm)),
-            "communities_range": [min(len(r) for r in runs), max(len(r) for r in runs)]}
+    stab = {
+        "Q_mean": float(np.mean(qs)),
+        "Q_sd": float(np.std(qs)),
+        "Q_max": float(max(qs)),
+        "Q_min": float(min(qs)),
+        "NMI_vs_seed0_mean": float(np.mean(nm)),
+        "NMI_vs_seed0_min": float(np.min(nm)),
+        "communities_range": [min(len(r) for r in runs), max(len(r) for r in runs)],
+    }
     # configuration-model null (topology only, double edge swap)
     Gp = nx.Graph(G.edges())
     Gp.add_nodes_from(G.nodes())
@@ -234,16 +325,35 @@ def community_suite(L, key):
     for i in range(100):
         H = Gp.copy()
         try:
-            nx.double_edge_swap(H, nswap=max(10, 5 * H.number_of_edges()), max_tries=50000, seed=rng.randint(0, 10**6))
+            nx.double_edge_swap(
+                H,
+                nswap=max(10, 5 * H.number_of_edges()),
+                max_tries=50000,
+                seed=rng.randint(0, 10**6),
+            )
         except nx.NetworkXError:
             pass
         null.append(Q(H, nx.community.louvain_communities(H, seed=SEED), None))
     null = np.array(null)
-    nulld = {"Q_observed_unweighted": obs, "null_mean": float(null.mean()), "null_sd": float(null.std()),
-             "z": float((obs - null.mean()) / null.std()) if null.std() > 0 else None,
-             "p_empirical": float((1 + (null >= obs).sum()) / (1 + len(null))), "null_samples": null.tolist()}
-    return {"algos": table, "baselines": base, "agreement_NMI": agree, "geography": geo, "sweep": sweep, "stability": stab,
-            "null": nulld, "gn_curve": gn_curve, "sets": algos}
+    nulld = {
+        "Q_observed_unweighted": obs,
+        "null_mean": float(null.mean()),
+        "null_sd": float(null.std()),
+        "z": float((obs - null.mean()) / null.std()) if null.std() > 0 else None,
+        "p_empirical": float((1 + (null >= obs).sum()) / (1 + len(null))),
+        "null_samples": null.tolist(),
+    }
+    return {
+        "algos": table,
+        "baselines": base,
+        "agreement_NMI": agree,
+        "geography": geo,
+        "sweep": sweep,
+        "stability": stab,
+        "null": nulld,
+        "gn_curve": gn_curve,
+        "sets": algos,
+    }
 
 
 # ------------------------------------------------------------------ heavy tail comparison
@@ -251,7 +361,7 @@ def heavy_tail(degs, xmin_candidates=None, xmax=2000):
     d = np.array([x for x in degs if x >= 1])
     xs_all = np.arange(1, xmax + 1, dtype=float)
     best = None
-    for xmin in (xmin_candidates or sorted(set(d.astype(int)))[:-2]):
+    for xmin in xmin_candidates or sorted(set(d.astype(int)))[:-2]:
         tail = d[d >= xmin]
         if len(tail) < 8:
             continue
@@ -294,10 +404,10 @@ def heavy_tail(degs, xmin_candidates=None, xmax=2000):
     bl2, bp = -1e18, None
     for mu in np.arange(-8, 4.01, 0.1):
         for sg in np.arange(0.2, 4.01, 0.1):
-            ll = ll_pointwise(lambda L, mu=mu, sg=sg: -L - (L - mu) ** 2 / (2 * sg ** 2)).sum()
+            ll = ll_pointwise(lambda L, mu=mu, sg=sg: -L - (L - mu) ** 2 / (2 * sg**2)).sum()
             if ll > bl2:
                 bl2, bp = ll, (mu, sg)
-    ll_ln_pt = ll_pointwise(lambda L, mu=bp[0], sg=bp[1]: -L - (L - mu) ** 2 / (2 * sg ** 2))
+    ll_ln_pt = ll_pointwise(lambda L, mu=bp[0], sg=bp[1]: -L - (L - mu) ** 2 / (2 * sg**2))
     ll_pl_pt = ll_pointwise(lambda L, a=a: -a * L)
 
     def vuong(p1, p2):
@@ -307,11 +417,20 @@ def heavy_tail(degs, xmin_candidates=None, xmax=2000):
         z = llr / (sd * math.sqrt(len(diff))) if sd > 0 else 0.0
         return float(llr), float(z), float(math.erfc(abs(z) / math.sqrt(2)))
 
-    return {"n_tail": int(n), "xmin": xmin, "alpha": float(a), "KS": float(ks), "exp_lambda": float(be), "lognormal_mu": float(bp[0]),
-            "lognormal_sigma": float(bp[1]), "ll_powerlaw": float(ll_pl_pt.sum()), "ll_exponential": float(ll_exp_pt.sum()),
-            "ll_lognormal": float(ll_ln_pt.sum()),
-            "PL_vs_lognormal": dict(zip(("LLR", "z", "p"), vuong(ll_pl_pt, ll_ln_pt))),
-            "PL_vs_exponential": dict(zip(("LLR", "z", "p"), vuong(ll_pl_pt, ll_exp_pt)))}
+    return {
+        "n_tail": int(n),
+        "xmin": xmin,
+        "alpha": float(a),
+        "KS": float(ks),
+        "exp_lambda": float(be),
+        "lognormal_mu": float(bp[0]),
+        "lognormal_sigma": float(bp[1]),
+        "ll_powerlaw": float(ll_pl_pt.sum()),
+        "ll_exponential": float(ll_exp_pt.sum()),
+        "ll_lognormal": float(ll_ln_pt.sum()),
+        "PL_vs_lognormal": dict(zip(("LLR", "z", "p"), vuong(ll_pl_pt, ll_ln_pt))),
+        "PL_vs_exponential": dict(zip(("LLR", "z", "p"), vuong(ll_pl_pt, ll_exp_pt))),
+    }
 
 
 # ------------------------------------------------------------------ robustness
@@ -345,17 +464,24 @@ def robustness(G, runs=50):
     rng = random.Random(SEED)
     rnd = np.mean([removal_curve(G, rng.sample(nodes, len(nodes))) for _ in range(runs)], axis=0)
     bet = nx.betweenness_centrality(G)
-    curves = {"random": rnd,
-              "degree (adaptive)": removal_curve(G, adaptive_degree_order(G)),
-              "betweenness (static)": removal_curve(G, sorted(nodes, key=lambda n: (-bet[n], n)))}
+    curves = {
+        "random": rnd,
+        "degree (adaptive)": removal_curve(G, adaptive_degree_order(G)),
+        "betweenness (static)": removal_curve(G, sorted(nodes, key=lambda n: (-bet[n], n))),
+    }
     out = {}
     for k, y in curves.items():
         N = len(y) - 1
         x = np.arange(N + 1) / N
         half = y[0] / 2
         f50 = next((float(x[i]) for i in range(len(y)) if y[i] <= half), 1.0)
-        out[k] = {"R": float(y.mean()), "f_half_of_initial_LCC": f50, "LCC_initial": float(y[0]),
-                  "LCC_at_5pct": float(y[max(1, round(0.05 * N))]), "LCC_at_10pct": float(y[max(1, round(0.10 * N))])}
+        out[k] = {
+            "R": float(y.mean()),
+            "f_half_of_initial_LCC": f50,
+            "LCC_initial": float(y[0]),
+            "LCC_at_5pct": float(y[max(1, round(0.05 * N))]),
+            "LCC_at_10pct": float(y[max(1, round(0.10 * N))]),
+        }
     return out, curves
 
 
@@ -369,8 +495,16 @@ def single_node_criticality(G, lab, top=10):
         H.remove_node(n)
         cc = list(nx.connected_components(H))
         lcc = max((len(c) for c in cc), default=0)
-        rows.append({"node": lab[n], "deg": G.degree(n), "LCC_after": lcc, "LCC_drop": base - lcc, "components_after": len(cc),
-                     "delta_components": len(cc) - base_cc})
+        rows.append(
+            {
+                "node": lab[n],
+                "deg": G.degree(n),
+                "LCC_after": lcc,
+                "LCC_drop": base - lcc,
+                "components_after": len(cc),
+                "delta_components": len(cc) - base_cc,
+            }
+        )
     df = pd.DataFrame(rows).sort_values(["LCC_drop", "delta_components", "deg"], ascending=False)
     return df.head(top).to_dict("records"), df
 
@@ -414,15 +548,20 @@ def diffusion_C(L, runs=400):
     # direction: supplier -> buyer (the edge direction source -> target is seller -> buyer)
     for beta in (0.1, 0.2):
         variants[f"uniform p={beta}"] = {u: [(v, beta) for v in GC.successors(u)] for u in nodes}
-    variants["dependency share p=w/in-strength"] = {u: [(v, min(1.0, GC[u][v]["weight"] / inS[v])) for v in GC.successors(u)] for u in nodes}
+    variants["dependency share p=w/in-strength"] = {
+        u: [(v, min(1.0, GC[u][v]["weight"] / inS[v])) for v in GC.successors(u)] for u in nodes
+    }
     for name, adj in variants.items():
         sp = ic_spread(adj, nodes, runs, rng)
         top = sorted(sp.items(), key=lambda kv: -kv[1])[:10]
-        out[name] = {"top10": [(lab[k], float(v)) for k, v in top], "mean_spread": float(np.mean(list(sp.values()))),
-                     "spearman_degree": spearman([sp[n] for n in nodes], [deg[n] for n in nodes]),
-                     "spearman_pagerank": spearman([sp[n] for n in nodes], [pr[n] for n in nodes]),
-                     "spearman_betweenness": spearman([sp[n] for n in nodes], [bet[n] for n in nodes]),
-                     "all": {lab[k]: float(v) for k, v in sp.items()}}
+        out[name] = {
+            "top10": [(lab[k], float(v)) for k, v in top],
+            "mean_spread": float(np.mean(list(sp.values()))),
+            "spearman_degree": spearman([sp[n] for n in nodes], [deg[n] for n in nodes]),
+            "spearman_pagerank": spearman([sp[n] for n in nodes], [pr[n] for n in nodes]),
+            "spearman_betweenness": spearman([sp[n] for n in nodes], [bet[n] for n in nodes]),
+            "all": {lab[k]: float(v) for k, v in sp.items()},
+        }
     return out
 
 
@@ -437,10 +576,13 @@ def diffusion_B(L, runs=300):
         adj = {u: [(v, beta) for v in GBu.neighbors(u)] for u in nodes}
         sp = ic_spread(adj, nodes, runs, rng)
         top = sorted(sp.items(), key=lambda kv: -kv[1])[:10]
-        out[f"uniform p={beta}"] = {"top10": [(lab[k], float(v)) for k, v in top], "mean_spread": float(np.mean(list(sp.values()))),
-                                    "max_spread": float(max(sp.values())),
-                                    "spearman_degree": spearman([sp[n] for n in nodes], [deg[n] for n in nodes]),
-                                    "spearman_betweenness": spearman([sp[n] for n in nodes], [bet[n] for n in nodes])}
+        out[f"uniform p={beta}"] = {
+            "top10": [(lab[k], float(v)) for k, v in top],
+            "mean_spread": float(np.mean(list(sp.values()))),
+            "max_spread": float(max(sp.values())),
+            "spearman_degree": spearman([sp[n] for n in nodes], [deg[n] for n in nodes]),
+            "spearman_betweenness": spearman([sp[n] for n in nodes], [bet[n] for n in nodes]),
+        }
     return out
 
 
@@ -452,17 +594,31 @@ def layer_A_periods(L):
     rows = []
     for y, g in e.groupby("year"):
         dst = g.target.map(lab).value_counts()
-        rows.append({"year": int(y), "edges": int(len(g)), "pairs": int(g[["source", "target"]].drop_duplicates().shape[0]),
-                     "nodes": int(len(set(g.source) | set(g.target))), "commodities": int(g.commodity_code.nunique()),
-                     "top_destination": f"{dst.index[0]} ({dst.iloc[0]})"})
+        rows.append(
+            {
+                "year": int(y),
+                "edges": int(len(g)),
+                "pairs": int(g[["source", "target"]].drop_duplicates().shape[0]),
+                "nodes": int(len(set(g.source) | set(g.target))),
+                "commodities": int(g.commodity_code.nunique()),
+                "top_destination": f"{dst.index[0]} ({dst.iloc[0]})",
+            }
+        )
     periods = {"2021": e[e.year == 2021], "2025-2026": e[e.year.isin([2025, 2026])]}
-    pr = {k: set(map(tuple, v[["source", "target"]].drop_duplicates().to_numpy())) for k, v in periods.items()}
+    pr = {
+        k: set(map(tuple, v[["source", "target"]].drop_duplicates().to_numpy()))
+        for k, v in periods.items()
+    }
     nd = {k: set(v.source) | set(v.target) for k, v in periods.items()}
     cm = {k: set(v.commodity_code) for k, v in periods.items()}
     j = lambda a, b: len(a & b) / len(a | b) if a | b else 0.0  # noqa: E731
-    return {"by_year": rows, "jaccard_pairs_2021_vs_2025_26": j(pr["2021"], pr["2025-2026"]),
-            "jaccard_nodes": j(nd["2021"], nd["2025-2026"]), "shared_nodes": len(nd["2021"] & nd["2025-2026"]),
-            "jaccard_commodities": j(cm["2021"], cm["2025-2026"])}
+    return {
+        "by_year": rows,
+        "jaccard_pairs_2021_vs_2025_26": j(pr["2021"], pr["2025-2026"]),
+        "jaccard_nodes": j(nd["2021"], nd["2025-2026"]),
+        "shared_nodes": len(nd["2021"] & nd["2025-2026"]),
+        "jaccard_commodities": j(cm["2021"], cm["2025-2026"]),
+    }
 
 
 def layer_C_sensitivity(L, comm):
@@ -474,9 +630,18 @@ def layer_C_sensitivity(L, comm):
         comps = list(nx.connected_components(Gu))
         lc = Gu.subgraph(max(comps, key=len))
         s = nx.community.louvain_communities(Gu, weight=weight, seed=SEED)
-        return {"nodes": Gu.number_of_nodes(), "edges": Gu.number_of_edges(), "density": nx.density(Gu), "components": len(comps),
-                "lcc_share": len(lc) / Gu.number_of_nodes(), "diameter_lcc": nx.diameter(lc), "avg_path_lcc": nx.average_shortest_path_length(lc),
-                "avg_clustering": nx.average_clustering(Gu), "louvain_communities": len(s), "louvain_Q": Q(Gu, s, weight)}
+        return {
+            "nodes": Gu.number_of_nodes(),
+            "edges": Gu.number_of_edges(),
+            "density": nx.density(Gu),
+            "components": len(comps),
+            "lcc_share": len(lc) / Gu.number_of_nodes(),
+            "diameter_lcc": nx.diameter(lc),
+            "avg_path_lcc": nx.average_shortest_path_length(lc),
+            "avg_clustering": nx.average_clustering(Gu),
+            "louvain_communities": len(s),
+            "louvain_Q": Q(Gu, s, weight),
+        }
 
     res["baseline_weighted"] = summarize(GCu, "base", "weight")
     res["baseline_unweighted_louvain"] = summarize(GCu, "base", None)
@@ -488,21 +653,32 @@ def layer_C_sensitivity(L, comm):
     for k in (1, 2):
         H = GCu.copy()
         H.remove_nodes_from(ranked[:k])
-        res[f"remove_top{k}"] = {"removed": [lab[n] for n in ranked[:k]], **summarize(H, f"top{k}", "weight")}
+        res[f"remove_top{k}"] = {
+            "removed": [lab[n] for n in ranked[:k]],
+            **summarize(H, f"top{k}", "weight"),
+        }
     high = eC[eC.extraction_confidence == "High"]
     H = nx.Graph()
     for r in high.itertuples():
         H.add_edge(r.source, r.target, weight=float(r.v))
     comps = list(nx.connected_components(H))
-    res["high_confidence_only"] = {"nodes": H.number_of_nodes(), "edges": H.number_of_edges(), "components": len(comps),
-                                   "lcc": max(len(c) for c in comps)}
+    res["high_confidence_only"] = {
+        "nodes": H.number_of_nodes(),
+        "edges": H.number_of_edges(),
+        "components": len(comps),
+        "lcc": max(len(c) for c in comps),
+    }
     mutual = nx.Graph()
     for u, v in GC.edges():
         if GC.has_edge(v, u) and not mutual.has_edge(u, v):
             mutual.add_edge(u, v, weight=GC[u][v]["weight"] + GC[v][u]["weight"])
     comps = list(nx.connected_components(mutual))
-    res["reciprocal_pairs_only"] = {"nodes": mutual.number_of_nodes(), "edges": mutual.number_of_edges(), "components": len(comps),
-                                    "lcc": max(len(c) for c in comps)}
+    res["reciprocal_pairs_only"] = {
+        "nodes": mutual.number_of_nodes(),
+        "edges": mutual.number_of_edges(),
+        "components": len(comps),
+        "lcc": max(len(c) for c in comps),
+    }
     # concentration with and without Jakarta
     inS = dict(GC.in_degree(weight="weight"))
     outS = dict(GC.out_degree(weight="weight"))
@@ -539,13 +715,20 @@ def cross_layer(L):
     degC = dict(C["U"].degree())
     A_nodes, B_nodes = set(L["A"]["D"]), set(B["D"])
     sh = sorted(A_nodes & B_nodes)
-    return {"B_interprovince_pairs": inter_prov_B, "B_pairs_also_in_C": len(pairsB & pairsC), "C_pairs": len(pairsC),
-            "jaccard_B_C": len(pairsB & pairsC) / len(pairsB | pairsC),
-            "share_of_B_pairs_in_C": len(pairsB & pairsC) / inter_prov_B if inter_prov_B else None,
-            "spearman_degree_Brollup_vs_C": spearman([degB.get(p, 0) for p in provs], [degC[p] for p in provs]),
-            "B_intra_province_edges": int(sum(1 for u, v in B["U"].edges() if u[:2] == v[:2])),
-            "A_B_shared_nodes": [L["A"]["lab"][n] for n in sh], "A_B_shared_count": len(sh),
-            "union_kab_nodes": len(A_nodes | B_nodes)}
+    return {
+        "B_interprovince_pairs": inter_prov_B,
+        "B_pairs_also_in_C": len(pairsB & pairsC),
+        "C_pairs": len(pairsC),
+        "jaccard_B_C": len(pairsB & pairsC) / len(pairsB | pairsC),
+        "share_of_B_pairs_in_C": len(pairsB & pairsC) / inter_prov_B if inter_prov_B else None,
+        "spearman_degree_Brollup_vs_C": spearman(
+            [degB.get(p, 0) for p in provs], [degC[p] for p in provs]
+        ),
+        "B_intra_province_edges": int(sum(1 for u, v in B["U"].edges() if u[:2] == v[:2])),
+        "A_B_shared_nodes": [L["A"]["lab"][n] for n in sh],
+        "A_B_shared_count": len(sh),
+        "union_kab_nodes": len(A_nodes | B_nodes),
+    }
 
 
 # ------------------------------------------------------------------ figures
@@ -560,8 +743,28 @@ def top_comm_colors(sets, k=len(CAT)):
 
 def legend_for(sets, ax, loc, k=6, labfn=None, title=None):
     sets = sorted(sets, key=len, reverse=True)[:k]
-    h = [Line2D([0], [0], marker="o", ls="", color=CAT[i], markersize=7, label=(labfn(c) if labfn else f"K{i + 1} ({len(c)})")) for i, c in enumerate(sets)]
-    leg = ax.legend(handles=h, loc=loc, fontsize=7, frameon=True, framealpha=0.9, title=title, title_fontsize=7.5, borderpad=0.5)
+    h = [
+        Line2D(
+            [0],
+            [0],
+            marker="o",
+            ls="",
+            color=CAT[i],
+            markersize=7,
+            label=(labfn(c) if labfn else f"K{i + 1} ({len(c)})"),
+        )
+        for i, c in enumerate(sets)
+    ]
+    leg = ax.legend(
+        handles=h,
+        loc=loc,
+        fontsize=7,
+        frameon=True,
+        framealpha=0.9,
+        title=title,
+        title_fontsize=7.5,
+        borderpad=0.5,
+    )
     leg.get_frame().set_edgecolor("#DDD")
 
 
@@ -589,20 +792,66 @@ def fig_C(L, comm, cen, path):
         lw = 0.3 + 3.2 * (math.log10(w + 1) / math.log10(wts.max() + 1)) ** 1.6
         same = col[u] == col[v]
         (x1, y1), (x2, y2) = pos[u], pos[v]
-        ax.annotate("", xy=(x2, y2), xytext=(x1, y1), arrowprops=dict(arrowstyle="-", lw=lw, color=col[u] if same else EDGE,
-                    alpha=0.55 if same else 0.28, connectionstyle="arc3,rad=0.12", shrinkA=0, shrinkB=0), zorder=1)
+        ax.annotate(
+            "",
+            xy=(x2, y2),
+            xytext=(x1, y1),
+            arrowprops=dict(
+                arrowstyle="-",
+                lw=lw,
+                color=col[u] if same else EDGE,
+                alpha=0.55 if same else 0.28,
+                connectionstyle="arc3,rad=0.12",
+                shrinkA=0,
+                shrinkB=0,
+            ),
+            zorder=1,
+        )
     sz = {n: 30 + 2600 * pr[n] for n in GCu}
-    ax.scatter([pos[n][0] for n in GCu], [pos[n][1] for n in GCu], s=[sz[n] for n in GCu], c=[col[n] for n in GCu], edgecolors="white",
-               linewidths=0.8, zorder=3)
-    top = sorted(GCu, key=lambda n: -pr[n])[:9] + [n for n in GCu if lab[n] in ("Papua Selatan", "Sumatera Utara", "Kalimantan Timur", "Sulawesi Selatan")]
-    offs = {"DKI Jakarta": (-8, 11), "Jawa Barat": (2, -16), "Banten": (-38, -2), "Jawa Timur": (6, -15), "Jawa Tengah": (-12, 11), "Lampung": (-44, -4), "Kalimantan Timur": (-20, 9)}
+    ax.scatter(
+        [pos[n][0] for n in GCu],
+        [pos[n][1] for n in GCu],
+        s=[sz[n] for n in GCu],
+        c=[col[n] for n in GCu],
+        edgecolors="white",
+        linewidths=0.8,
+        zorder=3,
+    )
+    top = sorted(GCu, key=lambda n: -pr[n])[:9] + [
+        n
+        for n in GCu
+        if lab[n] in ("Papua Selatan", "Sumatera Utara", "Kalimantan Timur", "Sulawesi Selatan")
+    ]
+    offs = {
+        "DKI Jakarta": (-8, 11),
+        "Jawa Barat": (2, -16),
+        "Banten": (-38, -2),
+        "Jawa Timur": (6, -15),
+        "Jawa Tengah": (-12, 11),
+        "Lampung": (-44, -4),
+        "Kalimantan Timur": (-20, 9),
+    }
     for n in dict.fromkeys(top):
         dx, dy = offs.get(lab[n], (7, 5))
-        ax.annotate(lab[n], pos[n], xytext=(dx, dy), textcoords="offset points", fontsize=7, color=INK, zorder=4,
-                    bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.75))
-    legend_for(comm["sets"]["Louvain"], ax, "upper right", k=4, title="Komunitas Louvain (jumlah provinsi)")
-    ax.set_title("Lapisan C: perdagangan antarprovinsi 2024 (posisi = ibu kota provinsi; ukuran = PageRank; "
-                 "tebal sisi = log nilai)", loc="left", fontsize=8.5)
+        ax.annotate(
+            lab[n],
+            pos[n],
+            xytext=(dx, dy),
+            textcoords="offset points",
+            fontsize=7,
+            color=INK,
+            zorder=4,
+            bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.75),
+        )
+    legend_for(
+        comm["sets"]["Louvain"], ax, "upper right", k=4, title="Komunitas Louvain (jumlah provinsi)"
+    )
+    ax.set_title(
+        "Lapisan C: perdagangan antarprovinsi 2024 (posisi = ibu kota provinsi; ukuran = PageRank; "
+        "tebal sisi = log nilai)",
+        loc="left",
+        fontsize=8.5,
+    )
     style_geo(ax)
     fig.tight_layout()
     fig.savefig(path, dpi=200, bbox_inches="tight", pad_inches=0.08)
@@ -623,20 +872,60 @@ def fig_B(L, comm, path):
         k = kind.get(frozenset((u, v)), "pioneer_sea_route")
         (x1, y1), (x2, y2) = pos[u], pos[v]
         same = col[u] == col[v]
-        lw, ls = {"ferry_crossing": (1.3, "-"), "pioneer_sea_route": (0.7, (0, (3, 1.5))), "toll_sea_route": (0.9, (0, (1, 1.5)))}[k]
-        ax.plot([x1, x2], [y1, y2], color=col[u] if same else EDGE, lw=lw, ls=ls,
-                alpha=0.75 if same else 0.4, zorder=1, solid_capstyle="round")
-    ax.scatter([pos[n][0] for n in GBu], [pos[n][1] for n in GBu], s=[22 + 1100 * bet[n] for n in GBu], c=[col[n] for n in GBu],
-               edgecolors="white", linewidths=0.6, zorder=3)
+        lw, ls = {
+            "ferry_crossing": (1.3, "-"),
+            "pioneer_sea_route": (0.7, (0, (3, 1.5))),
+            "toll_sea_route": (0.9, (0, (1, 1.5))),
+        }[k]
+        ax.plot(
+            [x1, x2],
+            [y1, y2],
+            color=col[u] if same else EDGE,
+            lw=lw,
+            ls=ls,
+            alpha=0.75 if same else 0.4,
+            zorder=1,
+            solid_capstyle="round",
+        )
+    ax.scatter(
+        [pos[n][0] for n in GBu],
+        [pos[n][1] for n in GBu],
+        s=[22 + 1100 * bet[n] for n in GBu],
+        c=[col[n] for n in GBu],
+        edgecolors="white",
+        linewidths=0.6,
+        zorder=3,
+    )
     for n in sorted(GBu, key=lambda n: -bet[n])[:9]:
-        ax.annotate(lab[n], pos[n], xytext=(6, 5), textcoords="offset points", fontsize=7, color=INK, zorder=4,
-                    bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.75))
-    legend_for(comm["sets"]["Louvain"], ax, "upper left", k=8, title="8 komunitas terbesar (warna); abu = lainnya")
-    h = [Line2D([0], [0], color=INK, lw=1.3, label="penyeberangan (tak berarah)"), Line2D([0], [0], color=INK, lw=0.7, ls=(0, (3, 1.5)), label="trayek perintis"),
-         Line2D([0], [0], color=INK, lw=0.9, ls=(0, (1, 1.5)), label="trayek tol laut")]
+        ax.annotate(
+            lab[n],
+            pos[n],
+            xytext=(6, 5),
+            textcoords="offset points",
+            fontsize=7,
+            color=INK,
+            zorder=4,
+            bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.75),
+        )
+    legend_for(
+        comm["sets"]["Louvain"],
+        ax,
+        "upper left",
+        k=8,
+        title="8 komunitas terbesar (warna); abu = lainnya",
+    )
+    h = [
+        Line2D([0], [0], color=INK, lw=1.3, label="penyeberangan (tak berarah)"),
+        Line2D([0], [0], color=INK, lw=0.7, ls=(0, (3, 1.5)), label="trayek perintis"),
+        Line2D([0], [0], color=INK, lw=0.9, ls=(0, (1, 1.5)), label="trayek tol laut"),
+    ]
     ax.add_artist(ax.legend(handles=h, loc="lower left", fontsize=7, frameon=True, framealpha=0.9))
-    ax.set_title("Lapisan B: konektivitas logistik 2023–2025 (posisi = rerata koordinat pelabuhan; ukuran = betweenness; "
-                 f"{len(comm['sets']['Louvain'])} komunitas Louvain)", loc="left", fontsize=8.5)
+    ax.set_title(
+        "Lapisan B: konektivitas logistik 2023–2025 (posisi = rerata koordinat pelabuhan; ukuran = betweenness; "
+        f"{len(comm['sets']['Louvain'])} komunitas Louvain)",
+        loc="left",
+        fontsize=8.5,
+    )
     style_geo(ax)
     fig.tight_layout()
     fig.savefig(path, dpi=200, bbox_inches="tight", pad_inches=0.08)
@@ -645,14 +934,19 @@ def fig_B(L, comm, path):
 
 def fig_A(L, comm, path):
     GA, GAu = L["A"]["D"], L["A"]["U"]
-    lab = {k: v.replace("Kep. Siau Tagulandang Biaro", "Siau Tagulandang Biaro") for k, v in L["A"]["lab"].items()}
+    lab = {
+        k: v.replace("Kep. Siau Tagulandang Biaro", "Siau Tagulandang Biaro")
+        for k, v in L["A"]["lab"].items()
+    }
     col = top_comm_colors(comm["sets"]["Louvain"])
     pos, xoff = {}, 0.0
     comps = sorted(nx.connected_components(GAu), key=len, reverse=True)
     for comp in comps:
         sub = GAu.subgraph(comp)
         if len(comp) > 8:
-            pc = nx.spring_layout(sub, seed=SEED, k=1.4 / math.sqrt(len(comp)), iterations=500, scale=1.6)
+            pc = nx.spring_layout(
+                sub, seed=SEED, k=1.4 / math.sqrt(len(comp)), iterations=500, scale=1.6
+            )
             w_ = 2.3
         elif len(comp) > 2:
             pc = nx.spring_layout(sub, seed=SEED, scale=0.9)
@@ -666,17 +960,46 @@ def fig_A(L, comm, path):
     inS = dict(GA.in_degree(weight="weight"))
     outS = dict(GA.out_degree(weight="weight"))
     fig, ax = plt.subplots(figsize=(10.2, 4.3))
-    nx.draw_networkx_edges(GA, pos, ax=ax, edge_color="#8A94A3", width=[0.7 + 0.9 * GA[u][v]["weight"] for u, v in GA.edges()], arrows=True,
-                           arrowsize=9, alpha=0.65, node_size=[80 + 55 * (inS[n] + outS[n]) for n in GA], connectionstyle="arc3,rad=0.06")
-    nx.draw_networkx_nodes(GA, pos, ax=ax, node_color=[col[n] for n in GA], node_size=[80 + 55 * (inS[n] + outS[n]) for n in GA],
-                           edgecolors="white", linewidths=0.7)
+    nx.draw_networkx_edges(
+        GA,
+        pos,
+        ax=ax,
+        edge_color="#8A94A3",
+        width=[0.7 + 0.9 * GA[u][v]["weight"] for u, v in GA.edges()],
+        arrows=True,
+        arrowsize=9,
+        alpha=0.65,
+        node_size=[80 + 55 * (inS[n] + outS[n]) for n in GA],
+        connectionstyle="arc3,rad=0.06",
+    )
+    nx.draw_networkx_nodes(
+        GA,
+        pos,
+        ax=ax,
+        node_color=[col[n] for n in GA],
+        node_size=[80 + 55 * (inS[n] + outS[n]) for n in GA],
+        edgecolors="white",
+        linewidths=0.7,
+    )
     for n in GA:
         big = inS[n] + outS[n] >= 6
-        ax.annotate(lab[n], pos[n], xytext=(0, 0.5 * math.sqrt(80 + 55 * (inS[n] + outS[n])) + 3), textcoords="offset points", ha="center", fontsize=6.4 if not big else 7.5,
-                    color=INK, fontweight="bold" if big else "normal")
+        ax.annotate(
+            lab[n],
+            pos[n],
+            xytext=(0, 0.5 * math.sqrt(80 + 55 * (inS[n] + outS[n])) + 3),
+            textcoords="offset points",
+            ha="center",
+            fontsize=6.4 if not big else 7.5,
+            color=INK,
+            fontweight="bold" if big else "normal",
+        )
     legend_for(comm["sets"]["Louvain"], ax, "upper right", k=4, title="Komunitas Louvain")
-    ax.set_title("Lapisan A: perdagangan komoditas kabupaten/kota (panah = asal → tujuan; ukuran = strength total; "
-                 "tebal = jumlah komoditas)", loc="left", fontsize=8.5)
+    ax.set_title(
+        "Lapisan A: perdagangan komoditas kabupaten/kota (panah = asal → tujuan; ukuran = strength total; "
+        "tebal = jumlah komoditas)",
+        loc="left",
+        fontsize=8.5,
+    )
     ax.axis("off")
     fig.tight_layout()
     fig.savefig(path, dpi=200, bbox_inches="tight", pad_inches=0.08)
@@ -687,19 +1010,45 @@ def fig_comm_island(L, comm, path):
     fig, axs = plt.subplots(1, 2, figsize=(10.2, 4.0), gridspec_kw={"width_ratios": [1.5, 1]})
     for ax, key, k in ((axs[0], "B", 12), (axs[1], "C", 4)):
         sets = sorted(comm[key]["sets"]["Louvain"], key=len, reverse=True)[:k]
-        isls = ["Sumatra", "Java", "Bali-Nusa Tenggara", "Kalimantan", "Sulawesi", "Maluku", "Papua"]
+        isls = [
+            "Sumatra",
+            "Java",
+            "Bali-Nusa Tenggara",
+            "Kalimantan",
+            "Sulawesi",
+            "Maluku",
+            "Papua",
+        ]
         isl = L[key]["isl"]
         M = np.array([[sum(1 for n in c if isl[n] == g) for g in isls] for c in sets], dtype=float)
         im = ax.imshow(M, cmap="Blues", aspect="auto", vmin=0)
         ax.set_xticks(range(len(isls)))
-        ax.set_xticklabels(["Sumatra", "Jawa", "Bali-NT", "Kalimantan", "Sulawesi", "Maluku", "Papua"], rotation=35, ha="right", fontsize=7.5)
+        ax.set_xticklabels(
+            ["Sumatra", "Jawa", "Bali-NT", "Kalimantan", "Sulawesi", "Maluku", "Papua"],
+            rotation=35,
+            ha="right",
+            fontsize=7.5,
+        )
         ax.set_yticks(range(len(sets)))
         ax.set_yticklabels([f"K{i + 1} (n={len(c)})" for i, c in enumerate(sets)], fontsize=7.5)
         for i in range(M.shape[0]):
             for j in range(M.shape[1]):
                 if M[i, j]:
-                    ax.text(j, i, int(M[i, j]), ha="center", va="center", fontsize=7.5, color="white" if M[i, j] > M.max() * 0.55 else INK)
-        ax.set_title(f"Lapisan {key}: komunitas Louvain × kelompok pulau" + (" (12 terbesar)" if key == "B" else ""), loc="left", fontsize=8.5)
+                    ax.text(
+                        j,
+                        i,
+                        int(M[i, j]),
+                        ha="center",
+                        va="center",
+                        fontsize=7.5,
+                        color="white" if M[i, j] > M.max() * 0.55 else INK,
+                    )
+        ax.set_title(
+            f"Lapisan {key}: komunitas Louvain × kelompok pulau"
+            + (" (12 terbesar)" if key == "B" else ""),
+            loc="left",
+            fontsize=8.5,
+        )
         for s in ax.spines.values():
             s.set_visible(False)
     fig.tight_layout()
@@ -709,9 +1058,19 @@ def fig_comm_island(L, comm, path):
 
 def fig_robust(curves, path):
     fig, axs = plt.subplots(1, 3, figsize=(10.2, 3.2), sharey=True)
-    sty = {"random": (MUTED, "-"), "degree (adaptive)": ("#D55E00", "-"), "betweenness (static)": ("#0072B2", "--")}
-    names = {"random": "acak (rerata 50×)", "degree (adaptive)": "degree tertinggi (adaptif)", "betweenness (static)": "betweenness tertinggi"}
-    for ax, key, nm in zip(axs, "ABC", ("A: perdagangan kab/kota", "B: logistik", "C: antarprovinsi")):
+    sty = {
+        "random": (MUTED, "-"),
+        "degree (adaptive)": ("#D55E00", "-"),
+        "betweenness (static)": ("#0072B2", "--"),
+    }
+    names = {
+        "random": "acak (rerata 50×)",
+        "degree (adaptive)": "degree tertinggi (adaptif)",
+        "betweenness (static)": "betweenness tertinggi",
+    }
+    for ax, key, nm in zip(
+        axs, "ABC", ("A: perdagangan kab/kota", "B: logistik", "C: antarprovinsi")
+    ):
         for k, y in curves[key].items():
             x = np.arange(len(y)) / (len(y) - 1)
             ax.plot(x, y, color=sty[k][0], ls=sty[k][1], lw=1.6, label=names[k])
@@ -730,8 +1089,15 @@ def fig_robust(curves, path):
 def fig_island_flow(m, intra, path):
     fig, ax = plt.subplots(figsize=(5.6, 4.4))
     v = m.to_numpy() / 1000.0
-    names = {"Sumatra": "Sumatra", "Java": "Jawa", "Bali-Nusa Tenggara": "Bali-NT", "Kalimantan": "Kalimantan", "Sulawesi": "Sulawesi",
-             "Maluku": "Maluku", "Papua": "Papua"}
+    names = {
+        "Sumatra": "Sumatra",
+        "Java": "Jawa",
+        "Bali-Nusa Tenggara": "Bali-NT",
+        "Kalimantan": "Kalimantan",
+        "Sulawesi": "Sulawesi",
+        "Maluku": "Maluku",
+        "Papua": "Papua",
+    }
     im = ax.imshow(np.log10(v + 1), cmap="YlGnBu")
     ax.set_xticks(range(len(m.columns)))
     ax.set_xticklabels([names[c] for c in m.columns], rotation=35, ha="right", fontsize=8)
@@ -740,11 +1106,22 @@ def fig_island_flow(m, intra, path):
     for i in range(v.shape[0]):
         for j in range(v.shape[1]):
             if v[i, j] > 0.05:
-                ax.text(j, i, f"{v[i, j]:.0f}" if v[i, j] >= 10 else f"{v[i, j]:.1f}", ha="center", va="center", fontsize=7.5,
-                        color="white" if np.log10(v[i, j] + 1) > 1.7 else INK)
+                ax.text(
+                    j,
+                    i,
+                    f"{v[i, j]:.0f}" if v[i, j] >= 10 else f"{v[i, j]:.1f}",
+                    ha="center",
+                    va="center",
+                    fontsize=7.5,
+                    color="white" if np.log10(v[i, j] + 1) > 1.7 else INK,
+                )
     ax.set_xlabel("pulau tujuan (pembeli)", fontsize=8)
     ax.set_ylabel("pulau asal (penjual)", fontsize=8)
-    ax.set_title(f"Nilai arus antarpulau, Rp triliun (warna log); {intra * 100:.0f}% di dalam pulau", loc="left", fontsize=8.5)
+    ax.set_title(
+        f"Nilai arus antarpulau, Rp triliun (warna log); {intra * 100:.0f}% di dalam pulau",
+        loc="left",
+        fontsize=8.5,
+    )
     for s in ax.spines.values():
         s.set_visible(False)
     fig.tight_layout()
@@ -772,16 +1149,45 @@ def fig_degree(L, tails, path):
             c = p[::-1].cumsum()[::-1]
             return np.array([c[int(x - x0)] for x in xx]) * (d >= x0).mean()
 
-        ax.loglog(xx, ccdf_model(lambda L_, a=t["alpha"]: -a * L_), "-", color=INK, lw=1.4, label=f"hukum pangkat α={t['alpha']:.2f}")
-        ax.loglog(xx, ccdf_model(lambda L_, m=t["lognormal_mu"], s=t["lognormal_sigma"]: -L_ - (L_ - m) ** 2 / (2 * s ** 2)), "--", color="#009E73", lw=1.4,
-                  label="log-normal")
-        ax.loglog(xx, ccdf_model(lambda L_, lam=t["exp_lambda"]: -lam * np.exp(L_)), ":", color="#CC79A7", lw=1.6, label="eksponensial")
-        ax.set_title(f"Lapisan {key}: distribusi derajat dan tiga model ekor (x ≥ {x0})", loc="left", fontsize=8.5)
+        ax.loglog(
+            xx,
+            ccdf_model(lambda L_, a=t["alpha"]: -a * L_),
+            "-",
+            color=INK,
+            lw=1.4,
+            label=f"hukum pangkat α={t['alpha']:.2f}",
+        )
+        ax.loglog(
+            xx,
+            ccdf_model(
+                lambda L_, m=t["lognormal_mu"], s=t["lognormal_sigma"]: (
+                    -L_ - (L_ - m) ** 2 / (2 * s**2)
+                )
+            ),
+            "--",
+            color="#009E73",
+            lw=1.4,
+            label="log-normal",
+        )
+        ax.loglog(
+            xx,
+            ccdf_model(lambda L_, lam=t["exp_lambda"]: -lam * np.exp(L_)),
+            ":",
+            color="#CC79A7",
+            lw=1.6,
+            label="eksponensial",
+        )
+        ax.set_title(
+            f"Lapisan {key}: distribusi derajat dan tiga model ekor (x ≥ {x0})",
+            loc="left",
+            fontsize=8.5,
+        )
         ax.set_xlabel("derajat k (log)", fontsize=8)
         ax.set_ylabel("P(K ≥ k) (log)", fontsize=8)
         ax.grid(alpha=0.25, which="both")
         ax.legend(fontsize=7, frameon=False, loc="lower left")
-        from matplotlib.ticker import NullFormatter, ScalarFormatter
+        from matplotlib.ticker import NullFormatter
+
         tk = [t_ for t_ in (1, 2, 3, 4, 5, 6, 8, 10, 15, 20, 30) if t_ <= d.max()]
         ax.set_xticks(tk)
         ax.set_xticklabels([str(t_) for t_ in tk], fontsize=7.5)
@@ -797,7 +1203,11 @@ def fig_null(comm, path):
         n = comm[key]["null"]
         ax.hist(n["null_samples"], bins=18, color="#C9CED6", edgecolor="white")
         ax.axvline(n["Q_observed_unweighted"], color="#D55E00", lw=2)
-        ax.set_title(f"Lapisan {nm}: Q teramati {n['Q_observed_unweighted']:.3f}; z = {n['z']:.1f}", loc="left", fontsize=8.5)
+        ax.set_title(
+            f"Lapisan {nm}: Q teramati {n['Q_observed_unweighted']:.3f}; z = {n['z']:.1f}",
+            loc="left",
+            fontsize=8.5,
+        )
         ax.set_xlabel("modularity Louvain, 100 graf acak (derajat tetap)", fontsize=7.5)
         ax.grid(alpha=0.25)
     axs[0].set_ylabel("jumlah graf", fontsize=8)
@@ -814,7 +1224,11 @@ def fig_diffusion(L, dC, path):
     ax.barh([t[0] for t in top][::-1], [t[1] for t in top][::-1], color="#0072B2")
     for i, (nm, v) in enumerate(top[::-1]):
         ax.text(v + 0.1, i, f"{v:.1f}", va="center", fontsize=7.5)
-    ax.set_title("Lapisan C: 10 provinsi penyebar guncangan terbesar\n(model kaskade bebas, p = pangsa ketergantungan)", loc="left", fontsize=8.5)
+    ax.set_title(
+        "Lapisan C: 10 provinsi penyebar guncangan terbesar\n(model kaskade bebas, p = pangsa ketergantungan)",
+        loc="left",
+        fontsize=8.5,
+    )
     ax.set_xlabel("rerata jumlah provinsi terdampak (termasuk asal)", fontsize=8)
     ax.tick_params(labelsize=8)
     ax = axs[1]
@@ -825,10 +1239,20 @@ def fig_diffusion(L, dC, path):
     ax.scatter(xs, ys, s=28, color="#0072B2", alpha=0.8)
     for n in L["C"]["D"]:
         if dC[key]["all"][labC[n]] > sorted(ys)[-6]:
-            ax.annotate(labC[n], (pr[n], dC[key]["all"][labC[n]]), xytext=(4, 3), textcoords="offset points", fontsize=7)
+            ax.annotate(
+                labC[n],
+                (pr[n], dC[key]["all"][labC[n]]),
+                xytext=(4, 3),
+                textcoords="offset points",
+                fontsize=7,
+            )
     ax.set_xlabel("PageRank", fontsize=8)
     ax.set_ylabel("rerata penyebaran", fontsize=8)
-    ax.set_title(f"Penyebaran vs PageRank (Spearman ρ = {dC[key]['spearman_pagerank']:.2f})", loc="left", fontsize=8.5)
+    ax.set_title(
+        f"Penyebaran vs PageRank (Spearman ρ = {dC[key]['spearman_pagerank']:.2f})",
+        loc="left",
+        fontsize=8.5,
+    )
     ax.grid(alpha=0.25)
     fig.tight_layout()
     fig.savefig(path, dpi=200, bbox_inches="tight", pad_inches=0.08)
@@ -840,17 +1264,32 @@ def export_gephi(L, comm, key, cen_df, layout, path):
     G = L[key]["D"].copy()
     lab = L[key]["lab"]
     col = top_comm_colors(comm[key]["sets"]["Louvain"])
-    com_id = {n: i for i, c in enumerate(sorted(comm[key]["sets"]["Louvain"], key=len, reverse=True)) for n in c}
+    com_id = {
+        n: i
+        for i, c in enumerate(sorted(comm[key]["sets"]["Louvain"], key=len, reverse=True))
+        for n in c
+    }
     scale = 1.0
     for n in G.nodes():
         r = cen_df.loc[n]
         hexc = col[n].lstrip("#")
-        rgb = tuple(int(hexc[i:i + 2], 16) for i in (0, 2, 4))
+        rgb = tuple(int(hexc[i : i + 2], 16) for i in (0, 2, 4))
         x, y = layout[n]
-        G.nodes[n].update({"label": lab[n], "island": L[key]["isl"][n], "community_louvain": int(com_id[n]), "degree": float(r.degree),
-                           "betweenness": float(r.betweenness), "pagerank": float(r.pagerank),
-                           "viz": {"color": {"r": rgb[0], "g": rgb[1], "b": rgb[2], "a": 1.0}, "size": float(8 + 120 * r.pagerank / cen_df.pagerank.max() ** 1 * 0.2),
-                                   "position": {"x": float(x * scale), "y": float(y * scale), "z": 0.0}}})
+        G.nodes[n].update(
+            {
+                "label": lab[n],
+                "island": L[key]["isl"][n],
+                "community_louvain": int(com_id[n]),
+                "degree": float(r.degree),
+                "betweenness": float(r.betweenness),
+                "pagerank": float(r.pagerank),
+                "viz": {
+                    "color": {"r": rgb[0], "g": rgb[1], "b": rgb[2], "a": 1.0},
+                    "size": float(8 + 120 * r.pagerank / cen_df.pagerank.max() ** 1 * 0.2),
+                    "position": {"x": float(x * scale), "y": float(y * scale), "z": 0.0},
+                },
+            }
+        )
     for u, v, d in G.edges(data=True):
         d["weight"] = float(d.get("weight", 1.0))
     nx.write_gexf(G, path)
@@ -883,14 +1322,22 @@ def structure_extra(L, key):
     isl = L[key]["isl"]
     comps = sorted(nx.connected_components(GU), key=len, reverse=True)
     lcc = GU.subgraph(comps[0])
-    out = {"degree_assortativity": float(nx.degree_assortativity_coefficient(GU)) if GU.number_of_edges() > 1 else None,
-           
-           "max_core": int(max(nx.core_number(GU).values())), "cut_vertices": len(list(nx.articulation_points(GU))),
-           "bridges": len(list(nx.bridges(GU))), "mean_degree": float(np.mean([d for _, d in GU.degree()])),
-           "max_degree": int(max(d for _, d in GU.degree())), "median_degree": float(np.median([d for _, d in GU.degree()])),
-           "degree_sd": float(np.std([d for _, d in GU.degree()])), "isolates_in_undirected": int(sum(1 for _, d in GU.degree() if d == 0)),
-           "lcc_nodes": lcc.number_of_nodes(), "lcc_edges": lcc.number_of_edges(),
-           "edges_same_island_share": float(np.mean([isl[u] == isl[v] for u, v in GU.edges()]))}
+    out = {
+        "degree_assortativity": float(nx.degree_assortativity_coefficient(GU))
+        if GU.number_of_edges() > 1
+        else None,
+        "max_core": int(max(nx.core_number(GU).values())),
+        "cut_vertices": len(list(nx.articulation_points(GU))),
+        "bridges": len(list(nx.bridges(GU))),
+        "mean_degree": float(np.mean([d for _, d in GU.degree()])),
+        "max_degree": int(max(d for _, d in GU.degree())),
+        "median_degree": float(np.median([d for _, d in GU.degree()])),
+        "degree_sd": float(np.std([d for _, d in GU.degree()])),
+        "isolates_in_undirected": int(sum(1 for _, d in GU.degree() if d == 0)),
+        "lcc_nodes": lcc.number_of_nodes(),
+        "lcc_edges": lcc.number_of_edges(),
+        "edges_same_island_share": float(np.mean([isl[u] == isl[v] for u, v in GU.edges()])),
+    }
     H = GU.copy()
     nx.set_node_attributes(H, isl, "island")
     try:
@@ -907,13 +1354,31 @@ def b_sublayers(L):
         H = nx.Graph()
         H.add_edges_from(zip(g.source, g.target))
         comps = sorted(nx.connected_components(H), key=len, reverse=True)
-        res[name] = {"edge_records": int(len(g)), "nodes": H.number_of_nodes(), "pairs": H.number_of_edges(), "components": len(comps),
-                     "lcc": len(comps[0]), "density": nx.density(H), "max_degree": int(max(d for _, d in H.degree()))}
-    both = set(map(frozenset, zip(eB[eB.layer == "ferry_crossing"].source, eB[eB.layer == "ferry_crossing"].target))) & \
-        set(map(frozenset, zip(eB[eB.layer != "ferry_crossing"].source, eB[eB.layer != "ferry_crossing"].target)))
+        res[name] = {
+            "edge_records": int(len(g)),
+            "nodes": H.number_of_nodes(),
+            "pairs": H.number_of_edges(),
+            "components": len(comps),
+            "lcc": len(comps[0]),
+            "density": nx.density(H),
+            "max_degree": int(max(d for _, d in H.degree())),
+        }
+    both = set(
+        map(
+            frozenset,
+            zip(eB[eB.layer == "ferry_crossing"].source, eB[eB.layer == "ferry_crossing"].target),
+        )
+    ) & set(
+        map(
+            frozenset,
+            zip(eB[eB.layer != "ferry_crossing"].source, eB[eB.layer != "ferry_crossing"].target),
+        )
+    )
     res["pairs_in_both_sublayers"] = len(both)
     nf = set(eB[eB.layer == "ferry_crossing"].source) | set(eB[eB.layer == "ferry_crossing"].target)
-    npio = set(eB[eB.layer != "ferry_crossing"].source) | set(eB[eB.layer != "ferry_crossing"].target)
+    npio = set(eB[eB.layer != "ferry_crossing"].source) | set(
+        eB[eB.layer != "ferry_crossing"].target
+    )
     res["nodes_in_both_sublayers"] = len(nf & npio)
     res["nodes_only_ferry"] = len(nf - npio)
     res["nodes_only_pioneer"] = len(npio - nf)
@@ -934,20 +1399,42 @@ def conv(o):
 
 def main():
     L = load_layers()
-    R = {"meta": {"seed": SEED, "networkx": nx.__version__, "pandas": pd.__version__, "numpy": np.__version__,
-                  "igraph": getattr(ig, "__version__", None), "leiden_available": ig is not None}}
+    R = {
+        "meta": {
+            "seed": SEED,
+            "networkx": nx.__version__,
+            "pandas": pd.__version__,
+            "numpy": np.__version__,
+            "igraph": getattr(ig, "__version__", None),
+            "leiden_available": ig is not None,
+        }
+    }
     comm, cen_tables = {}, {}
     for key in "ABC":
         print("layer", key, flush=True)
         stats = basic_stats(L[key]["D"], L[key]["U"], key)
-        cen, _ = centralities(L[key]["D"], L[key]["U"], L[key]["lab"], weight="weight" if key != "B" else None)
+        cen, _ = centralities(
+            L[key]["D"], L[key]["U"], L[key]["lab"], weight="weight" if key != "B" else None
+        )
         cen_tables[key] = centrality_table(L, key)
         comm[key] = community_suite(L, key)
-        R[key] = {"stats": stats, "extra": structure_extra(L, key), "communities": {k: v for k, v in comm[key].items() if k not in ("sets", "gn_curve")},
-                  "gn_curve": comm[key]["gn_curve"]}
+        R[key] = {
+            "stats": stats,
+            "extra": structure_extra(L, key),
+            "communities": {k: v for k, v in comm[key].items() if k not in ("sets", "gn_curve")},
+            "gn_curve": comm[key]["gn_curve"],
+        }
         # membership table
-        louv = {n: i for i, c in enumerate(sorted(comm[key]["sets"]["Louvain"], key=len, reverse=True)) for n in c}
-        gnl = {n: i for i, c in enumerate(sorted(comm[key]["sets"]["Girvan-Newman"], key=len, reverse=True)) for n in c}
+        louv = {
+            n: i
+            for i, c in enumerate(sorted(comm[key]["sets"]["Louvain"], key=len, reverse=True))
+            for n in c
+        }
+        gnl = {
+            n: i
+            for i, c in enumerate(sorted(comm[key]["sets"]["Girvan-Newman"], key=len, reverse=True))
+            for n in c
+        }
         t = cen_tables[key].copy()
         t["community_louvain"] = t.id.map(louv)
         t["community_girvan_newman"] = t.id.map(gnl)
@@ -986,8 +1473,13 @@ def main():
     print("diffusion", flush=True)
     dC = diffusion_C(L)
     dB = diffusion_B(L)
-    R["diffusion"] = {"C": {k: {kk: vv for kk, vv in v.items() if kk != "all"} for k, v in dC.items()}, "B": dB}
-    pd.DataFrame({k: v["all"] for k, v in dC.items()}).to_csv(OUT / "diffusion_C_expected_spread.csv")
+    R["diffusion"] = {
+        "C": {k: {kk: vv for kk, vv in v.items() if kk != "all"} for k, v in dC.items()},
+        "B": dB,
+    }
+    pd.DataFrame({k: v["all"] for k, v in dC.items()}).to_csv(
+        OUT / "diffusion_C_expected_spread.csv"
+    )
 
     # figures
     print("figures", flush=True)
@@ -1004,16 +1496,27 @@ def main():
     # gephi-ready exports (geographic layout for B/C; spring per-component for A)
     for key in "BC":
         layout = {n: (L["coords"][n][0], L["coords"][n][1]) for n in L[key]["D"]}
-        export_gephi(L, comm, key, cen_tables[key], layout, FINAL / "graphs" / f"layer_{key}_analysis.gexf")
+        export_gephi(
+            L, comm, key, cen_tables[key], layout, FINAL / "graphs" / f"layer_{key}_analysis.gexf"
+        )
     lay = nx.spring_layout(L["A"]["U"], seed=SEED, k=0.6, iterations=400, scale=300)
     export_gephi(L, comm, "A", cen_tables["A"], lay, FINAL / "graphs" / "layer_A_analysis.gexf")
 
     # save
-    (OUT / "results3.json").write_text(json.dumps(R, default=conv, indent=1, ensure_ascii=False), encoding="utf-8")
+    (OUT / "results3.json").write_text(
+        json.dumps(R, default=conv, indent=1, ensure_ascii=False), encoding="utf-8"
+    )
     for key in "ABC":
         rows = []
         for a, v in comm[key]["algos"].items():
-            rows.append({"layer": key, "algorithm": a, "communities": v["communities"], "modularity": round(v["modularity"], 4)})
+            rows.append(
+                {
+                    "layer": key,
+                    "algorithm": a,
+                    "communities": v["communities"],
+                    "modularity": round(v["modularity"], 4),
+                }
+            )
         pd.DataFrame(rows).to_csv(OUT / f"communities_{key}.csv", index=False)
     print("ok")
 

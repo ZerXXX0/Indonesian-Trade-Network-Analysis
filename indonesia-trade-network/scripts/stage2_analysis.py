@@ -3,11 +3,13 @@
 Outputs: reports/stage2/results.json, reports/stage2/*.png, reports/stage2/*_top10.csv
 Run: python scripts/stage2_analysis.py
 """
+
 import json
 import math
 from pathlib import Path
 
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import networkx as nx
@@ -22,7 +24,14 @@ SEED = 42
 
 TEAL, ORANGE, NAVY, GREY = "#1F6F78", "#A0521A", "#13233A", "#9AA3AF"
 PALETTE = ["#1F6F78", "#A0521A", "#4C6FA5", "#B8860B", "#7A5C8E", "#5B8C5A", "#C0504D", "#4A5568"]
-plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.spines.top": False, "axes.spines.right": False})
+plt.rcParams.update(
+    {
+        "font.family": "DejaVu Sans",
+        "font.size": 9,
+        "axes.spines.top": False,
+        "axes.spines.right": False,
+    }
+)
 
 
 def pagerank(G, alpha=0.85, tol=1e-10, maxit=500):
@@ -88,7 +97,9 @@ def basic_stats(G_dir, G_und, name):
         "giant_nodes": giant.number_of_nodes(),
         "giant_share": giant.number_of_nodes() / G_und.number_of_nodes(),
         "diameter_giant": nx.diameter(giant) if giant.number_of_nodes() > 1 else 0,
-        "avg_path_giant": nx.average_shortest_path_length(giant) if giant.number_of_nodes() > 1 else 0,
+        "avg_path_giant": nx.average_shortest_path_length(giant)
+        if giant.number_of_nodes() > 1
+        else 0,
         "avg_clustering": nx.average_clustering(G_und),
         "transitivity": nx.transitivity(G_und),
         "component_sizes": sorted([len(c) for c in comps], reverse=True)[:8],
@@ -105,7 +116,9 @@ def centralities(G_dir, G_und, labels, weight=None):
     out = {}
     deg = dict(G_und.degree())
     out["degree"] = top10(nx.degree_centrality(G_und), labels)
-    out["closeness"] = top10(nx.closeness_centrality(G_und), labels)  # Wasserman-Faust (disconnected-safe)
+    out["closeness"] = top10(
+        nx.closeness_centrality(G_und), labels
+    )  # Wasserman-Faust (disconnected-safe)
     out["betweenness"] = top10(nx.betweenness_centrality(G_und, normalized=True), labels)
     try:
         ev = nx.eigenvector_centrality(G_und, max_iter=2000, tol=1e-8)
@@ -125,10 +138,18 @@ def centralities(G_dir, G_und, labels, weight=None):
 def communities(G_und, weight=None, gn=False):
     res = {}
     lv = nx.community.louvain_communities(G_und, weight=weight, seed=SEED, resolution=1.0)
-    res["louvain"] = {"n": len(lv), "modularity": nx.community.modularity(G_und, lv, weight=weight),
-                      "sizes": sorted([len(c) for c in lv], reverse=True)}
+    res["louvain"] = {
+        "n": len(lv),
+        "modularity": nx.community.modularity(G_und, lv, weight=weight),
+        "sizes": sorted([len(c) for c in lv], reverse=True),
+    }
     # stability across seeds
-    mods = [nx.community.modularity(G_und, nx.community.louvain_communities(G_und, weight=weight, seed=s), weight=weight) for s in range(20)]
+    mods = [
+        nx.community.modularity(
+            G_und, nx.community.louvain_communities(G_und, weight=weight, seed=s), weight=weight
+        )
+        for s in range(20)
+    ]
     res["louvain"]["modularity_seed_mean"] = float(np.mean(mods))
     res["louvain"]["modularity_seed_sd"] = float(np.std(mods))
     res["louvain_sets"] = lv
@@ -140,7 +161,11 @@ def communities(G_und, weight=None, gn=False):
                 best, bestq = part, q
             if len(part) >= min(20, G_und.number_of_nodes()):
                 break
-        res["girvan_newman"] = {"n": len(best), "modularity": bestq, "sizes": sorted([len(c) for c in best], reverse=True)}
+        res["girvan_newman"] = {
+            "n": len(best),
+            "modularity": bestq,
+            "sizes": sorted([len(c) for c in best], reverse=True),
+        }
         res["gn_sets"] = best
     return res
 
@@ -153,13 +178,43 @@ def node_color_map(sets):
     return m
 
 
-def draw(G, pos, colors, sizes, title, path, labels=None, edge_w=None, directed=True, figsize=(8, 6), label_top=12):
+def draw(
+    G,
+    pos,
+    colors,
+    sizes,
+    title,
+    path,
+    labels=None,
+    edge_w=None,
+    directed=True,
+    figsize=(8, 6),
+    label_top=12,
+):
     fig, ax = plt.subplots(figsize=figsize)
     sizes = [x * 0.55 for x in sizes]
-    nx.draw_networkx_edges(G, pos, ax=ax, edge_color="#B9C0CA", width=edge_w if edge_w is not None else 0.8,
-                           arrows=directed, arrowsize=8, alpha=0.7, node_size=sizes,
-                           connectionstyle="arc3,rad=0.08" if directed else "arc3", arrowstyle="-|>" if directed else "-")
-    nx.draw_networkx_nodes(G, pos, ax=ax, node_color=[colors[n] for n in G.nodes()], node_size=sizes, edgecolors="white", linewidths=0.6)
+    nx.draw_networkx_edges(
+        G,
+        pos,
+        ax=ax,
+        edge_color="#B9C0CA",
+        width=edge_w if edge_w is not None else 0.8,
+        arrows=directed,
+        arrowsize=8,
+        alpha=0.7,
+        node_size=sizes,
+        connectionstyle="arc3,rad=0.08" if directed else "arc3",
+        arrowstyle="-|>" if directed else "-",
+    )
+    nx.draw_networkx_nodes(
+        G,
+        pos,
+        ax=ax,
+        node_color=[colors[n] for n in G.nodes()],
+        node_size=sizes,
+        edgecolors="white",
+        linewidths=0.6,
+    )
     if labels:
         order = sorted(G.nodes(), key=lambda n: -sizes[list(G.nodes()).index(n)])[:label_top]
         nx.draw_networkx_labels(G, pos, {n: labels[n] for n in order}, ax=ax, font_size=6.5)
@@ -173,7 +228,7 @@ def draw(G, pos, colors, sizes, title, path, labels=None, edge_w=None, directed=
 def short(name):
     for p in ("Kabupaten ", "Kota Administrasi ", "Kota Adm. ", "Kota "):
         if name.startswith(p):
-            return name[len(p):] if p != "Kota " else name[len(p):]
+            return name[len(p) :] if p != "Kota " else name[len(p) :]
     return name
 
 
@@ -184,15 +239,20 @@ def main():
     eA = pd.read_csv(PROC / "edges.csv", dtype=str)
     labA = {r.id: short(r.region_name) for r in nA.itertuples()}
     islA = dict(zip(nA.id, nA.island_group))
-    pair = eA.groupby(["source", "target"]).agg(n_comm=("commodity_code", "nunique"),
-                                                n_edges=("edge_id", "count")).reset_index()
+    pair = (
+        eA.groupby(["source", "target"])
+        .agg(n_comm=("commodity_code", "nunique"), n_edges=("edge_id", "count"))
+        .reset_index()
+    )
     GA = nx.DiGraph()
     GA.add_nodes_from(nA.id)
     for r in pair.itertuples():
         GA.add_edge(r.source, r.target, weight=float(r.n_comm))
     GAu = GA.to_undirected()
     for u, v in GAu.edges():
-        GAu[u][v]["weight"] = (GA[u][v]["weight"] if GA.has_edge(u, v) else 0) + (GA[v][u]["weight"] if GA.has_edge(v, u) else 0)
+        GAu[u][v]["weight"] = (GA[u][v]["weight"] if GA.has_edge(u, v) else 0) + (
+            GA[v][u]["weight"] if GA.has_edge(v, u) else 0
+        )
     statsA = basic_stats(GA, GAu, "A")
     statsA["multigraph_edges"] = int(len(eA))
     statsA["commodities"] = int(eA.commodity_code.nunique())
@@ -200,10 +260,16 @@ def main():
     comA = communities(GAu, weight="weight", gn=True)
     # Louvain vs island group / province: NMI-like check by purity
     prov = {r.id: r.id[:2] for r in nA.itertuples()}
-    results["A"] = {"stats": statsA, "centrality": cenA,
-                    "louvain": comA["louvain"], "girvan_newman": comA["girvan_newman"],
-                    "degree_hist": dict(pd.Series(list(degA.values())).value_counts().sort_index())}
-    results["A"]["louvain_members"] = [[labA[n] for n in sorted(c)] for c in sorted(comA["louvain_sets"], key=len, reverse=True)]
+    results["A"] = {
+        "stats": statsA,
+        "centrality": cenA,
+        "louvain": comA["louvain"],
+        "girvan_newman": comA["girvan_newman"],
+        "degree_hist": dict(pd.Series(list(degA.values())).value_counts().sort_index()),
+    }
+    results["A"]["louvain_members"] = [
+        [labA[n] for n in sorted(c)] for c in sorted(comA["louvain_sets"], key=len, reverse=True)
+    ]
     results["A"]["powerlaw"] = None
 
     # ---------------- Layer B ----------------
@@ -211,13 +277,22 @@ def main():
     eB = pd.read_csv(PROC / "logistics_edges.csv", dtype=str)
     labB = {r.id: short(r.region_name) for r in nB.itertuples()}
     islB = dict(zip(nB.id, nB.island_group))
-    eB["w"] = pd.to_numeric(eB.trips_per_year, errors="coerce").fillna(pd.to_numeric(eB.scheduled_voyages_per_year, errors="coerce")).fillna(1.0)
+    eB["w"] = (
+        pd.to_numeric(eB.trips_per_year, errors="coerce")
+        .fillna(pd.to_numeric(eB.scheduled_voyages_per_year, errors="coerce"))
+        .fillna(1.0)
+    )
     GB = nx.DiGraph()
     GB.add_nodes_from(nB.id)
     for r in eB.itertuples():
         w = float(r.w)
         if r.directed == "True":
-            GB.add_edge(r.source, r.target, weight=w + (GB[r.source][r.target]["weight"] if GB.has_edge(r.source, r.target) else 0))
+            GB.add_edge(
+                r.source,
+                r.target,
+                weight=w
+                + (GB[r.source][r.target]["weight"] if GB.has_edge(r.source, r.target) else 0),
+            )
         else:  # ferry: undirected -> both directions
             for a, b in ((r.source, r.target), (r.target, r.source)):
                 GB.add_edge(a, b, weight=w + (GB[a][b]["weight"] if GB.has_edge(a, b) else 0))
@@ -228,24 +303,37 @@ def main():
     statsB["edge_records"] = int(len(eB))
     cenB, degB = centralities(GB, GBu, labB)
     comB = communities(GBu, weight=None, gn=True if GBu.number_of_nodes() <= 200 else False)
+
     # island purity of Louvain communities
     def purity(sets, grp):
         tot = sum(max(pd.Series([grp[n] for n in c]).value_counts()) for c in sets)
         return tot / sum(len(c) for c in sets)
-    results["B"] = {"stats": statsB, "centrality": cenB, "louvain": comB["louvain"],
-                    "girvan_newman": comB.get("girvan_newman"),
-                    "degree_hist": dict(pd.Series(list(degB.values())).value_counts().sort_index()),
-                    "louvain_island_purity": purity(comB["louvain_sets"], islB)}
+
+    results["B"] = {
+        "stats": statsB,
+        "centrality": cenB,
+        "louvain": comB["louvain"],
+        "girvan_newman": comB.get("girvan_newman"),
+        "degree_hist": dict(pd.Series(list(degB.values())).value_counts().sort_index()),
+        "louvain_island_purity": purity(comB["louvain_sets"], islB),
+    }
     results["B"]["powerlaw"] = powerlaw_fit(list(degB.values()))
-    results["B"]["louvain_members_top"] = [[labB[n] for n in sorted(c)][:8] for c in sorted(comB["louvain_sets"], key=len, reverse=True)[:8]]
+    results["B"]["louvain_members_top"] = [
+        [labB[n] for n in sorted(c)][:8]
+        for c in sorted(comB["louvain_sets"], key=len, reverse=True)[:8]
+    ]
     results["B"]["cut_vertices"] = len(list(nx.articulation_points(GBu)))
     results["B"]["bridges"] = len(list(nx.bridges(GBu)))
 
     # ---------------- Layer C ----------------
     nC = pd.read_csv(PROC / "province_nodes.csv", dtype=str)
     eC = pd.read_csv(PROC / "province_edges.csv", dtype=str)
-    labC = {k: v.replace("Daerah Khusus Ibukota Jakarta", "DKI Jakarta").replace("Daerah Istimewa Yogyakarta", "DI Yogyakarta")
-            for k, v in zip(nC.id, nC.region_name)}
+    labC = {
+        k: v.replace("Daerah Khusus Ibukota Jakarta", "DKI Jakarta").replace(
+            "Daerah Istimewa Yogyakarta", "DI Yogyakarta"
+        )
+        for k, v in zip(nC.id, nC.region_name)
+    }
     islC = dict(zip(nC.id, nC.island_group))
     eC["v"] = pd.to_numeric(eC.trade_value)
     GC = nx.DiGraph()
@@ -254,15 +342,23 @@ def main():
         GC.add_edge(r.source, r.target, weight=float(r.v))
     GCu = GC.to_undirected()
     for u, v in GCu.edges():
-        GCu[u][v]["weight"] = (GC[u][v]["weight"] if GC.has_edge(u, v) else 0) + (GC[v][u]["weight"] if GC.has_edge(v, u) else 0)
+        GCu[u][v]["weight"] = (GC[u][v]["weight"] if GC.has_edge(u, v) else 0) + (
+            GC[v][u]["weight"] if GC.has_edge(v, u) else 0
+        )
     statsC = basic_stats(GC, GCu, "C")
     cenC, degC = centralities(GC, GCu, labC, weight="weight")
     comC = communities(GCu, weight="weight", gn=True)
-    results["C"] = {"stats": statsC, "centrality": cenC, "louvain": comC["louvain"],
-                    "girvan_newman": comC["girvan_newman"],
-                    "degree_hist": dict(pd.Series(list(degC.values())).value_counts().sort_index()),
-                    "louvain_island_purity": purity(comC["louvain_sets"], islC)}
-    results["C"]["louvain_members"] = [[labC[n] for n in sorted(c)] for c in sorted(comC["louvain_sets"], key=len, reverse=True)]
+    results["C"] = {
+        "stats": statsC,
+        "centrality": cenC,
+        "louvain": comC["louvain"],
+        "girvan_newman": comC["girvan_newman"],
+        "degree_hist": dict(pd.Series(list(degC.values())).value_counts().sort_index()),
+        "louvain_island_purity": purity(comC["louvain_sets"], islC),
+    }
+    results["C"]["louvain_members"] = [
+        [labC[n] for n in sorted(c)] for c in sorted(comC["louvain_sets"], key=len, reverse=True)
+    ]
     results["C"]["powerlaw"] = powerlaw_fit(list(degC.values()))
     # weighted-strength concentration
     str_in = dict(GC.in_degree(weight="weight"))
@@ -272,7 +368,9 @@ def main():
     # Gini of in-strength
     arr = np.sort(np.array(list(str_in.values())))
     n = len(arr)
-    results["C"]["gini_in_strength"] = float((2 * np.arange(1, n + 1) - n - 1).dot(arr) / (n * arr.sum()))
+    results["C"]["gini_in_strength"] = float(
+        (2 * np.arange(1, n + 1) - n - 1).dot(arr) / (n * arr.sum())
+    )
 
     # ---------------- Layer D summary ----------------
     nD = pd.read_csv(PROC / "multilevel_nodes.csv", dtype=str)
@@ -280,8 +378,13 @@ def main():
     GD = nx.Graph()
     GD.add_nodes_from(nD.id)
     GD.add_edges_from(zip(eD.source, eD.target))
-    results["D"] = {"nodes": GD.number_of_nodes(), "edges_records": int(len(eD)), "components": nx.number_connected_components(GD),
-                    "diameter": nx.diameter(GD), "layers": eD.layer.value_counts().to_dict()}
+    results["D"] = {
+        "nodes": GD.number_of_nodes(),
+        "edges_records": int(len(eD)),
+        "components": nx.number_connected_components(GD),
+        "diameter": nx.diameter(GD),
+        "layers": eD.layer.value_counts().to_dict(),
+    }
 
     # ---------------- Figures ----------------
     # 1. Degree distributions (log-log CCDF) for A, B, C
@@ -296,7 +399,8 @@ def main():
         ax.set_xlabel("derajat k (log)")
         ax.set_ylabel("P(K ≥ k) (log)")
         ax.grid(alpha=0.25, which="both")
-        from matplotlib.ticker import ScalarFormatter, NullFormatter
+        from matplotlib.ticker import NullFormatter, ScalarFormatter
+
         ax.xaxis.set_major_formatter(ScalarFormatter())
         ax.xaxis.set_minor_formatter(NullFormatter())
     fig.tight_layout()
@@ -312,39 +416,81 @@ def main():
         colors = node_color_map(comC["louvain_sets"])
         wts = np.array([GC[u][v]["weight"] for u, v in GC.edges()])
         ew = 0.25 + 2.2 * (np.log10(wts + 1) / np.log10(wts.max() + 1))
-        draw(GC, posC, colors, sizes, "Lapisan C: antarprovinsi 2024 (warna = komunitas Louvain, ukuran = degree)",
-             OUT / "fig_network_C.png", labels=labC, edge_w=list(ew), figsize=(6.6, 3.5), label_top=7)
+        draw(
+            GC,
+            posC,
+            colors,
+            sizes,
+            "Lapisan C: antarprovinsi 2024 (warna = komunitas Louvain, ukuran = degree)",
+            OUT / "fig_network_C.png",
+            labels=labC,
+            edge_w=list(ew),
+            figsize=(6.6, 3.5),
+            label_top=7,
+        )
     else:
         posC = nx.spring_layout(GCu, seed=SEED, weight="weight")
-        draw(GC, posC, node_color_map(comC["louvain_sets"]), [60 + 2500 * nx.degree_centrality(GCu)[n] for n in GC.nodes()],
-             "Lapisan C", OUT / "fig_network_C.png", labels=labC)
+        draw(
+            GC,
+            posC,
+            node_color_map(comC["louvain_sets"]),
+            [60 + 2500 * nx.degree_centrality(GCu)[n] for n in GC.nodes()],
+            "Lapisan C",
+            OUT / "fig_network_C.png",
+            labels=labC,
+        )
 
     # 3. Layer A map
     posA, xoff = {}, 0.0
     for comp in sorted(nx.connected_components(GAu), key=len, reverse=True):
         sub = GAu.subgraph(comp)
-        pc = nx.spring_layout(sub, seed=SEED, k=2.2 / math.sqrt(len(comp)), iterations=400, scale=1.0)
+        pc = nx.spring_layout(
+            sub, seed=SEED, k=2.2 / math.sqrt(len(comp)), iterations=400, scale=1.0
+        )
         for n_, (x_, y_) in pc.items():
             posA[n_] = (x_ + xoff, y_)
         xoff += 2.6
     if True:
         sizes = [60 + 1500 * nx.degree_centrality(GAu)[n] for n in GA.nodes()]
         colors = node_color_map(comA["louvain_sets"])
-        draw(GA, posA, colors, sizes, "Lapisan A: komoditas kab/kota (warna = komunitas Louvain, ukuran = degree)",
-             OUT / "fig_network_A.png", labels=labA, edge_w=[0.6 + 0.8 * GA[u][v]["weight"] for u, v in GA.edges()],
-             figsize=(6.6, 3.4), label_top=10)
+        draw(
+            GA,
+            posA,
+            colors,
+            sizes,
+            "Lapisan A: komoditas kab/kota (warna = komunitas Louvain, ukuran = degree)",
+            OUT / "fig_network_A.png",
+            labels=labA,
+            edge_w=[0.6 + 0.8 * GA[u][v]["weight"] for u, v in GA.edges()],
+            figsize=(6.6, 3.4),
+            label_top=10,
+        )
         # zoomed Java-only inset-free version for readability
     # 4. Layer B spring layout
     posB = nx.spring_layout(GBu, seed=SEED, k=0.35, iterations=200)
     isl_col = {g: PALETTE[i] for i, g in enumerate(sorted(set(islB.values())))}
     comcol = node_color_map(comB["louvain_sets"])
-    draw(GB, posB, comcol, [25 + 900 * nx.degree_centrality(GBu)[n] for n in GB.nodes()],
-         "Lapisan B: logistik 2023 (warna = komunitas Louvain, ukuran = degree)",
-         OUT / "fig_network_B.png", labels=labB, directed=False, figsize=(6.6, 4.0), label_top=10)
+    draw(
+        GB,
+        posB,
+        comcol,
+        [25 + 900 * nx.degree_centrality(GBu)[n] for n in GB.nodes()],
+        "Lapisan B: logistik 2023 (warna = komunitas Louvain, ukuran = degree)",
+        OUT / "fig_network_B.png",
+        labels=labB,
+        directed=False,
+        figsize=(6.6, 4.0),
+        label_top=10,
+    )
 
     # 5. Layer B geographic using node coordinates if gazetteer has them
     gz = ROOT / "data" / "processed" / "interim" / "port_gazetteer.csv"
-    results["meta"] = {"seed": SEED, "networkx": nx.__version__, "pandas": pd.__version__, "numpy": np.__version__}
+    results["meta"] = {
+        "seed": SEED,
+        "networkx": nx.__version__,
+        "pandas": pd.__version__,
+        "numpy": np.__version__,
+    }
 
     def conv(o):
         if isinstance(o, (np.integer,)):
@@ -355,7 +501,9 @@ def main():
             return list(o)
         raise TypeError(type(o))
 
-    (OUT / "results.json").write_text(json.dumps(results, default=conv, indent=1, ensure_ascii=False), encoding="utf-8")
+    (OUT / "results.json").write_text(
+        json.dumps(results, default=conv, indent=1, ensure_ascii=False), encoding="utf-8"
+    )
     for L in "ABC":
         rows = []
         for metric, lst in results[L]["centrality"].items():

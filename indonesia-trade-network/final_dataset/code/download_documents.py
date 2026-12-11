@@ -3,6 +3,7 @@
 Polite: one request at a time, retry with backoff, skip files that already exist
 (never downloads the same source twice). Writes data/raw/download_log.csv.
 """
+
 import csv
 import datetime as dt
 import hashlib
@@ -18,18 +19,62 @@ UA = {"User-Agent": "Mozilla/5.0 (academic research; interregional trade network
 
 # (source_id, filename, url)
 DOCUMENTS = [
-    ("S06_hubdat_pdda", "PDDA2016.pdf", "https://hubdat.kemenhub.go.id/media/documents/PDDA2016.pdf"),
-    ("S06_hubdat_pdda", "PDDA2017.pdf", "https://hubdat.kemenhub.go.id/media/documents/PDDA2017.pdf"),
-    ("S06_hubdat_pdda", "PDDA2022.pdf", "https://hubdat.kemenhub.go.id/media/documents/Perhubungan_Darat_Dalam_Angka_PDDA_Tahun_2022.pdf"),
-    ("S06_hubdat_pdda", "PDDA2023.pdf", "https://hubdat.kemenhub.go.id/media/documents/Perhubungan_Darat_Dalam_Angka_PDDA_Tahun_2023_TJUIbJQ.pdf"),
-    ("S07_permenhub_tollaut", "permenhub-no-pm-5-tahun-2024.pdf", "https://peraturan.go.id/files/permenhub-no-pm-5-tahun-2024.pdf"),
-    ("S08_tollaut_trayek", "SK_trayek_tollaut_TA2024.pdf", "https://ppid.kemendagri.go.id/storage/dokumen/9I7J7j271BCk2Bn3olm22IDwXTE6d30swLRlIx6h.pdf"),
-    ("S09_perintis_trayek", "SK_trayek_perintis_TA2023.pdf", "https://ppid.kemenhub.go.id/fileupload/informasi-berkala/20230512152206.SK_Jaringan_Trayek_Kapal_Perintis_Tahun_2023.pdf"),
-    ("S09_perintis_trayek", "KP_DJPL_693_2024_perintis_TA2025.pdf", "https://ppid.kemendagri.go.id/storage/dokumen/qhDRpPHGBemTunAVFAuX3rrlS8qMX2ko5YGFKNrQ.pdf"),
+    (
+        "S06_hubdat_pdda",
+        "PDDA2016.pdf",
+        "https://hubdat.kemenhub.go.id/media/documents/PDDA2016.pdf",
+    ),
+    (
+        "S06_hubdat_pdda",
+        "PDDA2017.pdf",
+        "https://hubdat.kemenhub.go.id/media/documents/PDDA2017.pdf",
+    ),
+    (
+        "S06_hubdat_pdda",
+        "PDDA2022.pdf",
+        "https://hubdat.kemenhub.go.id/media/documents/Perhubungan_Darat_Dalam_Angka_PDDA_Tahun_2022.pdf",
+    ),
+    (
+        "S06_hubdat_pdda",
+        "PDDA2023.pdf",
+        "https://hubdat.kemenhub.go.id/media/documents/Perhubungan_Darat_Dalam_Angka_PDDA_Tahun_2023_TJUIbJQ.pdf",
+    ),
+    (
+        "S07_permenhub_tollaut",
+        "permenhub-no-pm-5-tahun-2024.pdf",
+        "https://peraturan.go.id/files/permenhub-no-pm-5-tahun-2024.pdf",
+    ),
+    (
+        "S08_tollaut_trayek",
+        "SK_trayek_tollaut_TA2024.pdf",
+        "https://ppid.kemendagri.go.id/storage/dokumen/9I7J7j271BCk2Bn3olm22IDwXTE6d30swLRlIx6h.pdf",
+    ),
+    (
+        "S09_perintis_trayek",
+        "SK_trayek_perintis_TA2023.pdf",
+        "https://ppid.kemenhub.go.id/fileupload/informasi-berkala/20230512152206.SK_Jaringan_Trayek_Kapal_Perintis_Tahun_2023.pdf",
+    ),
+    (
+        "S09_perintis_trayek",
+        "KP_DJPL_693_2024_perintis_TA2025.pdf",
+        "https://ppid.kemendagri.go.id/storage/dokumen/qhDRpPHGBemTunAVFAuX3rrlS8qMX2ko5YGFKNrQ.pdf",
+    ),
     # image-only scan (no text layer), toll-sea TA2025; downloaded but not transcribed
-    ("S08_tollaut_trayek", "KP_DJPL_702_2024_tollaut_TA2025_scan.pdf", "https://ppid.kemendagri.go.id/storage/dokumen/9Wi9OZXIJ1mzvL61FGwmtFSVZddnHjhbvDLeIe6A.pdf"),
-    ("S10_barantin_pintu", "24KepDepKI6.pdf", "https://jdih.karantinaindonesia.go.id/storage/common/dokumen/24KepDepKI6.pdf"),
-    ("S00_kode_wilayah", "wilayah_kepmendagri_2025.sql", "https://raw.githubusercontent.com/cahyadsn/wilayah/master/db/wilayah.sql"),
+    (
+        "S08_tollaut_trayek",
+        "KP_DJPL_702_2024_tollaut_TA2025_scan.pdf",
+        "https://ppid.kemendagri.go.id/storage/dokumen/9Wi9OZXIJ1mzvL61FGwmtFSVZddnHjhbvDLeIe6A.pdf",
+    ),
+    (
+        "S10_barantin_pintu",
+        "24KepDepKI6.pdf",
+        "https://jdih.karantinaindonesia.go.id/storage/common/dokumen/24KepDepKI6.pdf",
+    ),
+    (
+        "S00_kode_wilayah",
+        "wilayah_kepmendagri_2025.sql",
+        "https://raw.githubusercontent.com/cahyadsn/wilayah/master/db/wilayah.sql",
+    ),
 ]
 
 
@@ -70,9 +115,21 @@ def main(extra=None):
             time.sleep(1.5)
             if st and dest.exists():
                 h = hashlib.sha256(dest.read_bytes()).hexdigest()
-                w.writerow([sid, f"{sid}/{fname}", url, st, h, dest.stat().st_size, dt.date.today().isoformat()])
+                w.writerow(
+                    [
+                        sid,
+                        f"{sid}/{fname}",
+                        url,
+                        st,
+                        h,
+                        dest.stat().st_size,
+                        dt.date.today().isoformat(),
+                    ]
+                )
             else:
-                w.writerow([sid, f"{sid}/{fname}", url, "FAILED", "", 0, dt.date.today().isoformat()])
+                w.writerow(
+                    [sid, f"{sid}/{fname}", url, "FAILED", "", 0, dt.date.today().isoformat()]
+                )
 
 
 if __name__ == "__main__":

@@ -9,6 +9,7 @@ Usage:
   python scripts/scrape_web.py surabaya
   python scripts/scrape_web.py narrative
 """
+
 import csv
 import datetime as dt
 import hashlib
@@ -22,6 +23,7 @@ from bs4 import BeautifulSoup
 
 try:
     import truststore
+
     truststore.inject_into_ssl()
 except Exception:  # noqa: BLE001
     pass
@@ -63,12 +65,23 @@ def scrape_surabaya():
             print("skip", out.name)
             continue
         meta = get(base + "package_show", params={"id": pkg}).json()["result"]
-        data = get(base + "datastore_search", params={"resource_id": rid, "limit": 1000}).json()["result"]
-        out.write_text(json.dumps({
-            "retrieval_date": TODAY,
-            "package_url": f"https://opendata.surabaya.go.id/dataset/{pkg}",
-            "api_url": f"{base}datastore_search?resource_id={rid}",
-            "package": meta, "datastore": data}, ensure_ascii=False, indent=1), encoding="utf-8")
+        data = get(base + "datastore_search", params={"resource_id": rid, "limit": 1000}).json()[
+            "result"
+        ]
+        out.write_text(
+            json.dumps(
+                {
+                    "retrieval_date": TODAY,
+                    "package_url": f"https://opendata.surabaya.go.id/dataset/{pkg}",
+                    "api_url": f"{base}datastore_search?resource_id={rid}",
+                    "package": meta,
+                    "datastore": data,
+                },
+                ensure_ascii=False,
+                indent=1,
+            ),
+            encoding="utf-8",
+        )
         print("saved", out.name, data["total"], "records")
         time.sleep(1)
 
@@ -78,7 +91,7 @@ def page_text(html):
     s = BeautifulSoup(html, "lxml")
     for t in s(["script", "style", "nav", "footer", "header", "noscript"]):
         t.decompose()
-    title = (s.title.get_text(strip=True) if s.title else "")
+    title = s.title.get_text(strip=True) if s.title else ""
     art = s.find("article") or s
     text = art.get_text(" ", strip=True)
     return title, text
@@ -91,7 +104,9 @@ def scrape_narrative():
     log = d / "fetch_log.csv"
     have = set()
     if log.exists():
-        have = {r["url"] for r in csv.DictReader(open(log, encoding="utf-8")) if r["status"] == "200"}
+        have = {
+            r["url"] for r in csv.DictReader(open(log, encoding="utf-8")) if r["status"] == "200"
+        }
     new = not log.exists()
     with open(log, "a", newline="", encoding="utf-8") as lf:
         w = csv.writer(lf)

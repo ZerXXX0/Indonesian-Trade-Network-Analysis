@@ -2,6 +2,7 @@
 
 Run after scripts/stage2_analysis.py:  python scripts/build_stage2_report.py
 """
+
 import html
 import json
 import shutil
@@ -29,9 +30,25 @@ def n(x, d=0):
 
 def table(header, rows, widths=None, cls="t", align=None):
     align = align or ["left"] * len(header)
-    th = "".join(f'<th width="{widths[i]}%" style="width:{widths[i]}%;text-align:{align[i]}">{E(h)}</th>' if widths else f"<th>{E(h)}</th>"
-                 for i, h in enumerate(header))
-    body = "".join("<tr>" + "".join((f'<td width="{widths[i]}%" style="width:{widths[i]}%;text-align:{align[i]}">{c}</td>' if widths else f'<td style="text-align:{align[i]}">{c}</td>') for i, c in enumerate(r)) + "</tr>" for r in rows)
+    th = "".join(
+        f'<th width="{widths[i]}%" style="width:{widths[i]}%;text-align:{align[i]}">{E(h)}</th>'
+        if widths
+        else f"<th>{E(h)}</th>"
+        for i, h in enumerate(header)
+    )
+    body = "".join(
+        "<tr>"
+        + "".join(
+            (
+                f'<td width="{widths[i]}%" style="width:{widths[i]}%;text-align:{align[i]}">{c}</td>'
+                if widths
+                else f'<td style="text-align:{align[i]}">{c}</td>'
+            )
+            for i, c in enumerate(r)
+        )
+        + "</tr>"
+        for r in rows
+    )
     return f'<table class="{cls}"><tr>{th}</tr>{body}</table>'
 
 
@@ -44,7 +61,12 @@ def top_table(layer, labelmap=None, metrics=("degree", "closeness", "betweenness
             nm, v = c[m][i]
             row.append(f"{E(nm)} ({n(v, 3)})")
         rows.append(row)
-    names = {"degree": "Degree", "closeness": "Closeness", "betweenness": "Betweenness", "eigenvector": "Eigenvector"}
+    names = {
+        "degree": "Degree",
+        "closeness": "Closeness",
+        "betweenness": "Betweenness",
+        "eigenvector": "Eigenvector",
+    }
     return table(["#"] + [names[m] for m in metrics], rows, widths=[5] + [23.75] * 4)
 
 
@@ -89,13 +111,22 @@ def fig(name, w, caption):
 
 
 def body(toc_pages):
-    toc_items = [("s1", "1. Pendahuluan"), ("s2", "2. Dataset mentah dan catatan proses pengumpulan"),
-                 ("s3", "3. Implementasi dan prapemrosesan data"), ("s4", "4. Deskripsi awal struktur jaringan"),
-                 ("s5", "5. Perhitungan metrik awal"), ("s6", "6. Visualisasi awal"),
-                 ("s7", "7. Draf datasheet"), ("s8", "8. Temuan awal dan catatan perbaikan"),
-                 ("s9", "9. Daftar pustaka"), ("s10", "Lampiran. Bukti pelaksanaan responsi dengan AsDos")]
-    toc = "".join(f'<tr><td style="border:0;font-size:12pt">{E(t)}</td><td style="border:0;text-align:right;font-size:12pt;width:8%">{toc_pages.get(i, "")}</td></tr>'
-                  for i, t in toc_items)
+    toc_items = [
+        ("s1", "1. Pendahuluan"),
+        ("s2", "2. Dataset mentah dan catatan proses pengumpulan"),
+        ("s3", "3. Implementasi dan prapemrosesan data"),
+        ("s4", "4. Deskripsi awal struktur jaringan"),
+        ("s5", "5. Perhitungan metrik awal"),
+        ("s6", "6. Visualisasi awal"),
+        ("s7", "7. Draf datasheet"),
+        ("s8", "8. Temuan awal dan catatan perbaikan"),
+        ("s9", "9. Daftar pustaka"),
+        ("s10", "Lampiran. Bukti pelaksanaan responsi dengan AsDos"),
+    ]
+    toc = "".join(
+        f'<tr><td style="border:0;font-size:12pt">{E(t)}</td><td style="border:0;text-align:right;font-size:12pt;width:8%">{toc_pages.get(i, "")}</td></tr>'
+        for i, t in toc_items
+    )
 
     parts = []
     # ---- cover ----
@@ -115,7 +146,7 @@ def body(toc_pages):
 """)
 
     # ---- 1 pendahuluan ----
-    parts.append(f"""
+    parts.append("""
 <h1 id="s1" style="page-break-before:always;margin-top:0">1. Pendahuluan</h1>
 <p>Laporan ini memenuhi butir isi draf Tahap 2: dataset mentah beserta catatan proses, hasil prapemrosesan, deskripsi struktur jaringan, metrik awal, visualisasi awal, draf datasheet, serta temuan awal dan catatan perbaikan. Proyek membangun jaringan perdagangan dan logistik antarwilayah Indonesia dari dokumen dan data terbuka yang belum berbentuk jaringan. Simpul adalah kabupaten/kota (atau provinsi pada lapisan agregat) menurut kode Kemendagri, dan sisi adalah arus barang atau jalur angkutan berarah yang dapat ditelusuri ke sumbernya (URL, halaman, dan kutipan).</p>
 <p>Data dibagi menjadi tiga lapisan yang disimpan terpisah karena sumber, satuan bobot, dan tingkat wilayahnya berbeda: <b>A</b> perdagangan komoditas kabupaten/kota (27 simpul, 57 sisi komoditas), <b>B</b> konektivitas logistik (137 simpul, 233 catatan jalur), dan <b>C</b> perdagangan antarprovinsi 2024 (38 simpul, 183 sisi), ditambah graf dua tingkat <b>D</b> yang menggabungkan A dan C (65 simpul, 267 sisi). Semua angka dalam laporan ini dihitung ulang oleh <i>script</i> <font face="Courier">scripts/stage2_analysis.py</font> dari berkas di <font face="Courier">data/processed/</font>.</p>
@@ -126,46 +157,133 @@ def body(toc_pages):
     inv = pd.read_csv(PROC / "source_inventory.csv", dtype=str)
     raw_rows = [
         ["S00", "Kode wilayah Kemendagri 2025 (514 kab/kota)", "CSV, 1 berkas", "Acuan simpul"],
-        ["S01", "Open Data Surabaya (API CKAN): asal komoditas pangan", "JSON, 2 berkas", "Sisi lapisan A (tabel)"],
-        ["S11", "Berita resmi Bapanas, Karantina, Kementan, Pemda", f"HTML+teks, {len(list((RAW/'narrative').glob('*.html')))} halaman tersimpan", "Sisi lapisan A (naratif)"],
-        ["S06", "<i>Perhubungan Darat Dalam Angka</i> (PDDA, 4 edisi)", "PDF, 4 berkas (±30 MB)", "Lapisan B (penyeberangan)"],
+        [
+            "S01",
+            "Open Data Surabaya (API CKAN): asal komoditas pangan",
+            "JSON, 2 berkas",
+            "Sisi lapisan A (tabel)",
+        ],
+        [
+            "S11",
+            "Berita resmi Bapanas, Karantina, Kementan, Pemda",
+            f"HTML+teks, {len(list((RAW / 'narrative').glob('*.html')))} halaman tersimpan",
+            "Sisi lapisan A (naratif)",
+        ],
+        [
+            "S06",
+            "<i>Perhubungan Darat Dalam Angka</i> (PDDA, 4 edisi)",
+            "PDF, 4 berkas (±30 MB)",
+            "Lapisan B (penyeberangan)",
+        ],
         ["S09", "SK Dirjen Hubla trayek perintis TA 2023", "PDF, 1 berkas", "Lapisan B (perintis)"],
-        ["S12", "OpenStreetMap Nominatim (geocoding pelabuhan)", "JSON <i>cache</i> (±1.700 kueri)", "Pemetaan pelabuhan"],
-        ["S21", "BPS <i>Perdagangan Antarwilayah Indonesia 2024</i>", "PDF 24 MB; 76 halaman peta dirender", "Lapisan C"],
+        [
+            "S12",
+            "OpenStreetMap Nominatim (geocoding pelabuhan)",
+            "JSON <i>cache</i> (±1.700 kueri)",
+            "Pemetaan pelabuhan",
+        ],
+        [
+            "S21",
+            "BPS <i>Perdagangan Antarwilayah Indonesia 2024</i>",
+            "PDF 24 MB; 76 halaman peta dirender",
+            "Lapisan C",
+        ],
     ]
     cons = [
-        ["Portal ATTN Barang Kemenhub tidak aktif", "Tidak ada matriks asal–tujuan kab/kota nasional", "Direkomendasikan permohonan PPID"],
-        ["Data sertifikat karantina tidak publik", "Tidak dapat dipakai", "Dicatat di <i>source inventory</i>"],
-        ["Situs BPS provinsi dan BPS SIG: tantangan anti-bot", "Tidak diakses otomatis", "Memakai PDF nasional dari salinan manual"],
-        ["JDIH Barantin HTTP 403; PPID Kemendagri TLS bermasalah", "Sumber dilewati", "Pembatasan dihormati, tidak dibobol"],
-        ["Lapisan teks PDF BPS tidak terbaca", "Nilai mitra dagang tidak dapat diekstrak otomatis", "Halaman dirender, ditranskripsi visual (VLM), validasi silang dua sisi"],
-        ["Kesalahan dalam publikasi BPS (kotak Sulawesi Tengah identik dengan Kalimantan Utara; kolom Lampiran 3 teracak)", "Lima catatan dikeluarkan", "Dipindahkan ke <font face=\"Courier\">province_review.csv</font>"],
-        ["Pembatasan laju Nominatim (HTTP 503)", "Kueri tertunda", "Jeda 60 detik, <i>cache</i>, ≤ 1 permintaan/detik"],
+        [
+            "Portal ATTN Barang Kemenhub tidak aktif",
+            "Tidak ada matriks asal–tujuan kab/kota nasional",
+            "Direkomendasikan permohonan PPID",
+        ],
+        [
+            "Data sertifikat karantina tidak publik",
+            "Tidak dapat dipakai",
+            "Dicatat di <i>source inventory</i>",
+        ],
+        [
+            "Situs BPS provinsi dan BPS SIG: tantangan anti-bot",
+            "Tidak diakses otomatis",
+            "Memakai PDF nasional dari salinan manual",
+        ],
+        [
+            "JDIH Barantin HTTP 403; PPID Kemendagri TLS bermasalah",
+            "Sumber dilewati",
+            "Pembatasan dihormati, tidak dibobol",
+        ],
+        [
+            "Lapisan teks PDF BPS tidak terbaca",
+            "Nilai mitra dagang tidak dapat diekstrak otomatis",
+            "Halaman dirender, ditranskripsi visual (VLM), validasi silang dua sisi",
+        ],
+        [
+            "Kesalahan dalam publikasi BPS (kotak Sulawesi Tengah identik dengan Kalimantan Utara; kolom Lampiran 3 teracak)",
+            "Lima catatan dikeluarkan",
+            'Dipindahkan ke <font face="Courier">province_review.csv</font>',
+        ],
+        [
+            "Pembatasan laju Nominatim (HTTP 503)",
+            "Kueri tertunda",
+            "Jeda 60 detik, <i>cache</i>, ≤ 1 permintaan/detik",
+        ],
     ]
     parts.append(f"""
-{H('s2', '2. Dataset mentah dan catatan proses pengumpulan')}
+{H("s2", "2. Dataset mentah dan catatan proses pengumpulan")}
 <p>Pengumpulan dilakukan pada 12–15 November 2026 dengan <i>pipeline</i> Python yang dapat dijalankan ulang (<font face="Courier">scripts/run_all.py</font>). Seluruh berkas mentah disimpan di <font face="Courier">data/raw/</font> dan tidak diubah setelah diunduh. Setiap pengambilan tercatat dalam log mesin: <font face="Courier">data/raw/download_log.csv</font> ({len(dl)} percobaan unduh dokumen, {dl_ok} berhasil dengan status HTTP 200, total ±{n(dl_mb)} MB, dengan SHA-256) dan <font face="Courier">data/raw/narrative/fetch_log.csv</font> ({len(fl)} percobaan pengambilan halaman berita). Penemuan sumber dilakukan lewat pencarian web dan penyisiran 51 portal CKAN dengan 13 kata kunci (1.313 hasil), menghasilkan inventaris 24 sumber (<font face="Courier">source_inventory.csv</font>).</p>
 <p class="tcap">Tabel 1. Dataset mentah yang digunakan</p>
-{table(['ID', 'Sumber', 'Bentuk di data/raw', 'Peran'], raw_rows, widths=[7, 43, 28, 22])}
+{table(["ID", "Sumber", "Bentuk di data/raw", "Peran"], raw_rows, widths=[7, 43, 28, 22])}
 <p class="tcap">Tabel 2. Kendala pengumpulan dan penanganannya</p>
-{table(['Kendala', 'Dampak', 'Penanganan'], cons, widths=[40, 28, 32])}
+{table(["Kendala", "Dampak", "Penanganan"], cons, widths=[40, 28, 32])}
 <p>Etika pengambilan data: hanya informasi publik yang diambil, laju permintaan dibatasi, hasil di-<i>cache</i> agar situs yang sama tidak diakses berulang, dan tidak ada CAPTCHA, autentikasi, atau pembatasan yang dilewati. Data bersifat wilayah administratif, sehingga tidak memuat data pribadi.</p>
 """)
 
     # ---- 3 preprocessing ----
     parts.append(f"""
-{H('s3', '3. Implementasi dan prapemrosesan data')}
+{H("s3", "3. Implementasi dan prapemrosesan data")}
 <p>Prapemrosesan dilakukan oleh skrip pada <font face="Courier">scripts/</font> dan dijalankan berurutan oleh <font face="Courier">run_all.py</font>. Tabel 3 meringkas tahapan, sedangkan butir-butir di bawahnya menjelaskan tiga hal yang diminta: pembersihan, penyatuan entitas, dan pembentukan <i>edge list</i>.</p>
 <p class="tcap">Tabel 3. Tahapan prapemrosesan</p>
-{table(['Tahap', 'Skrip', 'Hasil'], [
-    ['Ekstraksi tabel dan teks', '<font face="Courier">extract_tables.py</font>, <font face="Courier">scrape_web.py</font>', 'Baris asal–tujuan Surabaya; ruas penyeberangan dan perintis; teks berita'],
-    ['Ekstraksi klaim naratif', '<font face="Courier">extract_trade_flows.py</font>', 'Klaim diekstrak dengan bantuan LLM, diterima hanya jika kutipan ditemukan kata per kata pada halaman tersimpan'],
-    ['Ekstraksi visual peta BPS', '<font face="Courier">render_paw_pages.py</font>, <font face="Courier">extract_paw_province.py</font>', '227 nilai mitra dari 76 halaman peta'],
-    ['Penyatuan entitas wilayah', '<font face="Courier">normalize_regions.py</font>', 'Nama wilayah → kode Kemendagri 4 digit; pelabuhan → kab/kota'],
-    ['Normalisasi komoditas', '<font face="Courier">normalize_commodities.py</font>', 'Nama komoditas → kode HS 2022 (14 kode di lapisan A)'],
-    ['Deduplikasi', '<font face="Courier">deduplicate.py</font>', 'Laporan ganda untuk (asal, tujuan, komoditas, tahun) yang sama digabung'],
-    ['Validasi dan ekspor', '<font face="Courier">validate.py</font>, <font face="Courier">export_dataset.py</font>', '172 pemeriksaan lulus; CSV, GEXF, GraphML'],
-], widths=[24, 33, 43])}
+{
+        table(
+            ["Tahap", "Skrip", "Hasil"],
+            [
+                [
+                    "Ekstraksi tabel dan teks",
+                    '<font face="Courier">extract_tables.py</font>, <font face="Courier">scrape_web.py</font>',
+                    "Baris asal–tujuan Surabaya; ruas penyeberangan dan perintis; teks berita",
+                ],
+                [
+                    "Ekstraksi klaim naratif",
+                    '<font face="Courier">extract_trade_flows.py</font>',
+                    "Klaim diekstrak dengan bantuan LLM, diterima hanya jika kutipan ditemukan kata per kata pada halaman tersimpan",
+                ],
+                [
+                    "Ekstraksi visual peta BPS",
+                    '<font face="Courier">render_paw_pages.py</font>, <font face="Courier">extract_paw_province.py</font>',
+                    "227 nilai mitra dari 76 halaman peta",
+                ],
+                [
+                    "Penyatuan entitas wilayah",
+                    '<font face="Courier">normalize_regions.py</font>',
+                    "Nama wilayah → kode Kemendagri 4 digit; pelabuhan → kab/kota",
+                ],
+                [
+                    "Normalisasi komoditas",
+                    '<font face="Courier">normalize_commodities.py</font>',
+                    "Nama komoditas → kode HS 2022 (14 kode di lapisan A)",
+                ],
+                [
+                    "Deduplikasi",
+                    '<font face="Courier">deduplicate.py</font>',
+                    "Laporan ganda untuk (asal, tujuan, komoditas, tahun) yang sama digabung",
+                ],
+                [
+                    "Validasi dan ekspor",
+                    '<font face="Courier">validate.py</font>, <font face="Courier">export_dataset.py</font>',
+                    "172 pemeriksaan lulus; CSV, GEXF, GraphML",
+                ],
+            ],
+            widths=[24, 33, 43],
+        )
+    }
 <h2>3.1 Pembersihan</h2>
 <ul>
 <li>Data produksi, konsumsi, stok, dan rencana pengiriman ("akan didistribusikan") tidak diubah menjadi aliran perdagangan.</li>
@@ -183,41 +301,127 @@ def body(toc_pages):
 <h2>3.3 Pembentukan <i>edge list</i></h2>
 <p>Hasilnya berupa daftar sisi (<i>edge list</i>) per lapisan, bukan matriks ketetanggaan (matriks dapat diturunkan dengan NetworkX). Seluruh sisi memiliki bukti pada <font face="Courier">edge_evidence.csv</font> (URL, penerbit, kutipan, tanggal akses). Tabel 4 menunjukkan jumlah catatan pada setiap tahap penyaringan.</p>
 <p class="tcap">Tabel 4. Arus data dari kandidat ke sisi akhir</p>
-{table(['Lapisan', 'Dikeluarkan ke berkas tinjauan', 'Sisi akhir'], [
-    ['A: perdagangan kab/kota', '64 catatan (nama ambigu, rencana pengiriman, asal impor, dan lain-lain)', '57'],
-    ['B: logistik', '2.029 ruas (pelabuhan belum teridentifikasi atau jarak tidak konsisten)', '233 (80 penyeberangan, 153 ruas perintis berarah)'],
-    ['C: antarprovinsi', '5 catatan (dugaan kesalahan publikasi, konflik cermin) dari 227 nilai mitra tercetak', '183'],
-], widths=[24, 50, 26])}
+{
+        table(
+            ["Lapisan", "Dikeluarkan ke berkas tinjauan", "Sisi akhir"],
+            [
+                [
+                    "A: perdagangan kab/kota",
+                    "64 catatan (nama ambigu, rencana pengiriman, asal impor, dan lain-lain)",
+                    "57",
+                ],
+                [
+                    "B: logistik",
+                    "2.029 ruas (pelabuhan belum teridentifikasi atau jarak tidak konsisten)",
+                    "233 (80 penyeberangan, 153 ruas perintis berarah)",
+                ],
+                [
+                    "C: antarprovinsi",
+                    "5 catatan (dugaan kesalahan publikasi, konflik cermin) dari 227 nilai mitra tercetak",
+                    "183",
+                ],
+            ],
+            widths=[24, 50, 26],
+        )
+    }
 <p class="note">Total catatan pada <font face="Courier">extraction_review.csv</font> = 2.093 (64 perdagangan + 2.029 logistik); catatan lapisan C ada pada <font face="Courier">province_review.csv</font>.</p>
 <p><b>Keputusan pemodelan lapisan A.</b> Satu sisi lapisan A adalah satu pasangan asal–tujuan untuk satu komoditas dan satu tahun, sehingga lapisan ini adalah <i>multigraph</i>: 57 sisi, tetapi hanya 25 pasangan asal–tujuan berbeda. Untuk metrik struktural (<i>degree</i>, sentralitas, komunitas), sisi paralel diringkas menjadi satu sisi per pasangan dengan bobot jumlah komoditas. Pada lapisan B, ruas penyeberangan (tak berarah) diperlakukan sebagai dua busur berlawanan sehingga 233 catatan menjadi 269 busur; proyeksi tak berarah memiliki 143 pasangan simpul. Pada lapisan C, 183 busur berarah berbobot nilai transaksi (Rp miliar).</p>
 """)
 
     # ---- 4 structure ----
-    def fm(x, d=4): return n(x, d)
+    def fm(x, d=4):
+        return n(x, d)
+
     rowsS = [
-        ["Jumlah simpul", n(sa['nodes']), n(sb['nodes']), n(sc['nodes']), n(d_['nodes'])],
-        ["Jumlah sisi (catatan asli)", f"{sa['multigraph_edges']} (komoditas)", f"{sb['edge_records']} (jalur)", "183", f"{d_['edges_records']}"],
-        ["Pasangan simpul berarah / tak berarah", f"{sa['edges_directed_pairs']} / {sa['edges_undirected_pairs']}", f"{sb['edges_directed_pairs']} / {sb['edges_undirected_pairs']}", f"{sc['edges_directed_pairs']} / {sc['edges_undirected_pairs']}", "–"],
-        ["<i>Density</i> (berarah)", fm(sa['density_directed']), fm(sb['density_directed']), fm(sc['density_directed']), "–"],
-        ["<i>Density</i> (tak berarah)", fm(sa['density_undirected']), fm(sb['density_undirected']), fm(sc['density_undirected']), "–"],
-        ["Komponen terhubung (lemah)", str(sa['components']), str(sb['components']), str(sc['components']), str(d_['components'])],
-        ["Ukuran komponen terbesar", f"{sa['giant_nodes']} ({n(100*sa['giant_share'],1)}%)", f"{sb['giant_nodes']} ({n(100*sb['giant_share'],1)}%)", f"{sc['giant_nodes']} (100%)", "65 (100%)"],
-        ["Diameter (komponen terbesar)", str(sa['diameter_giant']), str(sb['diameter_giant']), str(sc['diameter_giant']), str(d_['diameter'])],
-        ["Rata-rata panjang jalur (komp. terbesar)", n(sa['avg_path_giant'], 2), n(sb['avg_path_giant'], 2), n(sc['avg_path_giant'], 2), "–"],
-        ["Rata-rata <i>clustering coefficient</i>", n(sa['avg_clustering'], 3), n(sb['avg_clustering'], 3), n(sc['avg_clustering'], 3), "–"],
-        ["<i>Transitivity</i>", n(sa['transitivity'], 3), n(sb['transitivity'], 3), n(sc['transitivity'], 3), "–"],
-        ["Resiprositas", n(sa['reciprocity'], 3), n(sb['reciprocity'], 3), n(sc['reciprocity'], 3), "–"],
+        ["Jumlah simpul", n(sa["nodes"]), n(sb["nodes"]), n(sc["nodes"]), n(d_["nodes"])],
+        [
+            "Jumlah sisi (catatan asli)",
+            f"{sa['multigraph_edges']} (komoditas)",
+            f"{sb['edge_records']} (jalur)",
+            "183",
+            f"{d_['edges_records']}",
+        ],
+        [
+            "Pasangan simpul berarah / tak berarah",
+            f"{sa['edges_directed_pairs']} / {sa['edges_undirected_pairs']}",
+            f"{sb['edges_directed_pairs']} / {sb['edges_undirected_pairs']}",
+            f"{sc['edges_directed_pairs']} / {sc['edges_undirected_pairs']}",
+            "–",
+        ],
+        [
+            "<i>Density</i> (berarah)",
+            fm(sa["density_directed"]),
+            fm(sb["density_directed"]),
+            fm(sc["density_directed"]),
+            "–",
+        ],
+        [
+            "<i>Density</i> (tak berarah)",
+            fm(sa["density_undirected"]),
+            fm(sb["density_undirected"]),
+            fm(sc["density_undirected"]),
+            "–",
+        ],
+        [
+            "Komponen terhubung (lemah)",
+            str(sa["components"]),
+            str(sb["components"]),
+            str(sc["components"]),
+            str(d_["components"]),
+        ],
+        [
+            "Ukuran komponen terbesar",
+            f"{sa['giant_nodes']} ({n(100 * sa['giant_share'], 1)}%)",
+            f"{sb['giant_nodes']} ({n(100 * sb['giant_share'], 1)}%)",
+            f"{sc['giant_nodes']} (100%)",
+            "65 (100%)",
+        ],
+        [
+            "Diameter (komponen terbesar)",
+            str(sa["diameter_giant"]),
+            str(sb["diameter_giant"]),
+            str(sc["diameter_giant"]),
+            str(d_["diameter"]),
+        ],
+        [
+            "Rata-rata panjang jalur (komp. terbesar)",
+            n(sa["avg_path_giant"], 2),
+            n(sb["avg_path_giant"], 2),
+            n(sc["avg_path_giant"], 2),
+            "–",
+        ],
+        [
+            "Rata-rata <i>clustering coefficient</i>",
+            n(sa["avg_clustering"], 3),
+            n(sb["avg_clustering"], 3),
+            n(sc["avg_clustering"], 3),
+            "–",
+        ],
+        [
+            "<i>Transitivity</i>",
+            n(sa["transitivity"], 3),
+            n(sb["transitivity"], 3),
+            n(sc["transitivity"], 3),
+            "–",
+        ],
+        [
+            "Resiprositas",
+            n(sa["reciprocity"], 3),
+            n(sb["reciprocity"], 3),
+            n(sc["reciprocity"], 3),
+            "–",
+        ],
         ["Periode data", "2016–2026 (campuran)", "2023", "2024", "campuran"],
     ]
     parts.append(f"""
-{H('s4', '4. Deskripsi awal struktur jaringan')}
-<p>Statistik dasar pada Tabel 5 dihitung dengan NetworkX {R['meta']['networkx']}. Diameter dan rata-rata panjang jalur dihitung pada komponen terbesar proyeksi tak berarah (tanpa bobot), karena ketiga lapisan tidak terhubung secara penuh kecuali C dan D.</p>
+{H("s4", "4. Deskripsi awal struktur jaringan")}
+<p>Statistik dasar pada Tabel 5 dihitung dengan NetworkX {R["meta"]["networkx"]}. Diameter dan rata-rata panjang jalur dihitung pada komponen terbesar proyeksi tak berarah (tanpa bobot), karena ketiga lapisan tidak terhubung secara penuh kecuali C dan D.</p>
 <p class="tcap">Tabel 5. Statistik dasar jaringan</p>
-{table(['Ukuran', 'A: perdagangan kab/kota', 'B: logistik', 'C: antarprovinsi', 'D: dua tingkat'], rowsS, widths=[32, 20, 16, 16, 16], align=['left', 'right', 'right', 'right', 'right'])}
+{table(["Ukuran", "A: perdagangan kab/kota", "B: logistik", "C: antarprovinsi", "D: dua tingkat"], rowsS, widths=[32, 20, 16, 16, 16], align=["left", "right", "right", "right", "right"])}
 <p><b>Interpretasi.</b></p>
 <ul>
 <li><b>A</b> adalah kumpulan tiga komponen berbentuk bintang (<i>hub-and-spoke</i>): pemasok ke Jakarta Timur dan Surabaya (kedua hub tersambung lewat Lumajang dan Banyuwangi, sehingga satu komponen berisi 21 simpul), Manado ke tiga kepulauan Sulawesi Utara, dan Makassar ke Tanah Bumbu. <i>Clustering</i> bernilai 0 karena tidak ada segitiga: pemasok tidak saling berdagang dalam data. Resiprositas 0 karena setiap arus tercatat satu arah.</li>
-<li><b>B</b> jarang (<i>density</i> 0,015) dan hampir berbentuk pohon: 16 komponen, komponen terbesar hanya 64 dari 137 simpul, diameter 18, serta {R['B']['cut_vertices']} titik artikulasi dan {R['B']['bridges']} jembatan dari 143 pasangan simpul. Resiprositas tinggi (0,937) wajar, karena penyeberangan dua arah dan hampir semua trayek perintis memiliki pasangan balik.</li>
+<li><b>B</b> jarang (<i>density</i> 0,015) dan hampir berbentuk pohon: 16 komponen, komponen terbesar hanya 64 dari 137 simpul, diameter 18, serta {R["B"]["cut_vertices"]} titik artikulasi dan {R["B"]["bridges"]} jembatan dari 143 pasangan simpul. Resiprositas tinggi (0,937) wajar, karena penyeberangan dua arah dan hampir semua trayek perintis memiliki pasangan balik.</li>
 <li><b>C</b> padat dan kecil-dunia: terhubung penuh, diameter 3, rata-rata jalur 1,89, <i>clustering</i> 0,521, resiprositas 0,557. Kepadatan ini sebagian dibentuk oleh desain data: setiap provinsi hanya melaporkan tiga mitra penjualan dan tiga mitra pembelian terbesar.</li>
 <li><b>D</b> terhubung penuh (satu komponen) karena sisi <font face="Courier">part_of</font> menyambungkan tiga komponen kab/kota ke provinsi masing-masing; diameter 4.</li>
 </ul>
@@ -227,44 +431,56 @@ def body(toc_pages):
     def lv(L):
         x = R[L]["louvain"]
         return x
+
     com_rows = []
-    for L, nm in (("A", "A: perdagangan kab/kota"), ("B", "B: logistik"), ("C", "C: antarprovinsi")):
+    for L, nm in (
+        ("A", "A: perdagangan kab/kota"),
+        ("B", "B: logistik"),
+        ("C", "C: antarprovinsi"),
+    ):
         x = R[L]["louvain"]
         g = R[L].get("girvan_newman")
-        com_rows.append([nm, str(x["n"]), n(x["modularity"], 3), f"{n(x['modularity_seed_mean'],3)} ± {n(x['modularity_seed_sd'],3)}",
-                         (f"{g['n']} / {n(g['modularity'],3)}" if g else "–"),
-                         ", ".join(str(s) for s in x["sizes"][:6]) + (" ..." if len(x["sizes"]) > 6 else "")])
+        com_rows.append(
+            [
+                nm,
+                str(x["n"]),
+                n(x["modularity"], 3),
+                f"{n(x['modularity_seed_mean'], 3)} ± {n(x['modularity_seed_sd'], 3)}",
+                (f"{g['n']} / {n(g['modularity'], 3)}" if g else "–"),
+                ", ".join(str(s) for s in x["sizes"][:6]) + (" ..." if len(x["sizes"]) > 6 else ""),
+            ]
+        )
     pr_rows = []
     for L in "ABC":
         pr = R[L]["centrality"]["pagerank"][:5]
-        pr_rows.append([L, "; ".join(f"{E(nm)} ({n(v,3)})" for nm, v in pr)])
+        pr_rows.append([L, "; ".join(f"{E(nm)} ({n(v, 3)})" for nm, v in pr)])
     pl_rows = []
     for L, nm in (("B", "B: logistik"), ("C", "C: antarprovinsi")):
         pl = R[L]["powerlaw"]
         dmax = max(int(k) for k in R[L]["degree_hist"].keys())
         pl_rows.append([nm, str(dmax), n(pl[0], 2), str(pl[1]), str(pl[2]), n(pl[3], 3)])
     parts.append(f"""
-{H('s5', '5. Perhitungan metrik awal')}
+{H("s5", "5. Perhitungan metrik awal")}
 <p><b>Cara menghitung.</b> <i>Degree</i> adalah <i>degree centrality</i> pada proyeksi tak berarah (pasangan simpul, bobot diabaikan). <i>Closeness</i> memakai bentuk Wasserman–Faust yang aman untuk graf tidak terhubung. <i>Betweenness</i> dinormalisasi. <i>Eigenvector</i> dihitung pada proyeksi tak berarah. <i>PageRank</i> dihitung pada graf berarah berbobot (faktor redaman 0,85, implementasi iterasi pangkat sendiri karena SciPy tidak dipasang). Komunitas dideteksi dengan Louvain (<i>seed</i> 42, resolusi 1,0, bobot bila ada) pada proyeksi tak berarah; Girvan–Newman dipakai sebagai pembanding dengan pencarian hingga 20 komunitas.</p>
 <h2>5.1 Sepuluh simpul teratas</h2>
 <p class="tcap">Tabel 6. Lapisan A: perdagangan komoditas kabupaten/kota (27 simpul)</p>
-{top_table('A')}
+{top_table("A")}
 <p class="tcap">Tabel 7. Lapisan B: konektivitas logistik (137 simpul)</p>
-{top_table('B')}
+{top_table("B")}
 <p class="tcap">Tabel 8. Lapisan C: perdagangan antarprovinsi 2024 (38 simpul)</p>
-{top_table('C')}
+{top_table("C")}
 <p class="tcap">Tabel 9. PageRank (lima teratas, graf berarah berbobot)</p>
-{table(['Lapisan', 'Simpul teratas (nilai PageRank)'], pr_rows, widths=[10, 90])}
+{table(["Lapisan", "Simpul teratas (nilai PageRank)"], pr_rows, widths=[10, 90])}
 <p>Daftar lengkap sepuluh simpul teratas untuk <i>degree</i> masuk dan keluar, serta <i>strength</i> (lapisan A dan C), tersimpan di <font face="Courier">reports/stage2/layer_[A|B|C]_top10.csv</font>.</p>
 <p><b>Interpretasi.</b></p>
 <ul>
 <li><b>A:</b> Jakarta Timur (Pasar Induk Kramat Jati) dan Surabaya memimpin semua ukuran. Ini sebagian besar cerminan cara data dikumpulkan: tabel Surabaya dan berita pasokan Jakarta adalah sumber terbuka yang tersedia, sehingga kedua kota tampak sebagai hub. Lumajang dan Banyuwangi memiliki <i>betweenness</i> tinggi hanya karena menjadi penyambung dua hub (pemasok keduanya).</li>
 <li><b>B:</b> Titik <i>degree</i> tertinggi hanya 6 (Bintan dan Kepulauan Selayar), jauh dari sifat hub besar. <i>Betweenness</i> tertinggi (Banggai Laut, Muna, Kepulauan Sula, Selayar, Bau-Bau) menunjukkan koridor laut Sulawesi–Maluku Utara sebagai penyambung wilayah. <i>Eigenvector</i> memuncak di gugus Kepulauan Riau (Bintan, Tanjung Pinang, Natuna), karena pada graf tidak terhubung vektor eigen terkonsentrasi pada gugus yang paling padat, sehingga ukuran ini kurang informatif untuk B.</li>
-<li><b>C:</b> DKI Jakarta (<i>degree</i> 0,865, <i>betweenness</i> 0,461) dan Jawa Timur adalah hub utama. Berdasarkan bobot, penerima terbesar adalah Jawa Barat (Rp248,0 triliun), DKI Jakarta (Rp235,9 triliun), dan Jawa Timur (Rp211,3 triliun). Pengirim terbesar adalah DKI Jakarta (Rp422,5 triliun), Sumatera Utara (Rp205,5 triliun), dan Banten (Rp132,9 triliun). Tiga penerima teratas menyerap {n(100*R['C']['top3_in_share'],1)}% dari total nilai sisi, dan koefisien Gini <i>in-strength</i> {n(R['C']['gini_in_strength'],2)} menunjukkan konsentrasi tinggi. Total Rp{n(R['C']['total_value_idr_bn']/1000,0)} triliun adalah jumlah sisi yang tercetak (tiga mitra teratas), bukan total perdagangan nasional.</li>
+<li><b>C:</b> DKI Jakarta (<i>degree</i> 0,865, <i>betweenness</i> 0,461) dan Jawa Timur adalah hub utama. Berdasarkan bobot, penerima terbesar adalah Jawa Barat (Rp248,0 triliun), DKI Jakarta (Rp235,9 triliun), dan Jawa Timur (Rp211,3 triliun). Pengirim terbesar adalah DKI Jakarta (Rp422,5 triliun), Sumatera Utara (Rp205,5 triliun), dan Banten (Rp132,9 triliun). Tiga penerima teratas menyerap {n(100 * R["C"]["top3_in_share"], 1)}% dari total nilai sisi, dan koefisien Gini <i>in-strength</i> {n(R["C"]["gini_in_strength"], 2)} menunjukkan konsentrasi tinggi. Total Rp{n(R["C"]["total_value_idr_bn"] / 1000, 0)} triliun adalah jumlah sisi yang tercetak (tiga mitra teratas), bukan total perdagangan nasional.</li>
 </ul>
 <h2>5.2 Deteksi komunitas</h2>
 <p class="tcap">Tabel 10. Louvain dan Girvan–Newman</p>
-{table(['Lapisan', 'Komunitas Louvain', 'Modularity', 'Rerata ± SD, 20 seed', 'GN: komunitas / modularity', 'Ukuran komunitas (terbesar)'], com_rows, widths=[19, 11, 11, 20, 18, 21])}
+{table(["Lapisan", "Komunitas Louvain", "Modularity", "Rerata ± SD, 20 seed", "GN: komunitas / modularity", "Ukuran komunitas (terbesar)"], com_rows, widths=[19, 11, 11, 20, 18, 21])}
 <ul>
 <li><b>A:</b> modularity 0,674 dengan empat komunitas. Girvan–Newman memberi partisi identik. Komunitas ini pada dasarnya mengikuti struktur komponen dan pemisahan dua lingkungan pasok (Jakarta Timur: 11 simpul; Surabaya: 10 simpul), sehingga bukan temuan struktur yang kuat.</li>
 <li><b>B:</b> 20 komunitas, modularity 0,869 (stabil, SD 0,002); Girvan–Newman dengan batas 20 komunitas memberi nilai hampir sama (0,869). Kemurnian pulau 76,6%: sebagian besar komunitas berada di satu kelompok pulau, tetapi pemisahan mengikuti koridor pelayaran, bukan batas pulau semata.</li>
@@ -272,25 +488,25 @@ def body(toc_pages):
 </ul>
 <h2>5.3 Distribusi derajat dan pola <i>scale-free</i></h2>
 <p>Gambar 1 menampilkan distribusi derajat kumulatif komplementer (CCDF) pada skala log–log. Tabel 11 memuat penyesuaian hukum pangkat (estimasi kemungkinan maksimum diskret dengan pemilihan <i>x</i><sub>min</sub> berdasarkan jarak Kolmogorov–Smirnov).</p>
-{fig('fig_degree.png', 420, 'Gambar 1. Distribusi derajat (CCDF, skala log–log) pada lapisan A, B, dan C.')}
+{fig("fig_degree.png", 420, "Gambar 1. Distribusi derajat (CCDF, skala log–log) pada lapisan A, B, dan C.")}
 <p class="tcap">Tabel 11. Penyesuaian hukum pangkat (proyeksi tak berarah)</p>
-{table(['Lapisan', 'Derajat maksimum', 'Eksponen α', 'x_min', 'Simpul pada ekor', 'Jarak KS'], pl_rows, widths=[22, 16, 14, 12, 20, 16], align=['left', 'right', 'right', 'right', 'right', 'right'])}
+{table(["Lapisan", "Derajat maksimum", "Eksponen α", "x_min", "Simpul pada ekor", "Jarak KS"], pl_rows, widths=[22, 16, 14, 12, 20, 16], align=["left", "right", "right", "right", "right", "right"])}
 <p><b>Kesimpulan awal: ketiga jaringan tidak dapat disebut <i>scale-free</i>.</b> Lapisan A hanya memiliki 27 simpul dan dua hub dominan sehingga bentuk distribusinya ditentukan oleh desain pengumpulan; penyesuaian tidak dilakukan karena data terlalu sedikit. Lapisan B memiliki derajat maksimum 6 sehingga jangkauan nilainya terlalu sempit untuk klaim hukum pangkat, dan batas fisik pelabuhan membatasi derajat. Lapisan C memiliki ekor yang berat (DKI Jakarta dan Jawa Timur), tetapi hanya 28 simpul pada ekor dan batas "tiga mitra teratas" mengubah bentuk distribusi. Penyesuaian dilakukan tanpa uji perbandingan dengan distribusi alternatif (misalnya lognormal), sehingga ini hanya indikasi awal; uji lengkap akan dilakukan pada laporan akhir.</p>
 """)
 
     # ---- 6 visualization ----
     parts.append(f"""
-{H('s6', '6. Visualisasi awal')}
+{H("s6", "6. Visualisasi awal")}
 <p>Visualisasi dibuat dengan NetworkX dan Matplotlib (<font face="Courier">scripts/stage2_analysis.py</font>). Warna simpul menunjukkan komunitas Louvain dan ukuran simpul menunjukkan <i>degree</i>. Berkas GEXF/GraphML untuk Gephi telah tersedia di <font face="Courier">data/processed/graphs/</font>; peta interaktif dua tingkat tersedia pada <font face="Courier">reports/province_network.html</font>. Visualisasi final dengan Gephi dijadwalkan untuk laporan akhir.</p>
-{fig('fig_network_C.png', 438, 'Gambar 2. Lapisan C (antarprovinsi 2024), posisi simpul = koordinat ibu kota provinsi; ketebalan sisi = log nilai transaksi.')}
-{fig('fig_network_A.png', 438, 'Gambar 3. Lapisan A (perdagangan komoditas kab/kota), tata letak <i>spring</i> per komponen; ketebalan sisi = jumlah komoditas.')}
-{fig('fig_network_B.png', 438, 'Gambar 4. Lapisan B (konektivitas logistik 2023), tata letak <i>spring</i>; sisi tak berarah untuk kejelasan.')}
+{fig("fig_network_C.png", 438, "Gambar 2. Lapisan C (antarprovinsi 2024), posisi simpul = koordinat ibu kota provinsi; ketebalan sisi = log nilai transaksi.")}
+{fig("fig_network_A.png", 438, "Gambar 3. Lapisan A (perdagangan komoditas kab/kota), tata letak <i>spring</i> per komponen; ketebalan sisi = jumlah komoditas.")}
+{fig("fig_network_B.png", 438, "Gambar 4. Lapisan B (konektivitas logistik 2023), tata letak <i>spring</i>; sisi tak berarah untuk kejelasan.")}
 <p><b>Interpretasi.</b> Gambar 2 memperlihatkan pusat Jawa (DKI Jakarta, Jawa Barat, Jawa Timur) sebagai simpul terbesar dengan sisi dari seluruh nusantara, sesuai dengan pola yang dikenal pada perdagangan antarwilayah Indonesia. Gambar 3 memperlihatkan jelas bahwa lapisan A berupa bintang yang berpusat pada tempat dengan data terbuka (artefak pengumpulan). Gambar 4 menunjukkan struktur logistik berupa rantai dan gugus yang terpisah, dengan sedikit penghubung antar pulau.</p>
 """)
 
     # ---- 7 datasheet ----
     parts.append(f"""
-{H('s7', '7. Draf datasheet')}
+{H("s7", "7. Draf datasheet")}
 <p>Draf berikut mengikuti butir datasheet yang disyaratkan. Butir motivasi, komposisi, dan proses pengumpulan telah terisi; prapemrosesan dan penggunaan telah terisi sebagian; distribusi dan pemeliharaan masih berupa rencana. Versi lengkap dalam format PDF (<font face="Courier">reports/datasheet.pdf</font>) akan dimutakhirkan pada Tahap 3.</p>
 <h2>7.1 Motivasi</h2>
 <p>Dataset dibuat untuk menjawab: wilayah mana yang menjadi hub distribusi, apakah wilayah membentuk komunitas dagang, simpul dan jalur mana yang rentan, dan apakah konektivitas logistik sejalan dengan arus dagang. Jaringan ini belum tersedia karena data resmi tersebar di dokumen yang tidak berbentuk jaringan (peta pada PDF BPS yang tidak dapat dibaca mesin, tabel PDF Kemenhub, berita instansi), dan satu-satunya matriks asal–tujuan nasional (ATTN Barang Kemenhub) tidak dapat diakses publik.</p>
@@ -311,7 +527,7 @@ def body(toc_pages):
 
     # ---- 8 findings ----
     parts.append(f"""
-{H('s8', '8. Temuan awal dan catatan perbaikan')}
+{H("s8", "8. Temuan awal dan catatan perbaikan")}
 <h2>8.1 Temuan awal</h2>
 <ol>
 <li><b>Hub lapisan A adalah artefak pengumpulan.</b> Jakarta Timur dan Surabaya menjadi hub karena data tentang keduanya paling tersedia, bukan karena bukti bahwa merekalah satu-satunya hub nasional. Analisis sentralitas pada A hanya valid sebagai deskripsi sampel, bukan struktur nasional.</li>
@@ -346,7 +562,7 @@ def body(toc_pages):
 
     # ---- 9 references + lampiran ----
     parts.append(f"""
-{H('s9', '9. Daftar pustaka')}
+{H("s9", "9. Daftar pustaka")}
 <ol class="small">
 <li>Badan Pusat Statistik. (2024). <i>Perdagangan Antarwilayah Indonesia 2024</i>. Jakarta: BPS.</li>
 <li>Broido, A. D., dan Clauset, A. (2019). Scale-free networks are rare. <i>Nature Communications</i>, 10, 1017.</li>
@@ -355,7 +571,7 @@ def body(toc_pages):
 <li>Kementerian Perhubungan, Ditjen Perhubungan Darat. (2023). <i>Perhubungan Darat Dalam Angka 2023</i>. Jakarta: Kemenhub.</li>
 </ol>
 <p class="note">Catatan: ketentuan mengharuskan minimal 5 pustaka buku/jurnal/prosiding yang terbit setelah 2018. Daftar ini baru memuat tiga rujukan ilmiah (butir 2–4) ditambah dua dokumen resmi; pustaka tambahan (misalnya tentang rantai pasok dan jaringan perdagangan) akan dilengkapi pada laporan akhir.</p>
-{H('s10', 'Lampiran. Bukti pelaksanaan responsi dengan AsDos')}
+{H("s10", "Lampiran. Bukti pelaksanaan responsi dengan AsDos")}
 <p>[Tempelkan bukti responsi dengan AsDos di sini: tanggal responsi, nama AsDos, dan tangkapan layar atau catatan hasil responsi.]</p>
 """)
     return "".join(parts)
@@ -399,8 +615,13 @@ def main():
     for i, page in enumerate(doc):
         if i == 0:
             continue
-        page.insert_text((pymupdf.paper_rect("a4").width / 2 - 4, pymupdf.paper_rect("a4").height - 40), str(i + 1),
-                         fontsize=11, fontfile=str(FONTS / "times.ttf"), fontname="tnr")
+        page.insert_text(
+            (pymupdf.paper_rect("a4").width / 2 - 4, pymupdf.paper_rect("a4").height - 40),
+            str(i + 1),
+            fontsize=11,
+            fontfile=str(FONTS / "times.ttf"),
+            fontname="tnr",
+        )
     doc.save(str(OUT), garbage=3, deflate=True)
     doc.close()
     tmpout.unlink()
