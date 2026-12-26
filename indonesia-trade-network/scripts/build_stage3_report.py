@@ -150,9 +150,10 @@ def body(toc_pages):
 <p><b>Mata Kuliah Analisis Jejaring Sosial, Semester 2026-1</b><br/>S1 Informatika dan S1 Data Science</p>
 <p style="margin-top:60pt;font-size:16pt"><b>Jaringan Perdagangan dan Logistik Antarwilayah Indonesia</b></p>
 <p style="font-size:12pt">Domain 9: Perdagangan dan logistik antarwilayah<br/>Struktur, komunitas, ketahanan, dan difusi guncangan pada jaringan multilapis kabupaten/kota dan provinsi</p>
-<p style="margin-top:80pt">Kelompok [__]</p>
-<p>[Nama 1] · [NIM]<br/>[Nama 2] · [NIM]<br/>[Nama 3] · [NIM]</p>
-<p style="margin-top:80pt">[Nama Perguruan Tinggi / Program Studi]<br/>Desember 2026</p>
+<p style="margin-top:80pt"><b>Tim Penyusun</b></p>
+<p>Peregrinus Peteradric Putra Crhistopher · 103012300529<br/>Muhammad Ghozy Abdurrahman · 103012330264<br/>Ezra Mangasi Andika Sibuea · 103012330117</p>
+<p style="margin-top:30pt"><b>Dosen Kelas</b><br/>Assoc. Prof. Dr. Warih Maharani, S.T., M.T.</p>
+<p style="margin-top:60pt">FAKULTAS INFORMATIKA<br/>TELKOM UNIVERSITY<br/>Desember 2026</p>
 </div>
 <h1 style="page-break-before:always;margin-top:0">DAFTAR ISI</h1>
 <table style="width:100%;border-collapse:collapse">{toc}</table>

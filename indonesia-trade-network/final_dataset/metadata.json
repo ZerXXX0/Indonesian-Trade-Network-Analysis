@@ -2,15 +2,16 @@
  "name": "Indonesia Interregional Trade and Logistics Network (multilayer)",
  "name_id": "Jaringan Perdagangan dan Logistik Antarwilayah Indonesia (multilapis)",
  "version": "1.1.0",
- "date_published": "2026-12-09",
+ "date_published": "2026-12-26",
  "domain": "Domain 9: Perdagangan dan logistik antarwilayah (interregional trade and logistics)",
  "course": "Analisis Jejaring Sosial 2026-1 (S1 Informatika / S1 Data Science)",
  "description": "Multilayer network of Indonesian regions built from public official documents that are not published as networks: documented kab/kota commodity flows, ferry, pioneer-shipping and toll-sea connectivity, and BPS province-level trade for 2024. All layers share one node table keyed by Kemendagri region codes.",
  "creators": [
-  "[Nama 1]",
-  "[Nama 2]",
-  "[Nama 3]"
+  "Peregrinus Peteradric Putra Crhistopher",
+  "Muhammad Ghozy Abdurrahman",
+  "Ezra Mangasi Andika Sibuea"
  ],
+ "affiliation": "Fakultas Informatika, Telkom University",
  "node_definition": "One administrative region: a kabupaten/kota (level=kabupaten_kota, 4-digit Kemendagri code) or a province (level=province, 2-digit code).",
  "edge_definition": {
   "trade_kabkota": {
