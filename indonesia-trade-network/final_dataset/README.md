@@ -47,7 +47,7 @@ G = nx.from_pandas_edgelist(prov, "source", "target", ["weight"], create_using=n
 Lapisan A adalah multigraf: gunakan `nx.MultiDiGraph` atau ringkas per pasangan sebelum menghitung degree/komunitas. Jalankan ulang seluruh analisis: buka `notebook.ipynb` (Python 3.14, NetworkX 3.7, pandas 3.1; python-igraph opsional untuk Leiden).
 
 ### Cara mengutip
-[Penulis] (2026). *Indonesia Interregional Trade and Logistics Network (multilayer)*, versi 1.1.0. Analisis Jejaring Sosial 2026-1. [DOI diberikan setelah deposit ke Zenodo/Mendeley Data].
+Crhistopher, P. P. P., Abdurrahman, M. G., & Sibuea, E. M. A. (2026). *Indonesia Interregional Trade and Logistics Network (multilayer)*, versi 1.1.0. Analisis Jejaring Sosial 2026-1, Fakultas Informatika, Telkom University. [DOI diberikan setelah deposit ke Zenodo/Mendeley Data].
 
 ### Keterbatasan
 Bias liputan (Jakarta, Surabaya, Sulawesi Utara; tidak ada simpul lapisan A di Sumatra, Bali–Nusa Tenggara, Maluku, Papua), tahun berbeda antarlapisan, lapisan C hanya memuat tiga mitra teratas per provinsi dan ditranskripsi secara visual, 3.524 dari 4.107 ruas logistik kandidat dikeluarkan karena pelabuhan belum teridentifikasi atau jarak tidak konsisten; keputusan tol laut TA 2025 berupa pindaian dan belum ditranskripsi. Rinciannya ada di `datasheet.pdf`.
@@ -79,7 +79,7 @@ See the table in the Indonesian section: `nodes.csv`, `edges.csv`, `metadata.jso
 See the Python snippet above. Layer A is a multigraph (`nx.MultiDiGraph`, or collapse per pair first). To re-run the analysis open `notebook.ipynb` (Python 3.14, NetworkX 3.7, pandas 3.1; python-igraph optional for Leiden). To rebuild the tables from raw files use `code/run_all.py --offline` in the full repository (`data/raw/`, about 48 MB, is not part of this folder; every download is logged with URL and SHA-256).
 
 ### How to cite
-[Authors] (2026). *Indonesia Interregional Trade and Logistics Network (multilayer)*, version 1.1.0. Analisis Jejaring Sosial 2026-1. [DOI to be assigned on deposit to Zenodo/Mendeley Data].
+Crhistopher, P. P. P., Abdurrahman, M. G., & Sibuea, E. M. A. (2026). *Indonesia Interregional Trade and Logistics Network (multilayer)*, version 1.1.0. Analisis Jejaring Sosial 2026-1, Faculty of Informatics, Telkom University. [DOI to be assigned on deposit to Zenodo/Mendeley Data].
 
 ### Limitations
 Coverage bias (Jakarta, Surabaya, North Sulawesi; no layer-A nodes in Sumatra, Bali–Nusa Tenggara, Maluku, Papua), different years per layer, layer C holds only each province's top-3 partners and was transcribed visually, 3,524 of 4,107 candidate logistics legs were excluded because ports could not be resolved or distances were inconsistent; the toll-sea TA 2025 decree is an image-only scan and was not transcribed. Details in `datasheet.pdf`.

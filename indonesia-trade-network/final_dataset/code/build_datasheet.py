@@ -49,7 +49,7 @@ trading communities, which nodes and links make interregional supply chains vuln
 (course domain 9, interregional trade and logistics).</p>
 <p><b>Why did this network not exist before?</b> Official data are scattered in documents that are not networks: province-level BPS maps in PDF whose text layer is unreadable,
 Ministry of Transport PDF tables, and government news items. The only national kab/kota origin-destination matrix (ATTN Barang, Kemenhub) is not publicly accessible.
-Nothing was downloaded as a ready-made network. The dataset was compiled by the course group, [Nama 1], [Nama 2], [Nama 3], for the course project; no external funder.</p>
+Nothing was downloaded as a ready-made network. The dataset was compiled by the course group (Peregrinus Peteradric Putra Crhistopher, Muhammad Ghozy Abdurrahman, Ezra Mangasi Andika Sibuea; Fakultas Informatika, Telkom University) for the course project; no external funder.</p>
 
 <h2>2. Composition</h2>
 <p><b>Nodes.</b> {c["nodes"]} administrative regions: {c["nodes_kabupaten_kota"]} kabupaten/kota ({", ".join(f"{k} {v}" for k, v in isl.items())}) and {c["nodes_province"]} provinces,

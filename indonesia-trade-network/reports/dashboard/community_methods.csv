@@ -1,0 +1,21 @@
+layer,method,kind,groups,modularity
+A,Louvain,algorithm,4,0.6742
+A,Girvan-Newman,algorithm,4,0.6742
+A,Greedy modularity,algorithm,4,0.6742
+A,Label propagation,algorithm,4,0.6742
+A,Leiden,algorithm,4,0.6742
+A,Island partition,baseline,3,0.4259
+A,Province partition,baseline,8,0.4031
+B,Louvain,algorithm,19,0.805
+B,Girvan-Newman,algorithm,22,0.7909
+B,Greedy modularity,algorithm,20,0.7964
+B,Label propagation,algorithm,42,0.6828
+B,Leiden,algorithm,20,0.81
+B,Island partition,baseline,7,0.5853
+B,Province partition,baseline,31,0.5545
+C,Louvain,algorithm,4,0.3364
+C,Girvan-Newman,algorithm,4,0.1048
+C,Greedy modularity,algorithm,4,0.338
+C,Label propagation,algorithm,2,0.2404
+C,Leiden,algorithm,4,0.338
+C,Island partition,baseline,7,0.2473

@@ -6,8 +6,9 @@
   graphs/                GEXF/GraphML for Gephi / NetworkX
   analysis/              per-node metrics and community assignments produced by stage3_analysis.py
   code/                  copy of the pipeline scripts
-datasheet.pdf, notebook.ipynb and README.md are produced by build_datasheet.py, build_notebook.py and
-build_readme.py (run scripts/build_all_stage3.py to execute every step in order).
+datasheet.pdf and notebook.ipynb are produced by build_datasheet.py and build_notebook.py; README.md is
+maintained by hand. Run order: stage3_analysis.py -> build_final_dataset.py -> build_datasheet.py ->
+build_notebook.py -> build_stage3_report.py.
 
 Run: python scripts/build_final_dataset.py
 """
@@ -358,7 +359,12 @@ def main():
             "documented kab/kota commodity flows, ferry, pioneer-shipping and toll-sea connectivity, and BPS province-level trade for 2024. "
             "All layers share one node table keyed by Kemendagri region codes."
         ),
-        "creators": ["[Nama 1]", "[Nama 2]", "[Nama 3]"],
+        "creators": [
+            "Peregrinus Peteradric Putra Crhistopher",
+            "Muhammad Ghozy Abdurrahman",
+            "Ezra Mangasi Andika Sibuea",
+        ],
+        "affiliation": "Fakultas Informatika, Telkom University",
         "node_definition": (
             "One administrative region: a kabupaten/kota (level=kabupaten_kota, 4-digit Kemendagri code) or a province "
             "(level=province, 2-digit code)."

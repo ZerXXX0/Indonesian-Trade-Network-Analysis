@@ -1,0 +1,196 @@
+layer,node,deg,LCC_after,LCC_drop,components_after,delta_components
+B,Makassar,12,86,18,14,1
+B,Tarakan,4,87,17,15,2
+B,Toli-Toli,4,90,14,15,2
+B,Donggala,4,92,12,14,1
+B,Balikpapan,4,95,9,14,1
+B,Paser,2,96,8,14,1
+B,Kotabaru,5,97,7,16,3
+B,Maluku Tenggara,3,97,7,14,1
+B,Nabire,3,98,6,15,2
+B,Kepulauan Sula,5,98,6,14,1
+B,Banggai,6,99,5,14,1
+B,Halmahera Selatan,2,99,5,14,1
+B,Bombana,6,100,4,14,1
+B,Seram Bagian Timur,5,100,4,14,1
+B,Ternate,3,100,4,14,1
+B,Mimika,3,100,4,14,1
+B,Teluk Wondama,2,100,4,14,1
+B,Kepulauan Selayar,7,101,3,15,2
+B,Tojo Una Una,4,101,3,15,2
+B,Raja Ampat,3,101,3,15,2
+B,Morowali,3,101,3,14,1
+B,Mamuju,3,101,3,14,1
+B,Fak Fak,3,101,3,14,1
+B,Manokwari,2,101,3,14,1
+B,Asmat,2,101,3,14,1
+B,Kupang,5,102,2,14,1
+B,Kepulauan Sangihe,5,102,2,14,1
+B,Gorontalo Utara,4,102,2,14,1
+B,Kolaka,3,102,2,14,1
+B,Maluku Barat Daya,3,102,2,14,1
+B,Halmahera Utara,3,102,2,14,1
+B,Tidore Kepulauan,3,102,2,14,1
+B,Surabaya,2,102,2,14,1
+B,Kendari,2,102,2,14,1
+B,Biak Numfor,2,102,2,14,1
+B,Mappi,2,102,2,14,1
+B,Bitung,7,103,1,13,0
+B,Banggai Laut,6,103,1,13,0
+B,Muna,6,103,1,13,0
+B,Buton Selatan,5,103,1,13,0
+B,Bau Bau,5,103,1,13,0
+B,Maluku Tengah,5,103,1,13,0
+B,Ambon,5,103,1,13,0
+B,Pulau Taliabu,5,103,1,13,0
+B,Flores Timur,4,103,1,13,0
+B,Wakatobi,4,103,1,13,0
+B,Buton Utara,4,103,1,13,0
+B,Seram Bagian Barat,4,103,1,13,0
+B,Alor,3,103,1,13,0
+B,Sikka,3,103,1,13,0
+B,Lembata,3,103,1,13,0
+B,Sumba Barat Daya,3,103,1,13,0
+B,Sabu Raijua,3,103,1,13,0
+B,Minahasa Utara,3,103,1,13,0
+B,Kep. Siau Tagulandang Biaro,3,103,1,13,0
+B,Morowali Utara,3,103,1,13,0
+B,Buru,3,103,1,13,0
+B,Tual,3,103,1,13,0
+B,Kaimana,3,103,1,13,0
+B,Timor Tengah Utara,2,103,1,13,0
+B,Ende,2,103,1,13,0
+B,Sumba Timur,2,103,1,13,0
+B,Rote Ndao,2,103,1,13,0
+B,Manggarai Barat,2,103,1,13,0
+B,Nagekeo,2,103,1,13,0
+B,Kupang,2,103,1,13,0
+B,Samarinda,2,103,1,13,0
+B,Bontang,2,103,1,13,0
+B,Bulungan,2,103,1,13,0
+B,Kepulauan Talaud,2,103,1,13,0
+B,Banggai Kepulauan,2,103,1,13,0
+B,Palu,2,103,1,13,0
+B,Bulukumba,2,103,1,13,0
+B,Buton,2,103,1,13,0
+B,Buton Tengah,2,103,1,13,0
+B,Gorontalo,2,103,1,13,0
+B,Polewali Mandar,2,103,1,13,0
+B,Majene,2,103,1,13,0
+B,Mamuju Tengah,2,103,1,13,0
+B,Kepulauan Aru,2,103,1,13,0
+B,Buru Selatan,2,103,1,13,0
+B,Halmahera Barat,2,103,1,13,0
+B,Halmahera Timur,2,103,1,13,0
+B,Bangkalan,1,103,1,13,0
+B,Belu,1,103,1,13,0
+B,Manggarai,1,103,1,13,0
+B,Tanah Bumbu,1,103,1,13,0
+B,Nunukan,1,103,1,13,0
+B,Minahasa Selatan,1,103,1,13,0
+B,Poso,1,103,1,13,0
+B,Parigi Moutong,1,103,1,13,0
+B,Bantaeng,1,103,1,13,0
+B,Bone,1,103,1,13,0
+B,Konawe Kepulauan,1,103,1,13,0
+B,Boalemo,1,103,1,13,0
+B,Pohuwato,1,103,1,13,0
+B,Kepulauan Tanimbar,1,103,1,13,0
+B,Halmahera Tengah,1,103,1,13,0
+B,Pulau Morotai,1,103,1,13,0
+B,Kepulauan Yapen,1,103,1,13,0
+B,Supiori,1,103,1,13,0
+B,Merauke,1,103,1,13,0
+B,Sorong Selatan,1,103,1,13,0
+B,Sorong,1,103,1,13,0
+B,Simeulue,4,104,0,15,2
+B,Lombok Timur,3,104,0,15,2
+B,Bintan,7,104,0,14,1
+B,Lingga,4,104,0,14,1
+B,Gunungsitoli,3,104,0,14,1
+B,Karimun,3,104,0,14,1
+B,Pontianak,3,104,0,14,1
+B,Tapanuli Tengah,2,104,0,14,1
+B,Tapanuli Utara,2,104,0,14,1
+B,Samosir,2,104,0,14,1
+B,Belitung Timur,2,104,0,14,1
+B,Banyuwangi,2,104,0,14,1
+B,Lamongan,2,104,0,14,1
+B,Sumenep,2,104,0,14,1
+B,Karangasem,2,104,0,14,1
+B,Ketapang,2,104,0,14,1
+B,Kayong Utara,2,104,0,14,1
+B,Kubu Raya,2,104,0,14,1
+B,Tanjung Pinang,5,104,0,13,0
+B,Natuna,4,104,0,13,0
+B,Kepulauan Anambas,3,104,0,13,0
+B,Batam,3,104,0,13,0
+B,Aceh Singkil,2,104,0,13,0
+B,Bengkalis,2,104,0,13,0
+B,Kepulauan Meranti,2,104,0,13,0
+B,Dumai,2,104,0,13,0
+B,Sambas,2,104,0,13,0
+B,Aceh Barat,1,104,0,13,0
+B,Aceh Jaya,1,104,0,13,0
+B,Karo,1,104,0,13,0
+B,Dairi,1,104,0,13,0
+B,Toba,1,104,0,13,0
+B,Nias Selatan,1,104,0,13,0
+B,Humbang Hasundutan,1,104,0,13,0
+B,Indragiri Hilir,1,104,0,13,0
+B,Siak,1,104,0,13,0
+B,Tanjung Jabung Barat,1,104,0,13,0
+B,Lampung Selatan,1,104,0,13,0
+B,Bangka Selatan,1,104,0,13,0
+B,Administrasi Kepulauan Seribu,1,104,0,13,0
+B,Jakarta Utara,1,104,0,13,0
+B,Situbondo,1,104,0,13,0
+B,Cilegon,1,104,0,13,0
+B,Jembrana,1,104,0,13,0
+B,Klungkung,1,104,0,13,0
+B,Buleleng,1,104,0,13,0
+B,Denpasar,1,104,0,13,0
+B,Lombok Barat,1,104,0,13,0
+B,Sumbawa Barat,1,104,0,13,0
+B,Seruyan,1,104,0,13,0
+B,Barru,1,104,0,13,0
+B,Wajo,1,104,0,13,0
+B,Kolaka Utara,1,104,0,13,0
+C,DKI Jakarta,32,37,1,1,0
+C,Jawa Timur,24,37,1,1,0
+C,Kalimantan Timur,11,37,1,1,0
+C,Sulawesi Selatan,10,37,1,1,0
+C,Jawa Barat,9,37,1,1,0
+C,Kalimantan Selatan,9,37,1,1,0
+C,Jawa Tengah,8,37,1,1,0
+C,Sumatera Utara,7,37,1,1,0
+C,Sumatera Selatan,7,37,1,1,0
+C,Sulawesi Tengah,7,37,1,1,0
+C,Papua Selatan,7,37,1,1,0
+C,Sumatera Barat,6,37,1,1,0
+C,Riau,6,37,1,1,0
+C,Jambi,6,37,1,1,0
+C,Lampung,6,37,1,1,0
+C,Banten,6,37,1,1,0
+C,Sulawesi Utara,6,37,1,1,0
+C,Papua,6,37,1,1,0
+C,Papua Barat,6,37,1,1,0
+C,Papua Tengah,6,37,1,1,0
+C,Kepulauan Bangka Belitung,5,37,1,1,0
+C,Kepulauan Riau,5,37,1,1,0
+C,Bali,5,37,1,1,0
+C,Nusa Tenggara Timur,5,37,1,1,0
+C,Kalimantan Barat,5,37,1,1,0
+C,Sulawesi Tenggara,5,37,1,1,0
+C,Gorontalo,5,37,1,1,0
+C,Maluku Utara,5,37,1,1,0
+C,Aceh,4,37,1,1,0
+C,Bengkulu,4,37,1,1,0
+C,DI Yogyakarta,4,37,1,1,0
+C,Nusa Tenggara Barat,4,37,1,1,0
+C,Kalimantan Tengah,4,37,1,1,0
+C,Kalimantan Utara,4,37,1,1,0
+C,Sulawesi Barat,4,37,1,1,0
+C,Maluku,4,37,1,1,0
+C,Papua Barat Daya,4,37,1,1,0
+C,Papua Pegunungan,3,37,1,1,0
